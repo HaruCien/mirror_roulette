@@ -13,6 +13,7 @@
 
 출력
 - data/identity_skills.json : {수감자id: {"한국어 인격명": {"en": 위키 이름, "skills": [{"type": "slash|pierce|blunt", "sin": "wrath|…"} ×3]}}}
+- badges/<수감자id>.png|webp : 카드 오른쪽 위 수감자 로고(위키 '<수감자> Icon.png', 없을 때만 받음)
 - data/ego.json             : {수감자id: [{"name": 한국어 이름, "en": 위키 이름, "tier": "zayin|teth|he|waw|aleph", "sin": "wrath|…"}]}
 
 사용법: python scripts/sync_deck_data.py [--dry-run] [--report PATH] [--max-pages N]
@@ -41,6 +42,7 @@ SKILLS_PATH = os.path.join(ROOT, "data", "identity_skills.json")
 EGO_PATH = os.path.join(ROOT, "data", "ego.json")
 AUTO_PATH = os.path.join(ROOT, "data", "auto_identities.json")
 OVERRIDES_PATH = os.path.join(ROOT, "data", "name_overrides.json")
+BADGE_DIR = os.path.join(ROOT, "badges")
 
 # 게임 id의 수감자 번호(1SSNN / 2SSNN의 SS) 순서 = 사이트 수감자 순서
 SINNERS = [
@@ -261,6 +263,35 @@ def complete(skills):
         isinstance(s, dict) and s.get("type") and s.get("sin") for s in skills)
 
 
+def ensure_badges():
+    """카드 오른쪽 위 원 안에 들어갈 수감자 로고(위키 '<수감자> Icon.png')를 badges/<수감자id>.png로 받아 둡니다.
+    이미 있는 파일은 건드리지 않으므로, 직접 넣은 그림이 있으면 그대로 쓰입니다."""
+    got = []
+    os.makedirs(BADGE_DIR, exist_ok=True)
+    for sid, en in SINNERS:
+        if any(os.path.exists(os.path.join(BADGE_DIR, sid + x)) for x in (".png", ".webp")):
+            continue
+        url = WIKI + "/images/" + urllib.parse.quote(en.replace(" ", "_") + "_Icon.png")
+        try:
+            time.sleep(1)
+            data = get(url).content
+        except Exception as e:
+            print(f"수감자 로고 받기 실패({en}): {e}")
+            continue
+        # 위키는 파일명이 .png여도 WebP로 주는 경우가 있어 실제 형식대로 저장
+        if data[:8] == b"\x89PNG\r\n\x1a\n":
+            ext = ".png"
+        elif data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+            ext = ".webp"
+        else:
+            print(f"수감자 로고 형식을 알 수 없음({en}), 건너뜀")
+            continue
+        with open(os.path.join(BADGE_DIR, sid + ext), "wb") as f:
+            f.write(data)
+        got.append(en)
+    return got
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않고 결과만 출력")
@@ -321,6 +352,10 @@ def main():
             partial.append(r["en"])
         skills_out[sid][ko] = {"en": r["en"], "skills": [s or {"type": "", "sin": ""} for s in skills]}
 
+    badges = [] if args.dry_run else ensure_badges()
+    if badges:
+        print("수감자 로고 추가: " + ", ".join(badges))
+
     egos = parse_ego_data(get(EGO_DATA_PAGE).text)
     print(f"위키 E.G.O {len(egos)}개")
     ego_out = {sid: [] for sid, _ in SINNERS}
@@ -362,6 +397,8 @@ def main():
     if args.report:
         lines = ["덱 빌더용 인격 스킬 속성과 E.G.O 목록을 갱신했습니다.", "",
                  f"- 인격 {n_id}개, E.G.O {n_ego}개"]
+        if badges:
+            lines.append("- 카드에 들어갈 수감자 로고를 `badges/`에 추가: " + ", ".join(badges))
         if added:
             lines.append(f"- 새로 읽은 인격 {len(added)}개: " + ", ".join(added[:40]) + (" 외" if len(added) > 40 else ""))
         if changed:

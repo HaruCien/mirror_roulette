@@ -743,7 +743,7 @@ function splitName(n){
   return [w.slice(0,best).join(' '), w.slice(best).join(' ')];
 }
 function badgeHTML(s, r){
-  return `<div class="badge"><img class="ring" src="frames/badge_${r}.png" alt=""><span class="ini">${esc(s.name.charAt(0))}</span><img class="logo" src="badges/${s.id}.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></div>`;
+  return `<div class="badge"><img class="ring" src="frames/badge_${r}.png" alt=""><span class="ini">${esc(s.name.charAt(0))}</span><img class="logo" src="badges/${s.id}.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="if(!this.dataset.alt){this.dataset.alt=1;this.src='badges/${s.id}.webp';}else this.remove()"></div>`;
 }
 function cardHTML(sinner, text, ord){
   const t = String(text||'').trim(), empty = !t;

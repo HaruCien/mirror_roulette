@@ -249,7 +249,8 @@
   .id-card .badge.has-logo .ini{visibility:hidden;}
   .id-card .nm{position:absolute;z-index:3;right:12%;bottom:8%;left:10%;text-align:right;font-family:var(--serif);font-size:1.02em;
     line-height:1.18;color:#f6d765;text-shadow:0 0 3px #000,0 1px 2px #000,0 0 6px #000;word-break:keep-all;}
-  .id-card .nm{left:11%;right:11%;text-align:center;bottom:11%;font-size:.98em;}
+  /* 인격명: 카드 아래 오른쪽 정렬, 조금 작게 */
+  .id-card .nm{left:10%;right:10%;text-align:right;bottom:8.5%;font-size:.86em;line-height:1.15;}
   .id-card.r1 .nm,.id-card.r1 .badge{color:#f0b24c;}
   .id-card.empty .art{background:repeating-linear-gradient(135deg,#1b150f 0 8px,#17120d 8px 16px);}
   .id-card.empty .nm{color:var(--ink-faint);text-shadow:none;}
@@ -263,7 +264,7 @@
   .id-card .sel{display:none;position:absolute;inset:0;z-index:5;pointer-events:none;}
   .id-card.selected .sel{display:block;}
   .id-card .sel-banner{position:absolute;left:0;top:40%;width:100%;height:auto;}
-  .id-card .sel-num{position:absolute;left:0;right:0;top:15%;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:3.6em;line-height:1;
+  .id-card .sel-num{position:absolute;left:0;right:0;top:19%;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:2.7em;line-height:1;
     background:linear-gradient(#fff4b0 10%,#ffb82e 55%,#ff7a18 95%);-webkit-background-clip:text;background-clip:text;color:transparent;
     filter:drop-shadow(0 0 5px rgba(255,140,30,.95)) drop-shadow(0 1px 2px #000);}
   .id-card.selected .fx{opacity:1;}
@@ -282,7 +283,7 @@
   .mode-deck .id-card.selected .nm,.mode-deck .id-card.selected .rank{opacity:1;}
   .mode-deck .id-card.selected{filter:drop-shadow(0 4px 8px rgba(0,0,0,.55));}
   .id-card .ord-tag{display:none;position:absolute;z-index:6;left:6%;bottom:4%;min-width:1.9em;padding:.15em .35em;border-radius:3px;
-    font-family:'Bebas Neue',sans-serif;font-size:1.15em;line-height:1;text-align:center;color:#fff;background:#a3161c;box-shadow:0 1px 3px #000;}
+    font-family:'Bebas Neue',sans-serif;font-size:.95em;line-height:1;text-align:center;color:#fff;background:#a3161c;box-shadow:0 1px 3px #000;}
   .id-card.backup .ord-tag{background:#13758f;}
   .mode-deck .id-card.selected .ord-tag{display:block;}
 
@@ -292,7 +293,7 @@
   .seg-btn + .seg-btn{border-left:1px solid var(--line);}
   .seg-btn:hover{color:var(--gold-bright);}
   .seg-btn.on{background:rgba(184,147,74,0.16);color:var(--gold-bright);}
-  .deck-wrap{display:flex;flex-direction:column;gap:14px;--card-w:124px;}
+  .deck-wrap{display:flex;flex-direction:column;gap:14px;--card-w:148px;}
   .deck-panel{border:1px solid var(--line-soft);background:#120d09;border-radius:4px;padding:12px 12px 14px;min-width:0;}
   .panel-title{font-family:var(--serif);font-size:13px;color:var(--gold);margin:0 0 10px 2px;letter-spacing:.04em;}
   .deck-grid{display:grid;grid-template-columns:repeat(6,var(--card-w));justify-content:center;gap:12px 10px;}

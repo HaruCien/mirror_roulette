@@ -1,4 +1,4 @@
-name: 덱 데이터 자동 수집 (스킬 속성 · E.G.O)
+name: 덱 데이터 자동 수집 (스킬 속성 · E.G.O · E.G.O 기프트)
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:   # 수집기나 이름표를 고쳐서 머지하면 바로 한 번 실행
       - scripts/sync_deck_data.py
+      - scripts/sync_gifts.py
       - data/name_overrides.json
   workflow_dispatch:
     inputs:
@@ -38,6 +39,9 @@ jobs:
       - name: 스킬 속성과 E.G.O 목록 수집
         run: python scripts/sync_deck_data.py --report "$RUNNER_TEMP/report.md" ${{ inputs.dry_run && '--dry-run' || '' }}
 
+      - name: E.G.O 기프트 목록과 합성 조합 수집
+        run: python scripts/sync_gifts.py --report "$RUNNER_TEMP/report.md" ${{ inputs.dry_run && '--dry-run' || '' }}
+
       - name: 변경분으로 PR 열기
         if: ${{ !inputs.dry_run }}
         uses: peter-evans/create-pull-request@v6
@@ -45,5 +49,5 @@ jobs:
           branch: auto/sync-deck-data
           delete-branch: true
           commit-message: "덱 데이터 자동 수집"
-          title: "덱 데이터 자동 수집 (스킬 속성 · E.G.O)"
+          title: "덱 데이터 자동 수집 (스킬 속성 · E.G.O · 기프트)"
           body-path: ${{ runner.temp }}/report.md

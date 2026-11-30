@@ -9,9 +9,10 @@
 
 출력 형식
 {
-  "gifts": [{"name": 한국어(모르면 영문), "en": 위키 영문, "ko": true/false(한국어 이름 확보 여부),
+  "gifts": [{"id": 파일 이름용 영문 id, "name": 한국어(모르면 영문), "en": 위키 영문, "ko": true/false(한국어 이름 확보 여부),
+             "img": "gifts/<id>.webp" 또는 "" (위키 그림을 96px WebP로 줄여 저장),
              "tier": "I"|"II"|"III"|"IV"|"V"|"EX", "cost": 숫자|null, "keyword": "burn"|"bleed"|…|"",
-             "categories": ["general"|"themed"|"extreme"|"cursed"], "source": 획득 이벤트/테마팩(영문), "desc": 한국어 설명}],
+             "categories": ["general"|"themed"|"extreme"|"cursed"], "source": 획득 이벤트/테마팩(영문), "desc": 한국어 설명([Combustion] 같은 키워드 표시는 한국어로 바꿈)}],
   "fusions": [{"group": 위키 표의 구분(키워드나 테마팩), "result": 영문, "ingredients": [영문, …]}]
 }
 합성 조합은 영문 이름으로 기프트를 가리키므로, gifts 의 "en"으로 찾아 한국어 이름을 쓰면 됩니다.
@@ -28,19 +29,53 @@ from bs4 import BeautifulSoup
 
 from sync_deck_data import (LOC_RAW, LOC_TREE, OVERRIDES_PATH, ROOT, WIKI, get, key, load_json, norm,
                             write_json)
+from sync_theme_packs import save_wiki_thumb, slug
 
 GIFT_PAGE = WIKI + "/wiki/List_of_E.G.O_Gifts"
 FUSION_PAGE = WIKI + "/wiki/List_of_E.G.O_Gifts/Fusion"
 GIFTS_PATH = os.path.join(ROOT, "data", "ego_gifts.json")
+GIFT_IMG_DIR = os.path.join(ROOT, "gifts")
+GIFT_IMG_WIDTH = 96
 CATEGORY_BY_HEADING = [("general", "General"), ("themed", "Themed"), ("extreme", "EXTREME"), ("cursed", "Cursed")]
 GIFT_IMG_RE = re.compile(r"^(.+) Gift\.png$")
 TIERS = {"I", "II", "III", "IV", "V", "EX"}
 
 
+_TREE = None
+
+
+def loc_tree():
+    global _TREE
+    if _TREE is None:
+        _TREE = [t["path"] for t in get(LOC_TREE).json().get("tree", [])]
+    return _TREE
+
+
+def keyword_names():
+    """설명 속 [Combustion] 같은 키워드 표시를 한국어(화상)로 바꾸기 위한 표: KR BattleKeywords*.json 의 id -> name"""
+    out = {}
+    try:
+        files = sorted(p[3:] for p in loc_tree() if re.match(r"^KR/BattleKeywords[^/]*\.json$", p))
+    except Exception as e:
+        print(f"키워드 파일 목록 확인 실패({e}), 기본 파일만 읽습니다.")
+        files = []
+    # 기본 파일을 먼저 읽어 같은 id면 기본 파일 이름을 씀
+    for f in ["BattleKeywords.json"] + [f for f in files if f != "BattleKeywords.json"]:
+        for d in load_list("KR", f):
+            if isinstance(d, dict) and d.get("id") and d.get("name"):
+                out.setdefault(str(d["id"]), norm(d["name"]))
+    return out
+
+
+def clean_desc(text, kw):
+    text = re.sub(r"\[([A-Za-z0-9_]+)\]", lambda m: kw.get(m.group(1), m.group(1)), text or "")
+    text = re.sub(r"</?[A-Za-z][^>]*>", "", text)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
 def loc_gift_files():
     try:
-        tree = get(LOC_TREE).json().get("tree", [])
-        names = sorted({t["path"][3:] for t in tree if re.match(r"^EN/EGOgift[^/]*\.json$", t["path"])})
+        names = sorted({p[3:] for p in loc_tree() if re.match(r"^EN/EGOgift[^/]*\.json$", p)})
         if names:
             # 거울 던전 기프트를 먼저 읽어, 같은 영문 이름이 여러 파일에 있으면 거울 던전 쪽을 씀
             return sorted(names, key=lambda n: (0 if n.startswith("EGOgift_MirrorDungeon") else 1, n))
@@ -61,6 +96,8 @@ def load_list(lang, fname):
 def build_gift_names():
     """영문키 -> (한국어 이름, 한국어 설명)"""
     out = {}
+    kw = keyword_names()
+    print(f"게임 텍스트: 키워드 {len(kw)}개의 한국어 이름")
     for fname in loc_gift_files():
         kr = {d.get("id"): d for d in load_list("KR", fname) if isinstance(d, dict)}
         for d in load_list("EN", fname):
@@ -68,7 +105,7 @@ def build_gift_names():
                 continue
             k, ko = key(d["name"]), kr.get(d.get("id"))
             if k and ko and ko.get("name") and k not in out:
-                out[k] = (norm(ko["name"]), (ko.get("desc") or "").strip())
+                out[k] = (norm(ko["name"]), clean_desc(ko.get("desc"), kw))
     for en, ko in ((load_json(OVERRIDES_PATH, {}).get("gifts")) or {}).items():
         if isinstance(ko, str) and ko.strip():
             prev = out.get(key(en))
@@ -179,7 +216,7 @@ def main():
     if len(rows) < 200 or len(names) < 200:
         sys.exit("기프트 수가 너무 적습니다. 위키나 번역 저장소 구조가 바뀐 것 같아 중단합니다.")
 
-    gifts, by_en, unnamed = [], {}, []
+    gifts, by_en, unnamed, new_imgs = [], {}, [], []
     for r in rows:
         g = by_en.get(r["en"])
         if g:  # 여러 표에 나오는 기프트(예: 테마 기프트이면서 저주 기프트)
@@ -189,14 +226,24 @@ def main():
         hit = names.get(key(r["en"]))
         if not hit:
             unnamed.append(r["en"])
-        g = {"name": hit[0] if hit else r["en"], "en": r["en"], "ko": bool(hit), "tier": r["tier"],
+        gid = slug(r["en"])
+        if args.dry_run:
+            has_img = os.path.exists(os.path.join(GIFT_IMG_DIR, gid + ".webp"))
+        else:
+            has_img, fresh = save_wiki_thumb(os.path.join(GIFT_IMG_DIR, gid + ".webp"), r["en"] + " Gift.png",
+                                             GIFT_IMG_WIDTH, quality=85)
+            if fresh:
+                new_imgs.append(r["en"])
+        g = {"id": gid, "name": hit[0] if hit else r["en"], "en": r["en"], "ko": bool(hit),
+             "img": f"gifts/{gid}.webp" if has_img else "", "tier": r["tier"],
              "cost": r["cost"], "keyword": r["keyword"], "categories": [r["category"]],
              "source": r["source"], "desc": hit[1] if hit else ""}
         by_en[r["en"]] = g
         gifts.append(g)
     missing_in_fusion = sorted({n for f in fusions for n in [f["result"], *f["ingredients"]] if n not in by_en})
 
-    print(f"결과: 기프트 {len(gifts)}개(한국어 이름 없음 {len(unnamed)}개), 합성 조합 {len(fusions)}개")
+    print(f"결과: 기프트 {len(gifts)}개(한국어 이름 없음 {len(unnamed)}개, 새 그림 {len(new_imgs)}개, "
+          f"그림 없음 {sum(1 for g in gifts if not g['img'])}개), 합성 조합 {len(fusions)}개")
     for n in unnamed:
         print("한국어 이름 없음(영문 표시): " + n)
     for n in missing_in_fusion:

@@ -1,5 +1,5 @@
 {
-  "_설명": "게임 텍스트에 아직 한국어 이름이 없는 인격·E.G.O·E.G.O 기프트의 이름표입니다. 위키 영문 이름(수감자 이름 포함)을 왼쪽에, 사이트에서 쓰는 한국어 이름을 오른쪽에 적으면 덱 데이터 수집 때 가장 먼저 쓰입니다.",
+  "_설명": "게임 텍스트에 아직 한국어 이름이 없는 인격·E.G.O·E.G.O 기프트·테마팩의 이름표입니다. 위키 영문 이름(수감자 이름 포함)을 왼쪽에, 사이트에서 쓰는 한국어 이름을 오른쪽에 적으면 덱 데이터 수집 때 가장 먼저 쓰입니다.",
   "identities": {
     "Haute Couture::Le Noir B3F Drying Room Yi Sang": "오트쿠튀르::르누아르 B3F 건조장 이상",
     "Haute Couture::Le Noir Brand Manager Don Quixote": "오트쿠튀르::르누아르 브랜드 매니저 돈키호테",
@@ -23,5 +23,6 @@
     "Mirror-touch Rodion": "거울촉각",
     "Move-in Reg. Gregor": "입주 신고"
   },
-  "gifts": {}
+  "gifts": {},
+  "theme_packs": {}
 }

@@ -368,6 +368,44 @@
   .floor-head .label{font-family:var(--serif);color:var(--gold);font-size:14px;white-space:nowrap;}
   .floor-head input[type=text]{flex:1;}
   .floor-body{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .floor-plan{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:stretch;}
+  .pack-slot{position:relative;border:1px solid var(--line);border-radius:3px;background:#17120d center/cover no-repeat;min-height:200px;
+    color:var(--ink-dim);font-size:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;}
+  .pack-slot:hover{border-color:var(--gold);}
+  .pack-slot.has span{position:absolute;left:0;right:0;bottom:0;padding:14px 4px 5px;font-size:11px;line-height:1.25;color:#f6d765;
+    background:linear-gradient(transparent,rgba(0,0,0,.85));}
+  .pack-slot .mode{position:absolute;top:4px;left:4px;font-size:10px;padding:1px 5px;border-radius:2px;background:rgba(0,0,0,.7);color:var(--gold-bright);}
+  .gift-slots{display:grid;grid-template-rows:auto auto auto;gap:6px;min-width:0;}
+  .gift-slot{border:1px solid var(--line);border-radius:3px;background:#17120d;padding:6px 8px;cursor:pointer;min-height:58px;}
+  .gift-slot:hover{border-color:var(--gold);}
+  .gift-slot.pack{min-height:72px;}
+  .gift-slot.common{border-style:dashed;}
+  .gift-slot .cap{font-size:11px;color:var(--ink-faint);margin-bottom:4px;}
+  .gift-slot .cap b{color:var(--ink-dim);font-weight:normal;}
+  .gift-row{display:flex;flex-wrap:wrap;gap:4px;}
+  .gift-ico{position:relative;width:40px;height:40px;border-radius:3px;background:#0f0b08 center/contain no-repeat;border:1px solid var(--line-soft);flex:none;}
+  .gift-ico.noimg{display:flex;align-items:center;justify-content:center;font-size:8.5px;line-height:1.1;color:var(--ink-dim);text-align:center;overflow:hidden;padding:2px;}
+  .gift-ico .tr{position:absolute;right:1px;bottom:0;font-size:9px;color:var(--gold-bright);text-shadow:0 0 2px #000,0 0 2px #000;font-family:'Bebas Neue',sans-serif;}
+  .kw-sep{width:1px;align-self:stretch;background:var(--line);margin:0 2px;}
+  .gift-empty{font-size:12px;color:var(--ink-faint);padding:6px 0;}
+  .pack-tabs,.gift-filter{display:flex;flex-wrap:wrap;gap:6px;}
+  .pack-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px;max-height:min(420px,60vh);overflow:auto;padding:2px;}
+  .pack-pick button{position:relative;aspect-ratio:380/700;border:1px solid var(--line);border-radius:3px;background:#17120d center/cover no-repeat;cursor:pointer;padding:0;}
+  .pack-pick button span{position:absolute;left:0;right:0;bottom:0;padding:12px 3px 4px;font-size:10px;line-height:1.2;color:#f6d765;
+    background:linear-gradient(transparent,rgba(0,0,0,.85));}
+  .pack-pick button:hover,.pack-pick button.on{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright);}
+  .gift-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px;max-height:min(420px,55vh);overflow:auto;padding:2px;}
+  .gift-pick button{display:flex;flex-direction:column;align-items:center;gap:3px;border:1px solid var(--line);border-radius:3px;background:#17120d;cursor:pointer;
+    padding:5px 3px;color:var(--ink);font-size:10px;line-height:1.2;text-align:center;}
+  .gift-pick button .gift-ico{width:48px;height:48px;}
+  .gift-pick button:hover{border-color:var(--gold);}
+  .gift-pick button.on{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright);background:#2a1f12;}
+  .gift-pick h4{grid-column:1/-1;margin:6px 0 0;font-size:12px;color:var(--gold);font-weight:normal;}
+  .wide-dlg{width:min(760px,calc(100vw - 32px));}
+  .gift-tip{position:fixed;z-index:60;max-width:320px;background:#120d09;border:1px solid var(--gold);border-radius:3px;padding:8px 10px;
+    font-size:12px;line-height:1.5;color:var(--ink);pointer-events:none;white-space:pre-line;box-shadow:0 4px 16px rgba(0,0,0,.6);display:none;}
+  .gift-tip b{display:block;color:var(--gold-bright);font-weight:normal;font-size:13px;margin-bottom:2px;white-space:normal;}
+  .gift-tip small{display:block;color:var(--ink-dim);margin-bottom:6px;white-space:normal;}
 
   /* 목록 (기프트 / 체크리스트) */
   .rows{display:flex;flex-direction:column;gap:6px;margin-bottom:10px;}
@@ -398,6 +436,8 @@
 
   @media (max-width:760px){
     .grid-2, .floor-body{grid-template-columns:1fr;}
+    .floor-plan{grid-template-columns:84px 1fr;}
+    .pack-slot{min-height:150px;}
     .section{padding:16px 14px 18px;}
     .deck-wrap{--card-w:96px;}
     .deck-grid{grid-template-columns:repeat(3,var(--card-w));}
@@ -526,8 +566,36 @@
         <button class="btn small" id="addFloor" type="button">층 추가</button>
       </div>
     </div>
+    <p class="hint">왼쪽 칸을 눌러 그 층의 테마팩을 고르고, 오른쪽 칸을 눌러 기프트를 고르세요. 맨 아래 범용 기프트 칸은 모든 층이 함께 씁니다. 기프트에 마우스를 올리면 효과가 보입니다.</p>
     <div id="floors"></div>
   </section>
+
+  <dialog class="dlg wide-dlg" id="packDlg">
+    <form method="dialog" class="dlg-body">
+      <div class="dlg-head"><h3 id="packTitle">테마팩 선택</h3><button class="x" value="close" aria-label="닫기">×</button></div>
+      <div class="pack-tabs" id="packTabs"></div>
+      <div class="pack-pick" id="packPick"></div>
+      <div class="dlg-foot">
+        <button type="button" class="btn small danger" id="packClear">선택 해제</button>
+        <button class="btn small" value="close">닫기</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="dlg wide-dlg" id="giftDlg">
+    <form method="dialog" class="dlg-body">
+      <div class="dlg-head"><h3 id="giftTitle">기프트 선택</h3><button class="x" value="close" aria-label="닫기">×</button></div>
+      <p class="hint" id="giftHint"></p>
+      <input type="text" id="giftSearch" placeholder="기프트 이름으로 찾기" autocomplete="off">
+      <div class="gift-filter" id="giftFilter"></div>
+      <div class="gift-pick" id="giftPick"></div>
+      <div class="dlg-foot">
+        <button type="button" class="btn small danger" id="giftClearSlot">이 칸 비우기</button>
+        <button class="btn small primary" value="close">완료</button>
+      </div>
+    </form>
+  </dialog>
+  <div class="gift-tip" id="giftTip" role="tooltip"></div>
 
   <section class="section">
     <div class="section-head"><h2>E.G.O 기프트 목표</h2></div>
@@ -631,13 +699,24 @@ const ROSTER_KEY = 'mirror-dungeon-roulette-v1';   // 룰렛 페이지가 저장
 const LAST_RESULT_KEY = 'mdr-last-result';         // 룰렛 페이지가 저장한 마지막 뽑기 결과
 const ADMIN_API_BASE = 'https://mirror-roulette-admin.mirror-roulette-admin.workers.dev';
 
+const MAX_FLOORS = 15;             // 노말 1~5층, 하드 1~10층, 익스트림 11~15층
+const PACK_MODES = [{id:'normal', label:'노말'}, {id:'hard', label:'하드'}, {id:'extreme', label:'익스트림'}];
+// 기프트 키워드: 정렬 순서이자 한국어 표시 (범용은 맨 뒤)
+const GIFT_KW = [['burn','화상'],['bleed','출혈'],['tremor','진동'],['rupture','파열'],['sinking','침잠'],['poise','호흡'],['charge','충전'],
+                 ['slash','참격'],['pierce','관통'],['blunt','타격'],['','범용']];
+const GIFT_KW_KO = Object.fromEntries(GIFT_KW);
+const GIFT_KW_ORDER = Object.fromEntries(GIFT_KW.map(([k],i)=>[k,i]));
+const KW_EN = Object.fromEntries(GIFT_KW.filter(([k])=>k).map(([k,ko])=>[ko,k]));
+const TIER_ORDER = {I:1, II:2, III:3, IV:4, V:5, EX:6};
+function newFloor(){ return {title:'', pack:'', packMode:'', packGifts:[], deckGifts:[], done:false}; }
 function emptyPlan(){
   return {
     title:'', goal:'', keywords:[], memo:'',
     party:{},                       // {sinnerId:{identity, note, ego:{zayin,teth,he,waw,aleph}}}
     view:{mode:'deck', layout:'stack'},   // 덱 편집 / 순서 편성, 위아래 / 나란히
     order:[],                       // 편성 순서: 카드를 클릭한 순서대로 [sinnerId, ...]
-    floors:[1,2,3,4,5].map(()=>({title:'', battle:'', shop:'', done:false})),
+    floors:[1,2,3,4,5].map(()=>newFloor()),
+    commonGifts:[],                 // 모든 층이 함께 쓰는 범용 기프트 [기프트 id]
     gifts:[],                       // {name, got, memo}
     todos:[]                        // {text, done}
   };
@@ -652,6 +731,8 @@ function loadPlan(){
     if(raw){
       const p = Object.assign(emptyPlan(), JSON.parse(raw));
       p.view = Object.assign({mode:'deck', layout:'stack'}, p.view);
+      p.floors = (Array.isArray(p.floors) ? p.floors : []).map(f=>Object.assign(newFloor(), f));
+      if(!Array.isArray(p.commonGifts)) p.commonGifts = [];
       return p;
     }
   }catch(e){}
@@ -695,9 +776,20 @@ function readLocalRoster(){
 }
 async function loadDeckData(){
   const get = async (url)=>{ try{ const r = await fetch(url, { cache:'no-cache' }); return r.ok ? await r.json() : null; }catch(e){ return null; } };
-  const [sk, eg] = await Promise.all([get('data/identity_skills.json'), get('data/ego.json')]);
+  const [sk, eg, gf, tp] = await Promise.all([get('data/identity_skills.json'), get('data/ego.json'),
+    get('data/ego_gifts.json'), get('data/theme_packs.json')]);
   if(sk && typeof sk === 'object'){ skillData = sk; indexSkills(); }
   if(eg && typeof eg === 'object') egoData = eg;
+  if(gf && Array.isArray(gf.gifts)){
+    giftList = gf.gifts.filter(g=>g && g.en).map(g=>Object.assign({id:g.id || g.en}, g));
+    giftById = {}; giftByEn = {};
+    giftList.forEach(g=>{ giftById[g.id] = g; giftByEn[g.en] = g; });
+  }
+  if(tp && Array.isArray(tp.packs)){
+    packList = tp.packs.filter(p=>p && p.id);
+    packById = Object.fromEntries(packList.map(p=>[p.id, p]));
+  }
+  if(gf || tp) renderFloors();
   updateAllCards();
 }
 async function loadRoster(){
@@ -812,6 +904,7 @@ function renderView(){
 // data/ego.json             : {sinnerId:[{name:'E.G.O 이름', en, tier:'zayin|teth|he|waw|aleph', sin:'wrath|…'}]}
 // 매일 GitHub Action(scripts/sync_deck_data.py)이 채웁니다. 비어 있으면 스킬은 회색 칸, E.G.O는 직접 입력으로만 동작합니다.
 let skillData = {}, egoData = {}, skillIndex = {};
+let giftList = [], giftById = {}, giftByEn = {}, packList = [], packById = {};
 // 이름 비교 키: 띄어쓰기·문장부호 차이 무시 (예: "LCE E.G.O:: 차원찢개" = "LCE E.G.O::차원찢개")
 function nameKey(s){ return String(s||'').toLowerCase().replace(/[^0-9a-z가-힣]/g, ''); }
 function indexSkills(){
@@ -941,26 +1034,169 @@ document.getElementById('editClear').addEventListener('click', ()=>{
 });
 document.getElementById('editDlg').addEventListener('close', ()=>{ editing = null; });
 
+/* ---------- 층별 계획: 테마팩 + 기프트 ---------- */
+function giftSort(a, b){
+  return (GIFT_KW_ORDER[a.keyword || ''] ?? 99) - (GIFT_KW_ORDER[b.keyword || ''] ?? 99)
+      || (TIER_ORDER[a.tier] || 9) - (TIER_ORDER[b.tier] || 9) || a.name.localeCompare(b.name, 'ko');
+}
+function giftsOf(ids){ return (ids || []).map(id=>giftById[id]).filter(Boolean).sort(giftSort); }
+function giftIco(g){
+  const tip = ` data-gift-tip="${esc(g.id)}"`;
+  return g.img
+    ? `<span class="gift-ico" style="background-image:url('${esc(g.img)}')"${tip} aria-label="${esc(g.name)}"><span class="tr">${esc(g.tier)}</span></span>`
+    : `<span class="gift-ico noimg"${tip}>${esc(g.name)}</span>`;
+}
+function giftRow(list){
+  // 키워드가 바뀌는 곳에 얇은 구분선
+  let prev = null;
+  return list.map(g=>{
+    const sep = prev !== null && prev !== (g.keyword || '') ? '<span class="kw-sep"></span>' : '';
+    prev = g.keyword || '';
+    return sep + giftIco(g);
+  }).join('');
+}
+function floorModes(n){ return PACK_MODES.filter(m=>packList.some(p=>(p.floors[m.id] || []).includes(n))); }
 function renderFloors(){
   const box = document.getElementById('floors');
-  box.innerHTML = plan.floors.map((f,i)=>`
+  const noData = !giftList.length;
+  const common = giftsOf(plan.commonGifts);
+  const kwLabel = plan.keywords.length ? plan.keywords.join(' · ') : '키워드 미선택';
+  box.innerHTML = plan.floors.map((f,i)=>{
+    const n = i + 1, pk = packById[f.pack];
+    const mode = PACK_MODES.find(m=>m.id === f.packMode);
+    const packGifts = giftsOf(f.packGifts), deckGifts = giftsOf(f.deckGifts);
+    return `
     <div class="floor${f.done ? ' done' : ''}" data-floor="${i}">
       <div class="floor-head">
-        <input type="checkbox" data-floor-done="${i}" ${f.done ? 'checked' : ''} aria-label="${i+1}층 완료">
-        <span class="label">${i+1}층</span>
-        <input type="text" data-floor="${i}" data-field="title" value="${esc(f.title)}" placeholder="이 층의 목표 (예: 상점에서 기프트 합성)">
-        <button type="button" class="x" data-floor-del="${i}" title="이 층 삭제" aria-label="${i+1}층 삭제">×</button>
+        <input type="checkbox" data-floor-done="${i}" ${f.done ? 'checked' : ''} aria-label="${n}층 완료">
+        <span class="label">${n}층</span>
+        <input type="text" data-floor="${i}" data-field="title" value="${esc(f.title)}" placeholder="이 층의 메모 (예: 상점에서 기프트 합성)">
+        <button type="button" class="x" data-floor-del="${i}" title="이 층 삭제" aria-label="${n}층 삭제">×</button>
       </div>
-      <div class="floor-body">
-        <label class="field"><span>전투 / 노드 계획</span>
-          <textarea data-floor="${i}" data-field="battle" placeholder="우선 방문할 노드, 상대할 적, 주의할 패턴">${esc(f.battle)}</textarea>
-        </label>
-        <label class="field"><span>상점 / 기프트 계획</span>
-          <textarea data-floor="${i}" data-field="shop" placeholder="구매·합성·강화할 기프트, 비용 관리">${esc(f.shop)}</textarea>
-        </label>
+      <div class="floor-plan">
+        <button type="button" class="pack-slot${pk ? ' has' : ''}" data-pack-slot="${i}"
+          ${pk && pk.img ? `style="background-image:url('${esc(pk.img)}')"` : ''} aria-label="${n}층 테마팩 선택">
+          ${pk ? `${mode ? `<i class="mode">${mode.label}</i>` : ''}<span>${esc(pk.name)}</span>` : '테마팩<br>선택'}
+        </button>
+        <div class="gift-slots">
+          <div class="gift-slot pack" data-gift-slot="pack" data-slot-floor="${i}" role="button" tabindex="0">
+            <div class="cap">테마팩 전용 기프트${pk ? ` <b>· ${esc(pk.name)}</b>` : ''}</div>
+            <div class="gift-row">${packGifts.length ? giftRow(packGifts) : `<span class="gift-empty">${pk ? '눌러서 고르기' : '먼저 테마팩을 고르세요'}</span>`}</div>
+          </div>
+          <div class="gift-slot" data-gift-slot="deck" data-slot-floor="${i}" role="button" tabindex="0">
+            <div class="cap">덱 키워드 기프트 <b>· ${esc(kwLabel)}</b></div>
+            <div class="gift-row">${deckGifts.length ? giftRow(deckGifts) : '<span class="gift-empty">눌러서 고르기</span>'}</div>
+          </div>
+          <div class="gift-slot common" data-gift-slot="common" data-slot-floor="${i}" role="button" tabindex="0">
+            <div class="cap">범용 기프트 <b>· 모든 층 공유</b></div>
+            <div class="gift-row">${common.length ? giftRow(common) : '<span class="gift-empty">눌러서 고르기</span>'}</div>
+          </div>
+        </div>
       </div>
-    </div>`).join('') || '<p class="hint">등록된 층이 없습니다. 오른쪽 위의 "층 추가"를 눌러 주세요.</p>';
+    </div>`;
+  }).join('') || '<p class="hint">등록된 층이 없습니다. 오른쪽 위의 "층 추가"를 눌러 주세요.</p>';
+  if(noData && plan.floors.length) box.insertAdjacentHTML('afterbegin', '<p class="hint">기프트·테마팩 데이터를 불러오는 중이거나 아직 수집되지 않았습니다.</p>');
+  document.getElementById('addFloor').disabled = plan.floors.length >= MAX_FLOORS;
 }
+
+/* 테마팩 고르기 */
+let packFloor = null, packTab = 'normal';
+function openPackPicker(i){
+  packFloor = i;
+  const n = i + 1, modes = floorModes(n), f = plan.floors[i];
+  packTab = modes.some(m=>m.id === f.packMode) ? f.packMode : (modes[0] || PACK_MODES[0]).id;
+  document.getElementById('packTitle').textContent = n + '층 테마팩 선택';
+  renderPackPicker();
+  document.getElementById('packDlg').showModal();
+}
+function renderPackPicker(){
+  const n = packFloor + 1, f = plan.floors[packFloor], modes = floorModes(n);
+  document.getElementById('packTabs').innerHTML = PACK_MODES.map(m=>{
+    const ok = modes.includes(m);
+    return `<button type="button" class="chip${m.id === packTab ? ' on' : ''}" data-pack-tab="${m.id}" ${ok ? '' : 'disabled'}
+      title="${ok ? '' : n + '층에는 ' + m.label + ' 테마팩이 없습니다'}">${m.label}</button>`;
+  }).join('');
+  const list = packList.filter(p=>(p.floors[packTab] || []).includes(n));
+  document.getElementById('packPick').innerHTML = list.map(p=>
+    `<button type="button" class="${p.id === f.pack && packTab === f.packMode ? 'on' : ''}" data-pick-pack="${esc(p.id)}"
+      ${p.img ? `style="background-image:url('${esc(p.img)}')"` : ''} title="${esc(p.name)}${p.ko ? '' : ' (한국어 이름 미확인)'}"><span>${esc(p.name)}</span></button>`
+  ).join('') || `<p class="hint">${packList.length ? n + '층에 나오는 테마팩이 없습니다.' : '테마팩 데이터가 아직 수집되지 않았습니다.'}</p>`;
+}
+
+/* 기프트 고르기 */
+let giftPick = null, giftFilterKw = null;
+function slotIds(sl){ return sl.type === 'common' ? plan.commonGifts : plan.floors[sl.floor][sl.type === 'pack' ? 'packGifts' : 'deckGifts']; }
+function slotCandidates(sl){
+  if(sl.type === 'pack'){
+    const pk = packById[plan.floors[sl.floor].pack];
+    if(!pk) return [];
+    const ens = new Set(pk.gifts || []);
+    return giftList.filter(g=>ens.has(g.en) || (g.categories || []).includes('themed') && g.source === pk.en);
+  }
+  if(sl.type === 'deck'){
+    const kws = new Set(plan.keywords.map(k=>KW_EN[k]).filter(Boolean));
+    return giftList.filter(g=>kws.has(g.keyword) && !(g.categories || []).every(c=>c === 'themed' || c === 'cursed'));
+  }
+  return giftList.filter(g=>(g.categories || []).includes('general') || (g.categories || []).includes('extreme'));
+}
+function openGiftPicker(type, floor){
+  giftPick = {type, floor}; giftFilterKw = null;
+  const n = floor + 1;
+  const title = {pack:n + '층 테마팩 전용 기프트', deck:n + '층 덱 키워드 기프트', common:'범용 기프트 (모든 층 공유)'}[type];
+  document.getElementById('giftTitle').textContent = title;
+  const pk = packById[plan.floors[floor].pack];
+  document.getElementById('giftHint').textContent = {
+    pack: pk ? `${pk.name}에서 얻을 수 있는 전용 기프트입니다.` : '먼저 왼쪽 칸에서 이 층의 테마팩을 고르세요.',
+    deck: plan.keywords.length ? `"이번 도전 정보"에서 고른 주력 키워드(${plan.keywords.join(', ')})의 기프트입니다.` : '"이번 도전 정보"에서 주력 키워드를 먼저 고르세요.',
+    common: '여기서 고른 기프트는 모든 층에 똑같이 표시됩니다. 키워드 순(화상 → … → 충전 → 범용)으로 정렬됩니다.'
+  }[type];
+  document.getElementById('giftSearch').value = '';
+  renderGiftPicker();
+  document.getElementById('giftDlg').showModal();
+}
+function renderGiftPicker(){
+  const all = slotCandidates(giftPick).sort(giftSort);
+  const kws = GIFT_KW.filter(([k])=>all.some(g=>(g.keyword || '') === k));
+  document.getElementById('giftFilter').innerHTML = kws.length > 1
+    ? `<button type="button" class="chip${giftFilterKw === null ? ' on' : ''}" data-gift-kw="*">전체</button>` +
+      kws.map(([k,ko])=>`<button type="button" class="chip${giftFilterKw === k ? ' on' : ''}" data-gift-kw="${k}">${ko}</button>`).join('')
+    : '';
+  const q = document.getElementById('giftSearch').value.trim().toLowerCase();
+  const sel = new Set(slotIds(giftPick));
+  const list = all.filter(g=>(giftFilterKw === null || (g.keyword || '') === giftFilterKw)
+    && (!q || g.name.toLowerCase().includes(q) || g.en.toLowerCase().includes(q)));
+  let prev = null;
+  document.getElementById('giftPick').innerHTML = list.map(g=>{
+    const head = prev !== (g.keyword || '') ? `<h4>${GIFT_KW_KO[g.keyword || ''] || g.keyword}</h4>` : '';
+    prev = g.keyword || '';
+    return head + `<button type="button" class="${sel.has(g.id) ? 'on' : ''}" data-pick-gift="${esc(g.id)}" aria-pressed="${sel.has(g.id)}">${giftIco(g)}<span>${esc(g.name)}</span></button>`;
+  }).join('') || `<p class="hint">${giftList.length ? '고를 수 있는 기프트가 없습니다.' : '기프트 데이터가 아직 수집되지 않았습니다.'}</p>`;
+}
+function toggleGift(id){
+  const ids = slotIds(giftPick), k = ids.indexOf(id);
+  if(k >= 0) ids.splice(k, 1); else ids.push(id);
+  savePlan(); renderGiftPicker(); renderFloors();
+}
+
+/* 기프트 효과 말풍선 */
+function showGiftTip(el){
+  const g = giftById[el.dataset.giftTip], tip = document.getElementById('giftTip');
+  if(!g){ tip.style.display = 'none'; return; }
+  const meta = [g.tier && '등급 ' + g.tier, GIFT_KW_KO[g.keyword || ''], g.cost != null && g.cost !== '' ? '가격 ' + g.cost : ''].filter(Boolean).join(' · ');
+  tip.innerHTML = `<b>${esc(g.name)}</b><small>${esc(meta)}${g.ko ? '' : ' · ' + esc(g.en)}</small>${esc(g.desc || '효과 설명이 아직 없습니다.')}`;
+  tip.style.display = 'block';
+  const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = Math.min(window.innerWidth - w - 8, Math.max(8, r.left + r.width / 2 - w / 2));
+  let y = r.top - h - 8;
+  if(y < 8) y = r.bottom + 8;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+document.addEventListener('mouseover', e=>{
+  const el = e.target.closest('[data-gift-tip]');
+  if(el) showGiftTip(el); else document.getElementById('giftTip').style.display = 'none';
+});
+document.addEventListener('scroll', ()=>{ document.getElementById('giftTip').style.display = 'none'; }, true);
+
 function renderGifts(){
   const box = document.getElementById('gifts');
   box.innerHTML = plan.gifts.map((g,i)=>`
@@ -1019,12 +1255,24 @@ document.addEventListener('change', (e)=>{
   }
 });
 document.addEventListener('click', (e)=>{
+  const slot = e.target.closest('[data-gift-slot]');
+  if(slot){ openGiftPicker(slot.dataset.giftSlot, +slot.dataset.slotFloor); return; }
   const t = e.target.closest('button');
   if(!t) return;
+  if(t.dataset.packSlot !== undefined){ openPackPicker(+t.dataset.packSlot); return; }
+  if(t.dataset.packTab){ packTab = t.dataset.packTab; renderPackPicker(); return; }
+  if(t.dataset.pickPack){
+    const f = plan.floors[packFloor];
+    if(f.pack !== t.dataset.pickPack) f.packGifts = [];
+    f.pack = t.dataset.pickPack; f.packMode = packTab;
+    savePlan(); renderFloors(); document.getElementById('packDlg').close(); return;
+  }
+  if(t.dataset.pickGift){ toggleGift(t.dataset.pickGift); return; }
+  if(t.dataset.giftKw){ giftFilterKw = t.dataset.giftKw === '*' ? null : t.dataset.giftKw; renderGiftPicker(); return; }
   if(t.dataset.kw){
     const k = t.dataset.kw, i = plan.keywords.indexOf(k);
     if(i >= 0) plan.keywords.splice(i,1); else plan.keywords.push(k);
-    savePlan(); renderKeywords();
+    savePlan(); renderKeywords(); renderFloors();
   } else if(t.dataset.floorDel !== undefined){
     const i = +t.dataset.floorDel;
     if(!confirm((i+1) + '층 계획을 삭제할까요?')) return;
@@ -1037,8 +1285,24 @@ document.addEventListener('click', (e)=>{
 });
 
 document.getElementById('addFloor').addEventListener('click', ()=>{
-  plan.floors.push({title:'', battle:'', shop:'', done:false});
+  if(plan.floors.length >= MAX_FLOORS) return;
+  plan.floors.push(newFloor());
   savePlan(); renderFloors();
+});
+document.addEventListener('keydown', e=>{
+  const slot = e.target.closest && e.target.closest('[data-gift-slot]');
+  if(slot && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); openGiftPicker(slot.dataset.giftSlot, +slot.dataset.slotFloor); }
+});
+document.getElementById('giftSearch').addEventListener('input', renderGiftPicker);
+document.getElementById('giftSearch').addEventListener('keydown', e=>{ if(e.key === 'Enter') e.preventDefault(); });
+document.getElementById('packClear').addEventListener('click', ()=>{
+  const f = plan.floors[packFloor];
+  f.pack = ''; f.packMode = ''; f.packGifts = [];
+  savePlan(); renderFloors(); document.getElementById('packDlg').close();
+});
+document.getElementById('giftClearSlot').addEventListener('click', ()=>{
+  slotIds(giftPick).length = 0;
+  savePlan(); renderGiftPicker(); renderFloors();
 });
 function addGift(){
   const inp = document.getElementById('giftInput');
@@ -1193,10 +1457,14 @@ function buildPlanText(){
   }
   L.push('', '[층별 계획]');
   plan.floors.forEach((f,i)=>{
-    L.push((f.done ? '☑ ' : '☐ ') + (i+1) + '층' + (f.title ? ' : ' + f.title : ''));
+    const pk = packById[f.pack], md = PACK_MODES.find(m=>m.id === f.packMode);
+    L.push((f.done ? '☑ ' : '☐ ') + (i+1) + '층' + (pk ? ' [' + (md ? md.label + ' ' : '') + pk.name + ']' : '') + (f.title ? ' : ' + f.title : ''));
+    if(f.packGifts.length) L.push('   테마팩 기프트 : ' + giftsOf(f.packGifts).map(g=>g.name).join(', '));
+    if(f.deckGifts.length) L.push('   덱 기프트 : ' + giftsOf(f.deckGifts).map(g=>g.name).join(', '));
     if(f.battle) L.push('   전투/노드 : ' + f.battle.replace(/\n/g, ' / '));
     if(f.shop) L.push('   상점/기프트 : ' + f.shop.replace(/\n/g, ' / '));
   });
+  if(plan.commonGifts.length) L.push('범용 기프트(전 층 공유) : ' + giftsOf(plan.commonGifts).map(g=>g.name).join(', '));
   if(plan.gifts.length){
     L.push('', '[E.G.O 기프트 목표]');
     plan.gifts.forEach(g=>L.push((g.got ? '☑ ' : '☐ ') + g.name + (g.memo ? ' - ' + g.memo : '')));

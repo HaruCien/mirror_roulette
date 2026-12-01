@@ -371,6 +371,11 @@
   }
   .floor.done{opacity:.6;}
   .floor-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  .five-run{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:12.5px;color:var(--ink-dim);cursor:pointer;}
+  .five-run[hidden]{display:none;}
+  .fmode{font-style:normal;font-size:11px;padding:1px 6px;border-radius:2px;border:1px solid var(--line);color:var(--ink-dim);margin-left:4px;vertical-align:middle;}
+  .fmode.hard{color:#e7a24a;border-color:#6b4a22;}
+  .fmode.extreme{color:#e05a5a;border-color:#6b2626;}
   .floor-head .label{font-family:var(--serif);color:var(--gold);font-size:14px;white-space:nowrap;}
   .floor-head input[type=text]{flex:1;}
   .floor-body{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
@@ -492,6 +497,10 @@
       <label class="field"><span>목표</span>
         <input type="text" id="pGoal" data-bind="goal" placeholder="예: 클리어 / 특정 기프트 확보 / 보상 수령">
       </label>
+    </div>
+    <div class="field" style="margin-top:12px;"><span>목표 난이도 (노말 5층 · 하드 10층 · 익스트림 15층으로 층이 만들어집니다)</span>
+      <div class="chips" id="diffChips"></div>
+      <label class="five-run" id="fiveRunWrap"><input type="checkbox" id="fiveRun"> 5층런: 3층을 마치고 4층부터 하드로 변경 (5층까지만 진행)</label>
     </div>
     <div class="field" style="margin-top:12px;"><span>주력 키워드 (여러 개 선택 가능)</span>
       <div class="chips" id="keywordChips"></div>
@@ -710,6 +719,7 @@ const LAST_RESULT_KEY = 'mdr-last-result';         // 룰렛 페이지가 저장
 const ADMIN_API_BASE = 'https://mirror-roulette-admin.mirror-roulette-admin.workers.dev';
 
 const MAX_FLOORS = 15;             // 노말 1~5층, 하드 1~10층, 익스트림 11~15층
+const DIFF_FLOORS = {normal:5, hard:10, extreme:15};   // 난이도를 고르면 기본으로 만들어지는 층 수
 const PACK_MODES = [{id:'normal', label:'노말'}, {id:'hard', label:'하드'}, {id:'extreme', label:'익스트림'}];
 // 기프트 키워드: 정렬 순서이자 한국어 표시 (범용은 맨 뒤)
 const GIFT_KW = [['burn','화상'],['bleed','출혈'],['tremor','진동'],['rupture','파열'],['sinking','침잠'],['poise','호흡'],['charge','충전'],
@@ -722,6 +732,7 @@ function newFloor(){ return {title:'', pack:'', packMode:'', packGifts:[], deckG
 function emptyPlan(){
   return {
     title:'', goal:'', keywords:[], memo:'',
+    difficulty:'normal', fiveRun:false,   // 목표 난이도, 5층런(노말 3층 이후 4층부터 하드)
     party:{},                       // {sinnerId:{identity, note, ego:{zayin,teth,he,waw,aleph}}}
     view:{mode:'deck', layout:'stack'},   // 덱 편집 / 순서 편성, 위아래 / 나란히
     order:[],                       // 편성 순서: 카드를 클릭한 순서대로 [sinnerId, ...]
@@ -1065,6 +1076,31 @@ function giftRow(list){
     return sep + giftIco(g);
   }).join('');
 }
+// 이 층이 어느 난이도의 테마팩 풀을 쓰는지
+function floorMode(n){
+  const d = plan.difficulty || 'normal';
+  if(d === 'normal'){
+    if(plan.fiveRun) return n <= 3 ? 'normal' : 'hard';
+    return n <= 5 ? 'normal' : n <= 10 ? 'hard' : 'extreme';
+  }
+  return n <= 10 ? 'hard' : 'extreme';
+}
+function maxFloors(){ return plan.difficulty === 'normal' && plan.fiveRun ? 5 : MAX_FLOORS; }
+function floorHasData(f){ return !!(f.title || f.pack || f.packGifts.length || f.deckGifts.length || f.done || f.battle || f.shop); }
+// 층 수를 target으로 맞춤. 지워질 층에 내용이 있으면 먼저 확인
+function resizeFloors(target){
+  const cut = plan.floors.slice(target);
+  if(cut.some(floorHasData) && !confirm((target+1) + '층 이후의 계획이 지워집니다. 계속할까요?')) return false;
+  plan.floors = plan.floors.slice(0, target);
+  while(plan.floors.length < target) plan.floors.push(newFloor());
+  return true;
+}
+function renderDifficulty(){
+  document.getElementById('diffChips').innerHTML = PACK_MODES.map(m=>
+    `<button type="button" class="chip${plan.difficulty === m.id ? ' on' : ''}" data-diff="${m.id}" aria-pressed="${plan.difficulty === m.id}">${m.label}</button>`).join('');
+  document.getElementById('fiveRunWrap').hidden = plan.difficulty !== 'normal';
+  document.getElementById('fiveRun').checked = !!plan.fiveRun;
+}
 function floorModes(n){ return PACK_MODES.filter(m=>packList.some(p=>(p.floors[m.id] || []).includes(n))); }
 function renderFloors(){
   const box = document.getElementById('floors');
@@ -1075,11 +1111,12 @@ function renderFloors(){
     const n = i + 1, pk = packById[f.pack];
     const mode = PACK_MODES.find(m=>m.id === f.packMode);
     const packGifts = giftsOf(f.packGifts), deckGifts = giftsOf(f.deckGifts);
+    const fm = floorMode(n), fmLabel = (PACK_MODES.find(m=>m.id === fm) || {}).label;
     return `
     <div class="floor${f.done ? ' done' : ''}" data-floor="${i}">
       <div class="floor-head">
         <input type="checkbox" data-floor-done="${i}" ${f.done ? 'checked' : ''} aria-label="${n}층 완료">
-        <span class="label">${n}층</span>
+        <span class="label">${n}층<i class="fmode ${fm}">${fmLabel}</i></span>
         <input type="text" data-floor="${i}" data-field="title" value="${esc(f.title)}" placeholder="이 층의 메모 (예: 상점에서 기프트 합성)">
         <button type="button" class="x" data-floor-del="${i}" title="이 층 삭제" aria-label="${n}층 삭제">×</button>
       </div>
@@ -1106,25 +1143,28 @@ function renderFloors(){
     </div>`;
   }).join('') || '<p class="hint">등록된 층이 없습니다. 오른쪽 위의 "층 추가"를 눌러 주세요.</p>';
   if(noData && plan.floors.length) box.insertAdjacentHTML('afterbegin', '<p class="hint">기프트·테마팩 데이터를 불러오는 중이거나 아직 수집되지 않았습니다.</p>');
-  document.getElementById('addFloor').disabled = plan.floors.length >= MAX_FLOORS;
+  const addBtn = document.getElementById('addFloor');
+  addBtn.disabled = plan.floors.length >= maxFloors();
+  addBtn.title = plan.fiveRun && plan.difficulty === 'normal' ? '5층런은 중간에 난이도를 바꿨으므로 5층 이후로 층을 추가할 수 없습니다' : '';
 }
 
 /* 테마팩 고르기 */
 let packFloor = null, packTab = 'normal';
 function openPackPicker(i){
   packFloor = i;
-  const n = i + 1, modes = floorModes(n), f = plan.floors[i];
-  packTab = modes.some(m=>m.id === f.packMode) ? f.packMode : (modes[0] || PACK_MODES[0]).id;
+  const n = i + 1;
+  packTab = floorMode(n);
   document.getElementById('packTitle').textContent = n + '층 테마팩 선택';
   renderPackPicker();
   document.getElementById('packDlg').showModal();
 }
 function renderPackPicker(){
-  const n = packFloor + 1, f = plan.floors[packFloor], modes = floorModes(n);
+  const n = packFloor + 1, f = plan.floors[packFloor], fm = floorMode(n);
+  const fmLabel = (PACK_MODES.find(m=>m.id === fm) || {}).label;
   document.getElementById('packTabs').innerHTML = PACK_MODES.map(m=>{
-    const ok = modes.includes(m);
+    const ok = m.id === fm;   // 목표 난이도에 따라 이 층에서 나오는 난이도만 고를 수 있음
     return `<button type="button" class="chip${m.id === packTab ? ' on' : ''}" data-pack-tab="${m.id}" ${ok ? '' : 'disabled'}
-      title="${ok ? '' : n + '층에는 ' + m.label + ' 테마팩이 없습니다'}">${m.label}</button>`;
+      title="${ok ? '' : '이 층은 ' + fmLabel + ' 테마팩이 나오는 층입니다'}">${m.label}</button>`;
   }).join('');
   const list = packList.filter(p=>(p.floors[packTab] || []).includes(n));
   document.getElementById('packPick').innerHTML = list.map(p=>
@@ -1230,7 +1270,7 @@ function renderAll(){
   document.getElementById('pTitle').value = plan.title;
   document.getElementById('pGoal').value = plan.goal;
   document.getElementById('pMemo').value = plan.memo;
-  renderKeywords(); refreshPartyInputs(); renderView(); renderFloors(); renderGifts(); renderTodos();
+  renderDifficulty(); renderKeywords(); refreshPartyInputs(); renderView(); renderFloors(); renderGifts(); renderTodos();
 }
 
 /* ---------- 입력 처리 (이벤트 위임) ---------- */
@@ -1279,6 +1319,15 @@ document.addEventListener('click', (e)=>{
   }
   if(t.dataset.pickGift){ toggleGift(t.dataset.pickGift); return; }
   if(t.dataset.giftKw){ giftFilterKw = t.dataset.giftKw === '*' ? null : t.dataset.giftKw; renderGiftPicker(); return; }
+  if(t.dataset.diff){
+    const d = t.dataset.diff;
+    if(d === plan.difficulty) return;
+    const fiveRun = d === 'normal' ? plan.fiveRun : false;
+    const prev = [plan.difficulty, plan.fiveRun];
+    plan.difficulty = d; plan.fiveRun = fiveRun;
+    if(!resizeFloors(fiveRun ? 5 : DIFF_FLOORS[d])){ [plan.difficulty, plan.fiveRun] = prev; return; }
+    savePlan(); renderDifficulty(); renderFloors(); return;
+  }
   if(t.dataset.kw){
     const k = t.dataset.kw, i = plan.keywords.indexOf(k);
     if(i >= 0) plan.keywords.splice(i,1); else plan.keywords.push(k);
@@ -1295,7 +1344,10 @@ document.addEventListener('click', (e)=>{
 });
 
 document.getElementById('addFloor').addEventListener('click', ()=>{
-  if(plan.floors.length >= MAX_FLOORS) return;
+  if(plan.floors.length >= maxFloors()){
+    if(plan.fiveRun && plan.difficulty === 'normal') toast('5층런은 중간에 난이도를 바꿨으므로 5층 이후로 층을 추가할 수 없습니다.');
+    return;
+  }
   plan.floors.push(newFloor());
   savePlan(); renderFloors();
 });
@@ -1304,6 +1356,12 @@ document.addEventListener('keydown', e=>{
   if(slot && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); openGiftPicker(slot.dataset.giftSlot, +slot.dataset.slotFloor); }
 });
 document.getElementById('giftSearch').addEventListener('input', renderGiftPicker);
+document.getElementById('fiveRun').addEventListener('change', e=>{
+  const on = e.target.checked;
+  if(on && !resizeFloors(5)){ e.target.checked = false; return; }
+  plan.fiveRun = on;
+  savePlan(); renderFloors();
+});
 document.getElementById('giftSearch').addEventListener('keydown', e=>{ if(e.key === 'Enter') e.preventDefault(); });
 document.getElementById('packClear').addEventListener('click', ()=>{
   const f = plan.floors[packFloor];
@@ -1465,7 +1523,7 @@ function buildPlanText(){
     L.push('출전 : ' + plan.order.slice(0, ACTIVE_SLOTS).map((id,i)=>(i+1) + ' ' + nm(id)).join(' → '));
     if(plan.order.length > ACTIVE_SLOTS) L.push('예비 : ' + plan.order.slice(ACTIVE_SLOTS).map((id,i)=>(i+1+ACTIVE_SLOTS) + ' ' + nm(id)).join(' → '));
   }
-  L.push('', '[층별 계획]');
+  L.push('', '[층별 계획] ' + ((PACK_MODES.find(m=>m.id === plan.difficulty) || {}).label || '') + (plan.difficulty === 'normal' && plan.fiveRun ? ' (5층런: 4층부터 하드)' : ''));
   plan.floors.forEach((f,i)=>{
     const pk = packById[f.pack], md = PACK_MODES.find(m=>m.id === f.packMode);
     L.push((f.done ? '☑ ' : '☐ ') + (i+1) + '층' + (pk ? ' [' + (md ? md.label + ' ' : '') + pk.name + ']' : '') + (f.title ? ' : ' + f.title : ''));

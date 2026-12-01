@@ -1,0 +1,2516 @@
+{
+  "packs": [
+    {
+      "id": "the-forgotten",
+      "name": "잊혀진 자들",
+      "en": "The Forgotten",
+      "ko": true,
+      "img": "themepacks/the-forgotten.webp",
+      "floors": {
+        "normal": [
+          1
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "the-outcast",
+      "name": "속하지 못하는",
+      "en": "The Outcast",
+      "ko": true,
+      "img": "themepacks/the-outcast.webp",
+      "floors": {
+        "normal": [
+          1
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": [
+        "Contained Maggots",
+        "Ebony Brooch"
+      ]
+    },
+    {
+      "id": "flat-broke-gamblers",
+      "name": "카지노 푸어",
+      "en": "Flat-broke Gamblers",
+      "ko": true,
+      "img": "themepacks/flat-broke-gamblers.webp",
+      "floors": {
+        "normal": [
+          1,
+          2
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "automated-factory",
+      "name": "공장 자동화",
+      "en": "Automated Factory",
+      "ko": true,
+      "img": "themepacks/automated-factory.webp",
+      "floors": {
+        "normal": [
+          1,
+          2
+        ],
+        "hard": [
+          1,
+          2
+        ]
+      },
+      "gifts": [
+        "Made-to-Order",
+        "Haunted Shoes"
+      ]
+    },
+    {
+      "id": "the-unloving",
+      "name": "사랑할 수 없는",
+      "en": "The Unloving",
+      "ko": true,
+      "img": "themepacks/the-unloving.webp",
+      "floors": {
+        "normal": [
+          1,
+          2
+        ],
+        "hard": [
+          1,
+          2
+        ]
+      },
+      "gifts": [
+        "Frozen Cries",
+        "The Measure of Frost"
+      ]
+    },
+    {
+      "id": "nagel-und-hammer",
+      "name": "못과 망치",
+      "en": "Nagel und Hammer",
+      "ko": true,
+      "img": "themepacks/nagel-und-hammer.webp",
+      "floors": {
+        "normal": [
+          1
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "faith-erosion",
+      "name": "신앙과 침식",
+      "en": "Faith & Erosion",
+      "ko": true,
+      "img": "themepacks/faith-erosion.webp",
+      "floors": {
+        "normal": [
+          1,
+          2
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": [
+        "Nagel und Hammer Scriptures 2",
+        "Blood-red Mane"
+      ]
+    },
+    {
+      "id": "the-unconfronting",
+      "name": "마주하지 않는",
+      "en": "The Unconfronting",
+      "ko": true,
+      "img": "themepacks/the-unconfronting.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2,
+          3
+        ]
+      },
+      "gifts": [
+        "Squalidity"
+      ]
+    },
+    {
+      "id": "nest-workshop-and-technology",
+      "name": "둥지, 공방, 기술",
+      "en": "Nest, Workshop, and Technology",
+      "ko": true,
+      "img": "themepacks/nest-workshop-and-technology.webp",
+      "floors": {
+        "normal": [
+          1,
+          2
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "falling-flowers",
+      "name": "낙화",
+      "en": "Falling Flowers",
+      "ko": true,
+      "img": "themepacks/falling-flowers.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2,
+          3
+        ]
+      },
+      "gifts": [
+        "Spicebush Branch",
+        "Kaleidoscope"
+      ]
+    },
+    {
+      "id": "tearful-things",
+      "name": "흘리는 것들",
+      "en": "Tearful Things",
+      "ko": true,
+      "img": "themepacks/tearful-things.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "lake-world",
+      "name": "레이크 월드",
+      "en": "Lake World",
+      "ko": true,
+      "img": "themepacks/lake-world.webp",
+      "floors": {
+        "normal": [
+          2
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "crawling-abyss",
+      "name": "기어오는 심연",
+      "en": "Crawling Abyss",
+      "ko": true,
+      "img": "themepacks/crawling-abyss.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Town-protecting Harpoon",
+        "Cetacean Heart"
+      ]
+    },
+    {
+      "id": "dregs-of-the-manor",
+      "name": "저택의 부산물",
+      "en": "Dregs of the Manor",
+      "ko": true,
+      "img": "themepacks/dregs-of-the-manor.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          1
+        ]
+      },
+      "gifts": [
+        "Broken Violin",
+        "Manor-shaped Music Box"
+      ]
+    },
+    {
+      "id": "a-certain-world",
+      "name": "어느 세계",
+      "en": "A Certain World",
+      "ko": true,
+      "img": "themepacks/a-certain-world.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Chief Butler's Secret Arts"
+      ]
+    },
+    {
+      "id": "charm-wander-doubt",
+      "name": "현혹, 방황, 불신",
+      "en": "Charm, Wander, Doubt",
+      "ko": true,
+      "img": "themepacks/charm-wander-doubt.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Thermal Weapon",
+        "Stolen Fixer Magazine",
+        "Spiderweb Entangled in Red"
+      ]
+    },
+    {
+      "id": "storefront-campout",
+      "name": "Storefront Campout",
+      "en": "Storefront Campout",
+      "ko": false,
+      "img": "themepacks/storefront-campout.webp",
+      "floors": {
+        "normal": [
+          3,
+          4
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "hell-s-chicken",
+      "name": "헬스치킨",
+      "en": "Hell's Chicken",
+      "ko": true,
+      "img": "themepacks/hell-s-chicken.webp",
+      "floors": {
+        "normal": [
+          2
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": [
+        "Hot ‘n Juicy Drumstick",
+        "Contaminated Needle & Thread",
+        "Dry-to-the-Bone Breast",
+        "Tango Marinade",
+        "Sharp Needle & Thread"
+      ]
+    },
+    {
+      "id": "s-e-a",
+      "name": "우.미.다",
+      "en": "S.E.A.",
+      "ko": true,
+      "img": "themepacks/s-e-a.webp",
+      "floors": {
+        "normal": [
+          2
+        ],
+        "hard": [
+          2,
+          3
+        ]
+      },
+      "gifts": [
+        "Oil-gunked Spanner",
+        "Trash Crab Brain Wine",
+        "Twinkling Scrap"
+      ]
+    },
+    {
+      "id": "miracle-in-district-20",
+      "name": "20번구의 기적",
+      "en": "Miracle in District 20",
+      "ko": true,
+      "img": "themepacks/miracle-in-district-20.webp",
+      "floors": {
+        "normal": [
+          4
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Pom-pom Hat",
+        "Huge Gift Sack",
+        "Sad Plushie"
+      ]
+    },
+    {
+      "id": "yield-my-flesh-to-claim-their-bones",
+      "name": "육참골단",
+      "en": "Yield My Flesh to Claim Their Bones",
+      "ko": true,
+      "img": "themepacks/yield-my-flesh-to-claim-their-bones.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Fractured Blade",
+        "Broken Blade",
+        "Ragged Bamboo Hat",
+        "Rusted Hilt",
+        "Red Tassel",
+        "Old Dopo Robe",
+        "Black Ledger"
+      ]
+    },
+    {
+      "id": "timekilling-time",
+      "name": "시간살인시간",
+      "en": "Timekilling Time",
+      "ko": true,
+      "img": "themepacks/timekilling-time.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Silver Watch Case",
+        "Faded Watch Case",
+        "Etched Clock Hands",
+        "Rusted Clock Hands",
+        "Chalice of Trickle-down",
+        "Warning Notice",
+        "Prepaid Time Receipt"
+      ]
+    },
+    {
+      "id": "murder-on-the-warp-express",
+      "name": "워프특급 살인사건",
+      "en": "Murder on the WARP Express",
+      "ko": true,
+      "img": "themepacks/murder-on-the-warp-express.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Crystallized Blood",
+        "E-Type Dimensional Dagger",
+        "Portable Barrier Battery",
+        "Biogenerative Battery",
+        "Cardiovascular Reactive Module",
+        "Prosthetic Joint Servos",
+        "Economy Class Discount Voucher",
+        "Canned Ice Cream"
+      ]
+    },
+    {
+      "id": "lcb-regular-check-up",
+      "name": "LCB 정기검진",
+      "en": "LCB Regular Check-up",
+      "ko": true,
+      "img": "themepacks/lcb-regular-check-up.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Combustion Gloves",
+        "Re-ignition Plug",
+        "Embers",
+        "Spiked Combat Boots",
+        "Enhancer Mk.4",
+        "Twigs",
+        "Regular Operational Gear",
+        "Operation Authorization Card"
+      ]
+    },
+    {
+      "id": "nocturnal-sweeping",
+      "name": "심야청소",
+      "en": "Nocturnal Sweeping",
+      "ko": true,
+      "img": "themepacks/nocturnal-sweeping.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Strange Glyph Talisman",
+        "Harestride",
+        "Strange Glyph Inscriptions",
+        "Shadow Bamboo Hat",
+        "Enh. Tattoos - The Middle",
+        "Chains of Loyalty",
+        "Swishing Fuel Tank"
+      ]
+    },
+    {
+      "id": "nocturnal-sweeping-bokgak",
+      "name": "심야청소 (복각)",
+      "en": "Nocturnal Sweeping BokGak",
+      "ko": true,
+      "img": "themepacks/nocturnal-sweeping-bokgak.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Heishou Bolus - Mao",
+        "Strange Glyph Talisman",
+        "Harestride",
+        "Strange Glyph Inscriptions",
+        "Shadow Bamboo Hat",
+        "Boombox of Dramatic Entrances",
+        "Enh. Tattoos - The Middle",
+        "Chains of Loyalty",
+        "Swishing Fuel Tank"
+      ]
+    },
+    {
+      "id": "spring-cultivation",
+      "name": "절차탁춘",
+      "en": "Spring Cultivation",
+      "ko": true,
+      "img": "themepacks/spring-cultivation.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Bloodflame Sword",
+        "Blackiron Barding",
+        "Virtue - Zhi (智)",
+        "Virtue - Yong (勇)",
+        "Virtue - Ren (仁)",
+        "Red Cloth that Closes the Heart",
+        "Shaoxing Wine"
+      ]
+    },
+    {
+      "id": "twining-threads",
+      "name": "타래 엮기",
+      "en": "Twining Threads",
+      "ko": true,
+      "img": "themepacks/twining-threads.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Artwork- Ferity",
+        "Artwork- Pulsation",
+        "The Middle Styled Knuckle-dusters",
+        "Universal Skeleton",
+        "Unoccupied Birdcage",
+        "Universal Instinct"
+      ]
+    },
+    {
+      "id": "mnestic-experience",
+      "name": "경험기억",
+      "en": "Mnestic Experience",
+      "ko": true,
+      "img": "themepacks/mnestic-experience.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "N Corp. Service des Clous Briefcase",
+        "Ohra Bond",
+        "Flagroot Cane Sword",
+        "Crushed Wooden Manacle",
+        "Unadorned Sword-guard",
+        "Baekja Water Dropper"
+      ]
+    },
+    {
+      "id": "the-noon-of-violet",
+      "name": "자색 정오의 시련",
+      "en": "The Noon of Violet",
+      "ko": true,
+      "img": "themepacks/the-noon-of-violet.webp",
+      "floors": {
+        "normal": [
+          4
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Filial Love",
+        "Mental Corruption Boosting Gas",
+        "Leaked Enkephalin",
+        "Rest",
+        "Misaligned Transistor",
+        "Hardship",
+        "Crown of Thorns"
+      ]
+    },
+    {
+      "id": "full-stopped-by-a-bullet",
+      "name": "탄환이 찍은 마침표",
+      "en": "Full-Stopped by a Bullet",
+      "ko": true,
+      "img": "themepacks/full-stopped-by-a-bullet.webp",
+      "floors": {
+        "normal": [
+          4
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Implicit Contract Renewal",
+        "Darkflame Smoking Pipe",
+        "Equalizer",
+        "Swift Command",
+        "Gear Shrapnel",
+        "CQC Manual"
+      ]
+    },
+    {
+      "id": "hatred-and-despair",
+      "name": "증오와 절망",
+      "en": "Hatred and Despair",
+      "ko": true,
+      "img": "themepacks/hatred-and-despair.webp",
+      "floors": {
+        "normal": [
+          3,
+          4
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "Ashen Constellation's Blessing",
+        "The Unchosen",
+        "Sword Sharpened with Tears",
+        "Magical Girl's Lovely Gift",
+        "Spent Use, Forming Hate",
+        "Trauma Shield",
+        "Value Disposal"
+      ]
+    },
+    {
+      "id": "the-dusk-of-amber",
+      "name": "호박색 어스름의 시련",
+      "en": "The Dusk of Amber",
+      "ko": true,
+      "img": "themepacks/the-dusk-of-amber.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Royal Jelly Perfume",
+        "Beak-shaped Necklace",
+        "Harmonics",
+        "Walking Bass",
+        "Pink Petals",
+        "Staticky Two-way Radio",
+        "Still-warm Coffee"
+      ]
+    },
+    {
+      "id": "the-wedge-in-the-wake-of-dawnbreak",
+      "name": "The Wedge in the Wake of Dawnbreak",
+      "en": "The Wedge in the Wake of Dawnbreak",
+      "ko": false,
+      "img": "themepacks/the-wedge-in-the-wake-of-dawnbreak.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Black Tricorne",
+        "Backup Body Adaptation Device",
+        "Carefully-selected Medicinal Herbs",
+        "White Cravat",
+        "Broken Spearhead",
+        "Role Model"
+      ]
+    },
+    {
+      "id": "slicers-dicers",
+      "name": "가르고 베는 이들",
+      "en": "Slicers & Dicers",
+      "ko": true,
+      "img": "themepacks/slicers-dicers.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "to-be-cleaved",
+      "name": "베어낼 것",
+      "en": "To be Cleaved",
+      "ko": true,
+      "img": "themepacks/to-be-cleaved.webp",
+      "floors": {
+        "normal": [
+          2,
+          3
+        ],
+        "hard": [
+          1,
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "piercers-penetrators",
+      "name": "꿰고 뚫는 이들",
+      "en": "Piercers & Penetrators",
+      "ko": true,
+      "img": "themepacks/piercers-penetrators.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "to-be-pierced",
+      "name": "꿰뚫을 것",
+      "en": "To be Pierced",
+      "ko": true,
+      "img": "themepacks/to-be-pierced.webp",
+      "floors": {
+        "normal": [
+          2,
+          3
+        ],
+        "hard": [
+          1,
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "crushers-breakers",
+      "name": "부수고 깨뜨릴 이들",
+      "en": "Crushers & Breakers",
+      "ko": true,
+      "img": "themepacks/crushers-breakers.webp",
+      "floors": {
+        "normal": [
+          5
+        ],
+        "hard": [
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "to-be-crushed",
+      "name": "바스라질 것",
+      "en": "To be Crushed",
+      "ko": true,
+      "img": "themepacks/to-be-crushed.webp",
+      "floors": {
+        "normal": [
+          2,
+          3
+        ],
+        "hard": [
+          1,
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "repressed-wrath",
+      "name": "억눌린 분노",
+      "en": "Repressed Wrath",
+      "ko": true,
+      "img": "themepacks/repressed-wrath.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "emotional-repression",
+      "name": "감정에 짓눌리는 것",
+      "en": "Emotional Repression",
+      "ko": true,
+      "img": "themepacks/emotional-repression.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "addicting-lust",
+      "name": "빠져드는 색욕",
+      "en": "Addicting Lust",
+      "ko": true,
+      "img": "themepacks/addicting-lust.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "emotional-seduction",
+      "name": "감정에 홀리는 것",
+      "en": "Emotional Seduction",
+      "ko": true,
+      "img": "themepacks/emotional-seduction.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "treadwheel-sloth",
+      "name": "헛도는 나태",
+      "en": "Treadwheel Sloth",
+      "ko": true,
+      "img": "themepacks/treadwheel-sloth.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "emotional-indolence",
+      "name": "감정 앞에 게으른 것",
+      "en": "Emotional Indolence",
+      "ko": true,
+      "img": "themepacks/emotional-indolence.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "devoured-gluttony",
+      "name": "먹어치운 탐식",
+      "en": "Devoured Gluttony",
+      "ko": true,
+      "img": "themepacks/devoured-gluttony.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "emotional-craving",
+      "name": "감정에 굶주린 것",
+      "en": "Emotional Craving",
+      "ko": true,
+      "img": "themepacks/emotional-craving.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "degraded-gloom",
+      "name": "전락하는 우울",
+      "en": "Degraded Gloom",
+      "ko": true,
+      "img": "themepacks/degraded-gloom.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "emotional-flood",
+      "name": "감정에 침수된 것",
+      "en": "Emotional Flood",
+      "ko": true,
+      "img": "themepacks/emotional-flood.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "vain-pride",
+      "name": "허세짙은 오만",
+      "en": "Vain Pride",
+      "ko": true,
+      "img": "themepacks/vain-pride.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": [
+        "For You Who Love the City"
+      ]
+    },
+    {
+      "id": "emotional-subservience",
+      "name": "감정에 복종한 것",
+      "en": "Emotional Subservience",
+      "ko": true,
+      "img": "themepacks/emotional-subservience.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "insignificant-envy",
+      "name": "초라한 질투",
+      "en": "Insignificant Envy",
+      "ko": true,
+      "img": "themepacks/insignificant-envy.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          3,
+          4
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "emotional-judgment",
+      "name": "감정으로 평가된 것",
+      "en": "Emotional Judgment",
+      "ko": true,
+      "img": "themepacks/emotional-judgment.webp",
+      "floors": {
+        "normal": [
+          3
+        ],
+        "hard": [
+          2
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "pilgrimage-of-compassion",
+      "name": "선의의 순례",
+      "en": "Pilgrimage of Compassion",
+      "ko": true,
+      "img": "themepacks/pilgrimage-of-compassion.webp",
+      "floors": {
+        "normal": [
+          4,
+          5
+        ],
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Sea Terror Notes",
+        "Goldforged Compass",
+        "Silver Key Bundle",
+        "Sea Terror Jerky",
+        "Brilliant Lamplight",
+        "Aged Sheet Music",
+        "Metal Construct",
+        "Moonmirror Wine Cup",
+        "Classical-design Letter Opener"
+      ]
+    },
+    {
+      "id": "the-unchanging",
+      "name": "변하지 않는",
+      "en": "The Unchanging",
+      "ko": true,
+      "img": "themepacks/the-unchanging.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Broken Glasses"
+      ]
+    },
+    {
+      "id": "the-evil-defining",
+      "name": "악으로 규정되는",
+      "en": "The Evil Defining",
+      "ko": true,
+      "img": "themepacks/the-evil-defining.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Harpoon Prosthetic Leg"
+      ]
+    },
+    {
+      "id": "the-heartbreaking",
+      "name": "마음이 어긋나는",
+      "en": "The Heartbreaking",
+      "ko": true,
+      "img": "themepacks/the-heartbreaking.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Refraction Glass Pod",
+        "Butler Style Binding Arts"
+      ]
+    },
+    {
+      "id": "la-manchaland-re-opening",
+      "name": "다시 열린 라만차랜드",
+      "en": "La Manchaland Re-opening",
+      "ko": true,
+      "img": "themepacks/la-manchaland-re-opening.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "WB Flask",
+        "La Manchaland All-day Pass",
+        "Token of Victory",
+        "Mask of the Parade",
+        "A Drop",
+        "Devouring Cube"
+      ]
+    },
+    {
+      "id": "the-infinite-procession",
+      "name": "끝나지 않는 행렬",
+      "en": "The Infinite Procession",
+      "ko": true,
+      "img": "themepacks/the-infinite-procession.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "WB Flask",
+        "La Manchaland All-day Pass",
+        "Token of Victory",
+        "Mask of the Parade",
+        "A Drop",
+        "Devouring Cube"
+      ]
+    },
+    {
+      "id": "the-dream-ending",
+      "name": "꿈이 끝나는",
+      "en": "The Dream Ending",
+      "ko": true,
+      "img": "themepacks/the-dream-ending.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "WB Flask",
+        "La Manchaland All-day Pass",
+        "Token of Victory",
+        "Mask of the Parade",
+        "A Drop",
+        "Devouring Cube"
+      ]
+    },
+    {
+      "id": "four-houses-and-greed",
+      "name": "사대 가문과 욕망",
+      "en": "Four Houses and Greed",
+      "ko": true,
+      "img": "themepacks/four-houses-and-greed.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Lightning Axe",
+        "Tenacity Bolus"
+      ]
+    },
+    {
+      "id": "the-surrendered-witnessing",
+      "name": "바라볼 수밖에 없는",
+      "en": "The Surrendered Witnessing",
+      "ko": true,
+      "img": "themepacks/the-surrendered-witnessing.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Flower in the Mirror",
+        "Moon in the Water"
+      ]
+    },
+    {
+      "id": "textbook",
+      "name": "교본",
+      "en": "Textbook",
+      "ko": true,
+      "img": "themepacks/textbook.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Searing Hammer",
+        "Red Necktie",
+        "Tributary Cigar",
+        "Spiderweb Entangled in Red"
+      ]
+    },
+    {
+      "id": "blade-and-artwork",
+      "name": "검과 작품",
+      "en": "Blade and Artwork",
+      "ko": true,
+      "img": "themepacks/blade-and-artwork.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Pure-white Canvas",
+        "Average Artwork",
+        "Someone's Azure Blade",
+        "The Spider's Thread",
+        "Spiderweb Entangled in Red"
+      ]
+    },
+    {
+      "id": "the-unsevering",
+      "name": "끊어지지 않는",
+      "en": "The Unsevering",
+      "ko": true,
+      "img": "themepacks/the-unsevering.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Someone's Device",
+        "Providence of the Prescript",
+        "Omni-tool",
+        "Spiderweb Entangled in Red"
+      ]
+    },
+    {
+      "id": "an-anarchy-of-colors",
+      "name": "An Anarchy of Colors",
+      "en": "An Anarchy of Colors",
+      "ko": false,
+      "img": "themepacks/an-anarchy-of-colors.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "creed-of-preservation",
+      "name": "Creed of Preservation",
+      "en": "Creed of Preservation",
+      "ko": false,
+      "img": "themepacks/creed-of-preservation.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "readvent-of-gluttony",
+      "name": "Readvent of Gluttony",
+      "en": "Readvent of Gluttony",
+      "ko": false,
+      "img": "themepacks/readvent-of-gluttony.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "miracle-in-district-20-bokgak",
+      "name": "20번구의 기적 (복각)",
+      "en": "Miracle in District 20 BokGak",
+      "ko": true,
+      "img": "themepacks/miracle-in-district-20-bokgak.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Snuffed Lantern",
+        "Pom-pom Hat",
+        "Huge Gift Sack",
+        "Sad Plushie",
+        "Snuffed Candlestick",
+        "Packaging Box",
+        "Packaging Ribbon"
+      ]
+    },
+    {
+      "id": "yield-my-flesh-to-claim-their-bones-bokgak",
+      "name": "육참골단 (복각)",
+      "en": "Yield My Flesh to Claim Their Bones BokGak",
+      "ko": true,
+      "img": "themepacks/yield-my-flesh-to-claim-their-bones-bokgak.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Fractured Blade",
+        "Broken Blade",
+        "Ragged Bamboo Hat",
+        "Rusted Hilt",
+        "Red Tassel",
+        "Old Dopo Robe",
+        "Worn Hilt",
+        "Swarmcloud",
+        "Black Ledger",
+        "Hardwood Liquor Cup"
+      ]
+    },
+    {
+      "id": "timekilling-time-bokgak",
+      "name": "시간살인시간 (복각)",
+      "en": "Timekilling Time BokGak",
+      "ko": true,
+      "img": "themepacks/timekilling-time-bokgak.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Silver Watch Case",
+        "Faded Watch Case",
+        "Etched Clock Hands",
+        "Rusted Clock Hands",
+        "Chalice of Trickle-down",
+        "Interlinked Time",
+        "Entanglement Override Sequencer",
+        "Microprecision Time Accelerator",
+        "Warning Notice",
+        "Prepaid Time Receipt",
+        "Emergency Investigator Badge"
+      ]
+    },
+    {
+      "id": "murder-on-the-warp-express-bokgak",
+      "name": "워프특급 살인사건 (복각)",
+      "en": "Murder on the WARP Express BokGak",
+      "ko": true,
+      "img": "themepacks/murder-on-the-warp-express-bokgak.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Crystallized Blood",
+        "Bloody Flesh, Fleshy Blood",
+        "Hardblood Glaive",
+        "E-Type Dimensional Dagger",
+        "Portable Barrier Battery",
+        "Biogenerative Battery",
+        "Cardiovascular Reactive Module",
+        "Prosthetic Joint Servos",
+        "Discarded Dimensional Gauntlet",
+        "W Corp. Standard Issue Cap",
+        "Economy Class Discount Voucher",
+        "Canned Ice Cream"
+      ]
+    },
+    {
+      "id": "lcb-regular-check-up-bokgak",
+      "name": "LCB 정기검진 (복각)",
+      "en": "LCB Regular Check-up BokGak",
+      "ko": true,
+      "img": "themepacks/lcb-regular-check-up-bokgak.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Trial Extraction A.B.S",
+        "Combustion Gloves",
+        "Re-ignition Plug",
+        "Embers",
+        "Trial Extraction Lantern",
+        "Spiked Combat Boots",
+        "Enhancer Mk.4",
+        "Twigs",
+        "Modified Extraction AEDD",
+        "Someone's Dropped Employee Card",
+        "Regular Operational Gear",
+        "Operation Authorization Card"
+      ]
+    },
+    {
+      "id": "line-1",
+      "name": "1호선",
+      "en": "Line 1",
+      "ko": true,
+      "img": "themepacks/line-1.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Snake Slough",
+        "False Halo"
+      ]
+    },
+    {
+      "id": "line-2",
+      "name": "2호선",
+      "en": "Line 2",
+      "ko": true,
+      "img": "themepacks/line-2.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Metronome",
+        "Bridle"
+      ]
+    },
+    {
+      "id": "line-3",
+      "name": "3호선",
+      "en": "Line 3",
+      "ko": true,
+      "img": "themepacks/line-3.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "Unhatched Embers",
+        "Contempt of the Gaze of Contempt"
+      ]
+    },
+    {
+      "id": "line-4-section-3",
+      "name": "4호선 - 제 3 구간",
+      "en": "Line 4 - Section #3",
+      "ko": true,
+      "img": "themepacks/line-4-section-3.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "Anti-Ovine Grounding Plug",
+        "Vestiges of the King"
+      ]
+    },
+    {
+      "id": "line-4-section-4",
+      "name": "4호선 - 제 4 구간",
+      "en": "Line 4 - Section #4",
+      "ko": true,
+      "img": "themepacks/line-4-section-4.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "Anti-Ovine Grounding Plug",
+        "Vestiges of the King"
+      ]
+    },
+    {
+      "id": "line-5",
+      "name": "5호선",
+      "en": "Line 5",
+      "ko": true,
+      "img": "themepacks/line-5.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "Coveting Thorn",
+        "Sorrowful Exhale",
+        "Shatterbound Cannon"
+      ]
+    },
+    {
+      "id": "unbound-wrath",
+      "name": "해방된 분노",
+      "en": "Unbound Wrath",
+      "ko": true,
+      "img": "themepacks/unbound-wrath.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Searing Brass",
+        "Wing-shaped Waxen Candle",
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "tangling-lust",
+      "name": "옭아매는 색욕",
+      "en": "Tangling Lust",
+      "ko": true,
+      "img": "themepacks/tangling-lust.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "inert-sloth",
+      "name": "멎어버린 나태",
+      "en": "Inert Sloth",
+      "ko": true,
+      "img": "themepacks/inert-sloth.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "excessive-gluttony",
+      "name": "넘쳐흐른 탐식",
+      "en": "Excessive Gluttony",
+      "ko": true,
+      "img": "themepacks/excessive-gluttony.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "sunk-gloom",
+      "name": "가라앉은 우울",
+      "en": "Sunk Gloom",
+      "ko": true,
+      "img": "themepacks/sunk-gloom.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Raincloud",
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "tyrannical-pride",
+      "name": "독선적인 오만",
+      "en": "Tyrannical Pride",
+      "ko": true,
+      "img": "themepacks/tyrannical-pride.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "pitiful-envy",
+      "name": "처량한 질투",
+      "en": "Pitiful Envy",
+      "ko": true,
+      "img": "themepacks/pitiful-envy.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Entangled Fate"
+      ]
+    },
+    {
+      "id": "burning-haze",
+      "name": "타오르는 일렁임",
+      "en": "Burning Haze",
+      "ko": true,
+      "img": "themepacks/burning-haze.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "season-of-the-flame",
+      "name": "화왕지절",
+      "en": "Season of the Flame",
+      "ko": true,
+      "img": "themepacks/season-of-the-flame.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Searing Brass",
+        "Wing-shaped Waxen Candle"
+      ]
+    },
+    {
+      "id": "trickled-sanguine-blood",
+      "name": "새어나온 적혈",
+      "en": "Trickled Sanguine Blood",
+      "ko": true,
+      "img": "themepacks/trickled-sanguine-blood.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "mountain-of-corpses-sea-of-blood",
+      "name": "시산혈해",
+      "en": "Mountain of Corpses, Sea of Blood",
+      "ko": true,
+      "img": "themepacks/mountain-of-corpses-sea-of-blood.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "dizzying-waves",
+      "name": "어지러운 파동",
+      "en": "Dizzying Waves",
+      "ko": true,
+      "img": "themepacks/dizzying-waves.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "abnormal-seismic-zone",
+      "name": "이상진역",
+      "en": "Abnormal Seismic Zone",
+      "ko": true,
+      "img": "themepacks/abnormal-seismic-zone.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "crushing-external-force",
+      "name": "부서뜨리는 외력",
+      "en": "Crushing External Force",
+      "ko": true,
+      "img": "themepacks/crushing-external-force.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "unrelenting-might",
+      "name": "파죽지세",
+      "en": "Unrelenting Might",
+      "ko": true,
+      "img": "themepacks/unrelenting-might.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "sinking-pang",
+      "name": "잠겨드는 아림",
+      "en": "Sinking Pang",
+      "ko": true,
+      "img": "themepacks/sinking-pang.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "sinking-deluge",
+      "name": "침잠쇄도",
+      "en": "Sinking Deluge",
+      "ko": true,
+      "img": "themepacks/sinking-deluge.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Raincloud"
+      ]
+    },
+    {
+      "id": "deep-sigh",
+      "name": "내쉬어진 한숨",
+      "en": "Deep Sigh",
+      "ko": true,
+      "img": "themepacks/deep-sigh.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "poised-breathing",
+      "name": "순환호흡",
+      "en": "Poised Breathing",
+      "ko": true,
+      "img": "themepacks/poised-breathing.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "rising-power-supply",
+      "name": "차오르는 동력",
+      "en": "Rising Power Supply",
+      "ko": true,
+      "img": "themepacks/rising-power-supply.webp",
+      "floors": {
+        "hard": [
+          3
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "thunder-and-lightning",
+      "name": "벽력섬전",
+      "en": "Thunder and Lightning",
+      "ko": true,
+      "img": "themepacks/thunder-and-lightning.webp",
+      "floors": {
+        "hard": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "the-b-e",
+      "name": "뽕.황",
+      "en": "The B.E.",
+      "ko": true,
+      "img": "themepacks/the-b-e.webp",
+      "floors": {
+        "hard": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Bongy Plush"
+      ]
+    },
+    {
+      "id": "n-corp-new-league-of-nine-litt-rateurs",
+      "name": "N사 신 구인회",
+      "en": "N Corp. New League of Nine Littérateurs",
+      "ko": true,
+      "img": "themepacks/n-corp-new-league-of-nine-litt-rateurs.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "efflorescing-greenery",
+      "name": "개화하는 녹림",
+      "en": "Efflorescing Greenery",
+      "ko": true,
+      "img": "themepacks/efflorescing-greenery.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "line-3-terminus",
+      "name": "3호선 - 종착역",
+      "en": "Line 3 - Terminus",
+      "ko": true,
+      "img": "themepacks/line-3-terminus.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "bridle-of-infinity",
+      "name": "영겁의 굴레",
+      "en": "Bridle of Infinity",
+      "ko": true,
+      "img": "themepacks/bridle-of-infinity.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "For You Who Love the City"
+      ]
+    },
+    {
+      "id": "s-e-a-c-r",
+      "name": "우.미.다 게.판",
+      "en": "S.E.A. C.R",
+      "ko": true,
+      "img": "themepacks/s-e-a-c-r.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "impenetrable-path",
+      "name": "끝도 없이 막힌 길",
+      "en": "Impenetrable Path",
+      "ko": true,
+      "img": "themepacks/impenetrable-path.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "who-couldn-t-be-bloodfiends",
+      "name": "혈귀가 되지 못한 자들",
+      "en": "Who Couldn't be Bloodfiends",
+      "ko": true,
+      "img": "themepacks/who-couldn-t-be-bloodfiends.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "a-beautiful-voice",
+      "name": "아름다운 목소리",
+      "en": "A Beautiful Voice",
+      "ko": true,
+      "img": "themepacks/a-beautiful-voice.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "the-dawn-of-green",
+      "name": "녹빛 여명의 시련",
+      "en": "The Dawn of Green",
+      "ko": true,
+      "img": "themepacks/the-dawn-of-green.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "into-a-certain-library-s-book",
+      "name": "어느 도서관의 어떤 책 속으로",
+      "en": "Into a Certain Library's Book",
+      "ko": true,
+      "img": "themepacks/into-a-certain-library-s-book.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "code-purple",
+      "name": "코드 퍼플",
+      "en": "Code Purple",
+      "ko": true,
+      "img": "themepacks/code-purple.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "bearers-of-weight",
+      "name": "무게를 진 자들",
+      "en": "Bearers of Weight",
+      "ko": true,
+      "img": "themepacks/bearers-of-weight.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "line-1-madness",
+      "name": "1호선 : 광기",
+      "en": "Line 1 : MADNESS",
+      "ko": true,
+      "img": "themepacks/line-1-madness.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "blessed-carnival",
+      "name": "축복의 카니발",
+      "en": "Blessed Carnival",
+      "ko": true,
+      "img": "themepacks/blessed-carnival.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "WB Flask"
+      ]
+    },
+    {
+      "id": "fairy-tale",
+      "name": "페어리테일",
+      "en": "Fairy Tale",
+      "ko": true,
+      "img": "themepacks/fairy-tale.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "bloodtinged-ichthyic-odor",
+      "name": "핏물진 비린내",
+      "en": "Bloodtinged Ichthyic Odor",
+      "ko": true,
+      "img": "themepacks/bloodtinged-ichthyic-odor.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "complete-total-extermination",
+      "name": "즉결처형의 시간",
+      "en": "Complete & Total Extermination",
+      "ko": true,
+      "img": "themepacks/complete-total-extermination.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "the-master-of-la-manchaland",
+      "name": "라만차랜드의 주인",
+      "en": "The Master of La Manchaland",
+      "ko": true,
+      "img": "themepacks/the-master-of-la-manchaland.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": [
+        "WB Flask"
+      ]
+    },
+    {
+      "id": "chachihu",
+      "name": "삽시호",
+      "en": "Chachihu",
+      "ko": true,
+      "img": "themepacks/chachihu.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "a-midspring-night-s-dream-2",
+      "name": "한 봄 밤의 꿈 2",
+      "en": "A Midspring Night's Dream 2",
+      "ko": true,
+      "img": "themepacks/a-midspring-night-s-dream-2.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    }
+  ]
+}

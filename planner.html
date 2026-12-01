@@ -415,6 +415,10 @@
   .gift-pick button.on{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright);background:#2a1f12;}
   .gift-pick h4{grid-column:1/-1;margin:6px 0 0;font-size:12px;color:var(--gold);font-weight:normal;}
   .wide-dlg{width:min(760px,calc(100vw - 32px));}
+  /* 테마팩 선택 창: 가로 약 2.2배, 세로 약 1.4배 */
+  #packDlg{width:min(1680px,calc(100vw - 32px));}
+  #packDlg .pack-pick{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;max-height:min(590px,calc(100vh - 220px));}
+  #packDlg .pack-pick button span{font-size:12.5px;padding:18px 5px 6px;}
   .gift-tip{position:fixed;z-index:60;max-width:320px;background:#120d09;border:1px solid var(--gold);border-radius:3px;padding:8px 10px;
     font-size:12px;line-height:1.5;color:var(--ink);pointer-events:none;white-space:pre-line;box-shadow:0 4px 16px rgba(0,0,0,.6);display:none;}
   .gift-tip b{display:block;color:var(--gold-bright);font-weight:normal;font-size:13px;margin-bottom:2px;white-space:normal;}

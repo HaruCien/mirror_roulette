@@ -364,6 +364,8 @@
   .ego-edit{display:grid;grid-template-columns:auto 1fr;gap:5px 8px;align-items:center;}
   .ego-edit label{font-family:'Bebas Neue',sans-serif;font-size:14px;color:var(--ink-dim);letter-spacing:.04em;}
   #codeText{font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all;}
+  .code-tabs{display:flex;gap:6px;}
+  .code-tabs[hidden]{display:none;}
 
   /* 층별 계획 */
   .floor{
@@ -589,6 +591,10 @@
   <dialog class="dlg" id="codeDlg">
     <form method="dialog" class="dlg-body">
       <div class="dlg-head"><h3 id="codeTitle">덱 코드</h3><button class="x" value="close" aria-label="닫기">×</button></div>
+      <div class="code-tabs" id="codeTabs" role="tablist">
+        <button type="button" class="btn small" data-code-kind="game">인게임 편성 코드</button>
+        <button type="button" class="btn small" data-code-kind="planner">플래너 코드</button>
+      </div>
       <p class="hint" id="codeHint"></p>
       <textarea id="codeText" rows="5" spellcheck="false"></textarea>
       <div class="dlg-foot">
@@ -706,6 +712,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="deckcode.js"></script>
 <script>
 const SINNERS = [
   {id:'yisang',   name:'이상'},
@@ -1496,28 +1503,74 @@ function decodeDeck(code){
   const order = (Array.isArray(d.o) ? d.o : []).filter((id,i,a)=>ids.includes(id) && a.indexOf(id) === i).slice(0, SINNERS.length);
   return {party, order};
 }
-let codeMode = 'export';
+let codeMode = 'export', codeKind = 'game';
+const CODE_HINTS = {
+  game: '림버스 컴퍼니 편성 화면의 코드 붙여넣기에 그대로 쓸 수 있는 코드입니다. 인격, E.G.O, 편성 순서가 담깁니다(메모 제외). 비어 있는 수감자는 LCB 수감자·기본 ZAYIN으로, 순서를 정하지 않은 수감자는 정한 수감자 뒤에 기본 순서로 들어갑니다.',
+  planner: '이 플래너끼리 주고받는 코드입니다. 인격, E.G.O, 메모, 편성 순서가 담겨 있습니다.'
+};
+// 한국어 인격명 -> 인격 목록의 표시 텍스트(그림이 붙도록). 목록에 없으면 이름 그대로
+function rosterText(sid, ko){
+  const k = nameKey(ko);
+  return (roster[sid] || []).find(t=>nameKey(nameOf(t)) === k) || ko;
+}
+async function fillExportCode(){
+  const ta = document.getElementById('codeText'), hint = document.getElementById('codeHint');
+  document.querySelectorAll('#codeTabs [data-code-kind]').forEach(b=>b.classList.toggle('primary', b.dataset.codeKind === codeKind));
+  hint.textContent = CODE_HINTS[codeKind];
+  if(codeKind === 'planner'){ ta.value = encodeDeck(); ta.select(); return; }
+  ta.value = '코드를 만드는 중…';
+  try{
+    const r = await DeckCode.encode({party: plan.party, order: plan.order});
+    if(codeMode !== 'export' || codeKind !== 'game') return;
+    ta.value = r.code;
+    if(r.unknown.length) hint.textContent = CODE_HINTS.game + ' ※ 코드 번호를 몰라 기본값으로 넣은 항목: ' + r.unknown.join(', ');
+    ta.select();
+  }catch(e){
+    ta.value = '';
+    hint.textContent = '이 브라우저에서는 인게임 코드를 만들 수 없습니다(압축 기능 미지원). 최신 크롬·엣지·사파리·파이어폭스에서 열어 주세요.';
+  }
+}
 function openCode(mode){
   codeMode = mode;
   const ta = document.getElementById('codeText');
   document.getElementById('codeTitle').textContent = mode === 'export' ? '덱 내보내기' : '덱 가져오기';
-  document.getElementById('codeHint').textContent = mode === 'export'
-    ? '아래 덱 코드를 복사해서 친구에게 보내세요. 인격, E.G.O, 메모, 편성 순서가 담겨 있습니다.'
-    : '받은 덱 코드를 붙여 넣고 적용을 누르세요. 지금 덱 편성은 덮어쓰여집니다(층별 계획 등 다른 내용은 그대로).';
+  document.getElementById('codeTabs').hidden = mode !== 'export';
   document.getElementById('codeAction').textContent = mode === 'export' ? '복사' : '적용';
-  ta.value = mode === 'export' ? encodeDeck() : '';
   ta.readOnly = mode === 'export';
   const dlg = document.getElementById('codeDlg');
   if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
-  if(mode === 'export') ta.select(); else ta.focus();
+  if(mode === 'export'){ fillExportCode(); return; }
+  document.getElementById('codeHint').textContent = '인게임 편성 코드(H4sI로 시작) 또는 이 플래너의 덱 코드를 붙여 넣고 적용을 누르세요. 지금 덱 편성은 덮어쓰여집니다(메모와 층별 계획 등 다른 내용은 그대로).';
+  ta.value = '';
+  ta.focus();
 }
+document.getElementById('codeTabs').addEventListener('click', e=>{
+  const b = e.target.closest('[data-code-kind]');
+  if(!b) return;
+  codeKind = b.dataset.codeKind;
+  fillExportCode();
+});
 document.getElementById('exportDeck').addEventListener('click', ()=>openCode('export'));
 document.getElementById('importDeck').addEventListener('click', ()=>openCode('import'));
 document.getElementById('codeAction').addEventListener('click', async ()=>{
   const ta = document.getElementById('codeText'), dlg = document.getElementById('codeDlg');
   if(codeMode === 'export'){
+    if(!ta.value || ta.value.startsWith('코드를')) return;
     try{ await navigator.clipboard.writeText(ta.value); }catch(e){ fallbackCopy(ta.value); }
-    toast('덱 코드를 복사했습니다.'); dlg.close(); return;
+    toast(codeKind === 'game' ? '인게임 편성 코드를 복사했습니다.' : '덱 코드를 복사했습니다.'); dlg.close(); return;
+  }
+  if(DeckCode.isGameCode(ta.value)){
+    let d;
+    try{ d = await DeckCode.decode(ta.value); }catch(e){ toast('인게임 편성 코드를 읽을 수 없습니다. 코드 전체를 붙여 넣었는지 확인해 주세요.'); return; }
+    SINNERS.forEach(s=>{
+      const r = partyRow(s.id), g = d.party[s.id] || {};
+      r.identity = g.identity ? rosterText(s.id, g.identity) : '';
+      r.ego = Object.assign({}, g.ego || {});
+    });
+    plan.order = d.order;
+    savePlan(); refreshPartyInputs(); dlg.close();
+    toast(d.unknown.length ? '인게임 코드를 가져왔습니다. 아직 모르는 번호가 있어 일부 칸은 비워 두었습니다: ' + d.unknown.join(', ') : '인게임 편성 코드를 가져왔습니다.');
+    return;
   }
   let d;
   try{ d = decodeDeck(ta.value); }catch(e){ toast('덱 코드를 읽을 수 없습니다. 코드 전체를 붙여 넣었는지 확인해 주세요.'); return; }

@@ -201,6 +201,10 @@
     cursor:pointer;
   }
   .chip:hover{border-color:var(--gold);}
+  .kw-i{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin:-2px 4px -2px -4px;}
+  .sk .sk-i{width:20px;height:20px;object-fit:contain;filter:drop-shadow(0 0 1px rgba(0,0,0,.8));}
+  .gift-ico .kw-badge{position:absolute;left:1px;top:1px;width:15px;height:15px;object-fit:contain;filter:drop-shadow(0 0 2px #000);}
+  .gift-pick h4 .kw-i{width:20px;height:20px;margin:0 4px 0 0;}
   .chip.on{
     border-color:var(--gold);
     color:var(--gold-bright);
@@ -426,6 +430,7 @@
   #giftDlg .gift-pick button{font-size:12.5px;padding:8px 4px;gap:5px;}
   #giftDlg .gift-pick button .gift-ico{width:80px;height:80px;}
   #giftDlg .gift-pick button .gift-ico .tr{font-size:12px;right:3px;bottom:1px;}
+  #giftDlg .gift-pick button .gift-ico .kw-badge{width:22px;height:22px;left:3px;top:3px;}
   #giftDlg .gift-pick h4{font-size:14px;margin-top:10px;}
   #giftDlg .gift-filter .chip{font-size:13px;}
   @media (max-width:760px){ #giftDlg .gift-pick{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));} #giftDlg .gift-pick button .gift-ico{width:60px;height:60px;} }
@@ -742,6 +747,8 @@ const GIFT_KW_KO = Object.fromEntries(GIFT_KW);
 const GIFT_KW_ORDER = Object.fromEntries(GIFT_KW.map(([k],i)=>[k,i]));
 const KW_EN = Object.fromEntries(GIFT_KW.filter(([k])=>k).map(([k,ko])=>[ko,k]));
 const TIER_ORDER = {I:1, II:2, III:3, IV:4, V:5, EX:6};
+// 키워드 아이콘(icons/keywords/<영문>.webp, 주간 수집). 그림이 없으면 조용히 빠짐
+function kwIcon(en, cls){ return en ? `<img class="${cls || 'kw-i'}" src="icons/keywords/${en}.webp" alt="" onerror="this.remove()">` : ''; }
 function newFloor(){ return {title:'', pack:'', packMode:'', packGifts:[], deckGifts:[], done:false}; }
 function emptyPlan(){
   return {
@@ -907,7 +914,7 @@ function updateAllCards(){ SINNERS.forEach(s=>updateCard(s.id)); renderSinSum();
 function renderKeywords(){
   const box = document.getElementById('keywordChips');
   box.innerHTML = KEYWORDS.map(k=>
-    `<button type="button" class="chip${plan.keywords.includes(k) ? ' on' : ''}" data-kw="${esc(k)}" aria-pressed="${plan.keywords.includes(k)}">${esc(k)}</button>`
+    `<button type="button" class="chip${plan.keywords.includes(k) ? ' on' : ''}" data-kw="${esc(k)}" aria-pressed="${plan.keywords.includes(k)}">${kwIcon(KW_EN[k])}${esc(k)}</button>`
   ).join('');
 }
 function renderParty(){
@@ -971,7 +978,7 @@ function skillsHTML(sid, text){
         ? `<span class="sk" style="--sin:${sin.color}" title="${i+1}스킬 ×${n} · ${sin.name}">S${i+1}<span class="cnt">×${n}</span></span>`
         : `<span class="sk unknown" title="${i+1}스킬 ×${n} (스킬 정보 없음)">S${i+1}<span class="cnt">×${n}</span></span>`;
     }
-    return `<span class="sk" style="--sin:${sin ? sin.color : '#3a3128'}" title="${i+1}스킬 ×${n} · ${ATK_KO[d.type]}${sin ? ' · '+sin.name : ''}">${ATK_SVG[d.type]}<span class="cnt">×${n}</span></span>`;
+    return `<span class="sk" style="--sin:${sin ? sin.color : '#3a3128'}" title="${i+1}스킬 ×${n} · ${ATK_KO[d.type]}${sin ? ' · '+sin.name : ''}"><img class="sk-i" src="icons/keywords/${d.type}.webp" alt="" onerror="this.nextElementSibling.hidden=false;this.remove()"><span hidden>${ATK_SVG[d.type]}</span><span class="cnt">×${n}</span></span>`;
   }).join('');
 }
 function egoInfo(sid, name){
@@ -1078,8 +1085,8 @@ function giftsOf(ids){ return (ids || []).map(id=>giftById[id]).filter(Boolean).
 function giftIco(g){
   const tip = ` data-gift-tip="${esc(g.id)}"`;
   return g.img
-    ? `<span class="gift-ico" style="background-image:url('${esc(g.img)}')"${tip} aria-label="${esc(g.name)}"><span class="tr">${esc(g.tier)}</span></span>`
-    : `<span class="gift-ico noimg"${tip}>${esc(g.name)}</span>`;
+    ? `<span class="gift-ico" style="background-image:url('${esc(g.img)}')"${tip} aria-label="${esc(g.name)}">${kwIcon(g.keyword, 'kw-badge')}<span class="tr">${esc(g.tier)}</span></span>`
+    : `<span class="gift-ico noimg"${tip}>${kwIcon(g.keyword, 'kw-badge')}${esc(g.name)}</span>`;
 }
 function giftRow(list){
   // 키워드가 바뀌는 곳에 얇은 구분선
@@ -1223,7 +1230,7 @@ function renderGiftPicker(){
   const kws = GIFT_KW.filter(([k])=>all.some(g=>(g.keyword || '') === k));
   document.getElementById('giftFilter').innerHTML = kws.length > 1
     ? `<button type="button" class="chip${giftFilterKw === null ? ' on' : ''}" data-gift-kw="*">전체</button>` +
-      kws.map(([k,ko])=>`<button type="button" class="chip${giftFilterKw === k ? ' on' : ''}" data-gift-kw="${k}">${ko}</button>`).join('')
+      kws.map(([k,ko])=>`<button type="button" class="chip${giftFilterKw === k ? ' on' : ''}" data-gift-kw="${k}">${kwIcon(k)}${ko}</button>`).join('')
     : '';
   const q = document.getElementById('giftSearch').value.trim().toLowerCase();
   const sel = new Set(slotIds(giftPick));
@@ -1231,7 +1238,7 @@ function renderGiftPicker(){
     && (!q || g.name.toLowerCase().includes(q) || g.en.toLowerCase().includes(q)));
   let prev = null;
   document.getElementById('giftPick').innerHTML = list.map(g=>{
-    const head = prev !== (g.keyword || '') ? `<h4>${GIFT_KW_KO[g.keyword || ''] || g.keyword}</h4>` : '';
+    const head = prev !== (g.keyword || '') ? `<h4>${kwIcon(g.keyword)}${GIFT_KW_KO[g.keyword || ''] || g.keyword}</h4>` : '';
     prev = g.keyword || '';
     return head + `<button type="button" class="${sel.has(g.id) ? 'on' : ''}" data-pick-gift="${esc(g.id)}" aria-pressed="${sel.has(g.id)}">${giftIco(g)}<span>${esc(g.name)}</span></button>`;
   }).join('') || `<p class="hint">${giftList.length ? '고를 수 있는 기프트가 없습니다.' : '기프트 데이터가 아직 수집되지 않았습니다.'}</p>`;

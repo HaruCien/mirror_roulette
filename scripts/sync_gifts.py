@@ -29,13 +29,28 @@ from bs4 import BeautifulSoup
 
 from sync_deck_data import (LOC_RAW, LOC_TREE, OVERRIDES_PATH, ROOT, WIKI, get, key, load_json, norm,
                             write_json)
-from sync_theme_packs import save_wiki_thumb, slug
+from sync_theme_packs import save_wiki_image, save_wiki_thumb, slug
 
 GIFT_PAGE = WIKI + "/wiki/List_of_E.G.O_Gifts"
 FUSION_PAGE = WIKI + "/wiki/List_of_E.G.O_Gifts/Fusion"
 GIFTS_PATH = os.path.join(ROOT, "data", "ego_gifts.json")
 GIFT_IMG_DIR = os.path.join(ROOT, "gifts")
 GIFT_IMG_WIDTH = 96
+KEYWORD_ICON_DIR = os.path.join(ROOT, "icons", "keywords")
+# 키워드 아이콘(위키 '<영문>.png'): 7가지 상태 키워드 + 3가지 공격 유형. 플래너의 키워드 선택·스킬·기프트 표시에 씀
+KEYWORD_ICONS = ["Burn", "Bleed", "Tremor", "Rupture", "Sinking", "Poise", "Charge", "Slash", "Pierce", "Blunt"]
+
+
+def ensure_keyword_icons():
+    """icons/keywords/<소문자>.webp 로 저장. 이미 있으면 건드리지 않으므로 직접 넣은 그림이 있으면 그대로 쓰임."""
+    got, missing = [], []
+    for name in KEYWORD_ICONS:
+        ok, fresh = save_wiki_image(os.path.join(KEYWORD_ICON_DIR, name.lower() + ".webp"), name + ".png", 64)
+        if fresh:
+            got.append(name)
+        if not ok:
+            missing.append(name)
+    return got, missing
 CATEGORY_BY_HEADING = [("general", "General"), ("themed", "Themed"), ("extreme", "EXTREME"), ("cursed", "Cursed")]
 GIFT_IMG_RE = re.compile(r"^(.+) Gift\.png$")
 TIERS = {"I", "II", "III", "IV", "V", "EX"}
@@ -256,11 +271,17 @@ def main():
         return
 
     write_json(GIFTS_PATH, {"gifts": gifts, "fusions": fusions})
+    kw_got, kw_missing = ensure_keyword_icons()
+    print(f"키워드 아이콘: 새로 받음 {len(kw_got)}개, 없음 {kw_missing}")
     if args.report:
         lines = ["", "### E.G.O 기프트", f"- 기프트 {len(gifts)}개, 합성 조합 {len(fusions)}개 (`data/ego_gifts.json`)"]
         if unnamed:
             lines.append("- 한국어 이름을 몰라 영문으로 넣은 기프트(`data/name_overrides.json`의 `gifts`에 적으면 바뀜): "
                          + ", ".join(unnamed))
+        if kw_got:
+            lines.append("- 키워드 아이콘 새로 받음(`icons/keywords/`): " + ", ".join(kw_got))
+        if kw_missing:
+            lines.append("- 키워드 아이콘을 받지 못함: " + ", ".join(kw_missing))
         lines.append(f"- 출처: {GIFT_PAGE}, {FUSION_PAGE}")
         with open(args.report, "a", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")

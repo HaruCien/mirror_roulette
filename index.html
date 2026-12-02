@@ -674,7 +674,7 @@
   <div class="roster" id="roster"></div>
 
   <footer>
-    편집한 인격 목록은 로컬 저장소에 저장되어, 브라우저의 저장소를 초기화하면 저장 목록이 사라집니다.
+    편집한 인격 목록은 개인 별로 관리되지만 브라우저를 초기화하면 저장 상태가 초기화돱니다.
     <div class="legal">
       <p class="legal-lead">거울 던전 도구는 <b>비공식 팬메이드 웹사이트</b>입니다.<br>모든 게임 에셋, 아트워크, 상표는 프로젝트 문(Project Moon)에 귀속됩니다.</p>
       <details>
@@ -715,7 +715,7 @@
     <div class="modal-head">
       <div>
         <h2>인격 목록 편집</h2>
-        <p id="modalDescText">체크된 인격만 룰렛에 포함됩니다. 미보유 인격은 체크 해제하세요. 변경 사항은 이 브라우저에 자동 저장됩니다.</p>
+        <p id="modalDescText">체크된 인격만 룰렛에 포함됩니다. 미보유 인격은 체크 해제하세요.</p>
       </div>
       <button class="modal-close" id="modalClose">×</button>
     </div>
@@ -1905,8 +1905,8 @@ function buildModal(focusId){
   const descEl = document.getElementById('modalDescText');
   if(descEl){
     descEl.textContent = isAdmin
-      ? '체크박스는 누구나(당신 포함) 개인적으로 보유 여부를 켜고 끌 수 있고, 이 브라우저에만 저장되어 다른 사용자에게 영향을 주지 않습니다. 인격 추가와 오른쪽 이미지 URL 등록은 관리자만 가능하며, 모든 사용자에게 공유됩니다. [+ 인격 추가]를 누르면 목록 맨 위에 "[000] | "가 미리 입력된 칸이 생기며, 인격명을 이어서 쓰고 Enter로 추가합니다(줄바꿈은 Shift+Enter, 취소는 Esc). 새로 등록한 인격은 다른 사용자 화면에도 기본 체크된 상태로 나타납니다.'
-      : '체크박스로 본인이 보유한 인격만 표시되도록 직접 관리할 수 있습니다(이 브라우저에만 저장, 다른 사람에게는 영향 없음). 인격 추가는 관리자만 가능합니다.';
+      ? '체크박스는 이용자의 브라우저에만 저장되어 다른 사용자에게 영향을 주지 않습니다.'
+      : '체크박스로 본인이 보유한 인격만 표시되도록 직접 관리할 수 있습니다.';
   }
   modalBody.innerHTML = '';
   SINNERS.forEach(s=>{

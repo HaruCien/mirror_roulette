@@ -129,9 +129,14 @@ def load_loc(lang, fname):
         return []
 
 
+CODES = {}  # 영문키 -> 인게임 덱 코드 번호(수감자 안에서의 출시 순서 = 게임 id의 끝 두 자리). build_name_maps가 채움
+
+
 def build_name_maps():
-    """(인격 영문키 -> (수감자id, 한국어 인격명), E.G.O 영문키 -> (수감자id, 한국어 이름))"""
+    """(인격 영문키 -> (수감자id, 한국어 인격명), E.G.O 영문키 -> (수감자id, 한국어 이름))
+    덱 코드 번호는 CODES에 따로 모읍니다(인격 id 1SSNN / E.G.O id 2SSNN 의 NN)."""
     id_map, ego_map = {}, {}
+    CODES.clear()
     for fname in loc_files("Personalities"):
         en = {d.get("id"): d for d in load_loc("EN", fname)}
         for d in load_loc("KR", fname):
@@ -145,6 +150,7 @@ def build_name_maps():
             ko_name = re.sub(r"::\s+", "::", norm(f"{d.get('title', '')} {d.get('name', '')}"))
             if ko_name:
                 id_map[key(en_name)] = (sin[0], ko_name)
+                CODES["id:" + key(en_name)] = i % 100
     for fname in loc_files("Egos"):
         en = {d.get("id"): d for d in load_loc("EN", fname)}
         for d in load_loc("KR", fname):
@@ -154,6 +160,7 @@ def build_name_maps():
             sin = sinner_of_id(i)
             if sin and d.get("name"):
                 ego_map[key(f"{e.get('name', '')} {sin[1]}")] = (sin[0], norm(d["name"]))
+                CODES["ego:" + key(f"{e.get('name', '')} {sin[1]}")] = i % 100
     # 번역 파일에 아직 없는 신규 인격: 인격 자동 수집기가 PV 제목으로 붙인 이름
     for a in load_json(AUTO_PATH, []):
         if a.get("en") and a.get("sinner") and a.get("text"):
@@ -167,7 +174,30 @@ def build_name_maps():
             sin = sinner_of_name(en)
             if sin and isinstance(ko, str) and ko.strip():
                 target[key(en)] = (sin[0], norm(ko))
+    # 덱 코드 번호를 직접 적어 둔 경우(번역 파일에 아직 없는 신규 인격·E.G.O): {"identities": {영문: 번호}, "ego": {...}}
+    for field, pre in (("identities", "id:"), ("ego", "ego:")):
+        for en, n in ((ov.get("deck_codes") or {}).get(field) or {}).items():
+            if isinstance(n, int) and n > 0:
+                CODES[pre + key(en)] = n
     return id_map, ego_map
+
+
+def fill_codes(groups, pre):
+    """groups: {수감자id: [항목(en 포함), …]}. 번호를 모르는 항목은 그 수감자의 가장 큰 번호 다음부터 위키 표 순서대로 추정해 채움.
+    반환: 추정한 항목의 영문 이름 목록"""
+    guessed = []
+    for sid, items in groups.items():
+        known = [CODES[pre + key(it["en"])] for it in items if pre + key(it["en"]) in CODES]
+        nxt = max(known, default=0) + 1
+        for it in items:
+            n = CODES.get(pre + key(it["en"]))
+            if n:
+                it["no"] = n
+            else:
+                it["no"], it["no_guess"] = nxt, True
+                nxt += 1
+                guessed.append(it["en"])
+    return guessed
 
 
 # ---------- 위키 ----------
@@ -352,6 +382,8 @@ def main():
             partial.append(r["en"])
         skills_out[sid][ko] = {"en": r["en"], "skills": [s or {"type": "", "sin": ""} for s in skills]}
 
+    id_guessed = fill_codes({sid: list(v.values()) for sid, v in skills_out.items()}, "id:")
+
     badges = [] if args.dry_run else ensure_badges()
     if badges:
         print("수감자 로고 추가: " + ", ".join(badges))
@@ -370,6 +402,7 @@ def main():
         if not hit:
             ego_unnamed.append(e["en"])
         ego_out[sin[0]].append({"name": name, "en": e["en"], "tier": e["tier"], "sin": e["sin"]})
+    ego_guessed = fill_codes(ego_out, "ego:")
     for sid in ego_out:
         ego_out[sid].sort(key=lambda x: (TIERS.index(x["tier"]), x["en"]))
 
@@ -409,6 +442,9 @@ def main():
             lines.append("- 한국어 이름을 아직 몰라 제외한 인격(다음 실행에서 재시도): " + ", ".join(unnamed))
         if ego_unnamed:
             lines.append("- 한국어 이름을 몰라 영문으로 넣은 E.G.O: " + ", ".join(ego_unnamed))
+        if id_guessed or ego_guessed:
+            lines.append("- 덱 코드 번호(출시 순서)를 게임 텍스트에서 찾지 못해 추정한 항목"
+                         "(틀리면 `data/name_overrides.json`의 `deck_codes`에 적으면 고정): " + ", ".join(id_guessed + ego_guessed))
         lines += ["", f"출처: {ID_DATA_PAGE}, {EGO_DATA_PAGE}, 한국어 이름은 https://github.com/{LOC_REPO} (CC BY-NC-SA 4.0)"]
         with open(args.report, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")

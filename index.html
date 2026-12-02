@@ -669,6 +669,7 @@
     <button class="btn" id="stopAll">전체 정지</button>
     <button class="btn" id="resetAll">전체 초기화</button>
     <button class="btn" id="copyResults">결과 복사</button>
+    <button class="btn" id="copyGameCode" title="뽑은 인격으로 림버스 컴퍼니 편성 코드를 만들어 복사합니다. 뽑지 않은 수감자는 LCB 수감자, E.G.O는 기본 ZAYIN, 순서는 이상부터 그레고르까지입니다.">인게임 코드 복사</button>
   </div>
 
   <div class="roster" id="roster"></div>
@@ -760,6 +761,7 @@
   </div>
 </div>
 
+<script src="deckcode.js"></script>
 <script>
 const SINNERS = [
   {id:'yisang',   name:'이상'},
@@ -1895,6 +1897,23 @@ document.getElementById('copyResults').addEventListener('click', ()=>{
     fallbackCopy(text);
     flash();
   }
+});
+
+// ---- 인게임 편성 코드 복사 (deckcode.js) ----
+document.getElementById('copyGameCode').addEventListener('click', async ()=>{
+  const btn = document.getElementById('copyGameCode');
+  const original = btn.textContent;
+  const flash = msg=>{
+    btn.textContent = msg; btn.disabled = true;
+    setTimeout(()=>{ btn.textContent = original; btn.disabled = false; }, 1800);
+  };
+  const party = {};
+  SINNERS.forEach(s=>{ if(state[s.id] && state[s.id].current) party[s.id] = {identity: state[s.id].current}; });
+  let r;
+  try{ r = await DeckCode.encode({party, order: []}); }
+  catch(e){ flash('이 브라우저는 지원 안 함'); return; }
+  try{ await navigator.clipboard.writeText(r.code); }catch(e){ fallbackCopy(r.code); }
+  flash(r.unknown.length ? '복사됨 (일부는 LCB로)' : '코드 복사됨!');
 });
 
 // ---- 편집 모달 ----

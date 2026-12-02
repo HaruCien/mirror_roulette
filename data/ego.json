@@ -4,55 +4,64 @@
       "name": "지난 날",
       "en": "Bygone Days Yi Sang",
       "tier": "zayin",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 6
     },
     {
       "name": "오감도",
       "en": "Crow's Eye View Yi Sang",
       "tier": "zayin",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 1
     },
     {
       "name": "4번째 성냥불",
       "en": "4th Match Flame Yi Sang",
       "tier": "teth",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 2
     },
     {
       "name": "소망석",
       "en": "Wishing Cairn Yi Sang",
       "tier": "teth",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 3
     },
     {
       "name": "차원찢개",
       "en": "Dimension Shredder Yi Sang",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 4
     },
     {
       "name": "흉탄",
       "en": "Fell Bullet Yi Sang",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 7
     },
     {
       "name": "엄숙한 애도",
       "en": "Solemn Lament Yi Sang",
       "tier": "he",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 9
     },
     {
       "name": "삼천대세계 [三千大世界]",
       "en": "Great Trichiliocosm 三千大世界 Yi Sang",
       "tier": "waw",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 8
     },
     {
       "name": "여우비",
       "en": "Sunshower Yi Sang",
       "tier": "waw",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 5
     }
   ],
   "faust": [
@@ -60,67 +69,79 @@
       "name": "표상 방출기",
       "en": "Representation Emitter Faust",
       "tier": "zayin",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 1
     },
     {
       "name": "9장 2절",
       "en": "9:2 Faust",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 5
     },
     {
       "name": "저주못",
       "en": "Hex Nail Faust",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 3
     },
     {
       "name": "올가미",
       "en": "Lasso Faust",
       "tier": "teth",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 7
     },
     {
       "name": "홍염살",
       "en": "Ardor Blossom Star Faust",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 10
     },
     {
       "name": "명령 : 용해",
       "en": "Command : Meltdown Faust",
       "tier": "he",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 9
     },
     {
       "name": "물주머니",
       "en": "Fluid Sac Faust",
       "tier": "he",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 2
     },
     {
       "name": "전봇대",
       "en": "Telepole Faust",
       "tier": "he",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 4
     },
     {
       "name": "흉통",
       "en": "Thoracalgia Faust",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 8
     },
     {
       "name": "영속",
       "en": "Everlasting Faust",
       "tier": "waw",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 6
     },
     {
       "name": "구멍",
       "en": "Hollow Faust",
       "tier": "waw",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 11,
+      "no_guess": true
     }
   ],
   "donquixote": [
@@ -128,61 +149,71 @@
       "name": "난 가위를 낼게, 너는?",
       "en": "I'll Go fer Scissors. How 'Bout You? Don Quixote",
       "tier": "zayin",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 10
     },
     {
       "name": "라 샹그레 데 산쵸",
       "en": "La Sangre de Sancho Don Quixote",
       "tier": "zayin",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 1
     },
     {
       "name": "전기울음",
       "en": "Electric Screaming Don Quixote",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 6
     },
     {
       "name": "평생 스튜",
       "en": "Lifetime Stew Don Quixote",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 4
     },
     {
       "name": "소망석",
       "en": "Wishing Cairn Don Quixote",
       "tier": "teth",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 5
     },
     {
       "name": "물주머니",
       "en": "Fluid Sac Don Quixote",
       "tier": "he",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 2
     },
     {
       "name": "홍적",
       "en": "Red Sheet Don Quixote",
       "tier": "he",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 8
     },
     {
       "name": "전봇대",
       "en": "Telepole Don Quixote",
       "tier": "he",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 3
     },
     {
       "name": "사랑과 증오의 이름으로",
       "en": "In the Name of Love and Hate Don Quixote",
       "tier": "waw",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 9
     },
     {
       "name": "갈망-미르칼라",
       "en": "Yearning-Mircalla Don Quixote",
       "tier": "waw",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 7
     }
   ],
   "ryoshu": [
@@ -190,55 +221,64 @@
       "name": "삼라염상",
       "en": "Forest for the Flames Ryoshu",
       "tier": "zayin",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 1
     },
     {
       "name": "소다",
       "en": "Soda Ryoshu",
       "tier": "zayin",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 5
     },
     {
       "name": "맹목",
       "en": "Blind Obsession Ryoshu",
       "tier": "teth",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 6
     },
     {
       "name": "적안",
       "en": "Red Eyes Ryoshu",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 3
     },
     {
       "name": "4번째 성냥불",
       "en": "4th Match Flame Ryoshu",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 2
     },
     {
       "name": "적안(開)",
       "en": "Red Eyes (Open) Ryoshu",
       "tier": "he",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 4
     },
     {
       "name": "흉통",
       "en": "Thoracalgia Ryoshu",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 8
     },
     {
       "name": "경멸, 경외",
       "en": "Contempt, Awe Ryoshu",
       "tier": "waw",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 7
     },
     {
       "name": "삼천대세계 [三千大世界]",
       "en": "Great Trichiliocosm 三千大世界 Ryoshu",
       "tier": "waw",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 9
     }
   ],
   "meursault": [
@@ -246,61 +286,72 @@
       "name": "타인의 사슬",
       "en": "Chains of Others Meursault",
       "tier": "zayin",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 1
     },
     {
       "name": "전기울음",
       "en": "Electric Screaming Meursault",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 6
     },
     {
       "name": "후회",
       "en": "Regret Meursault",
       "tier": "teth",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 5
     },
     {
       "name": "나사빠진 일격",
       "en": "Screwloose Wallop Meursault",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 2
     },
     {
       "name": "카포테",
       "en": "Capote Meursault",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 4
     },
     {
       "name": "집행",
       "en": "Pursuance Meursault",
       "tier": "he",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 3
     },
     {
       "name": "착영휘도[着影揮刀]",
       "en": "Shadow-vested Bladesinger 着影揮刀 Meursault",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 9
     },
     {
       "name": "분쇄될 과거",
       "en": "Crushbound Past Meursault",
       "tier": "waw",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 8
     },
     {
       "name": "구멍",
       "en": "Hollow Meursault",
       "tier": "waw",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 10,
+      "no_guess": true
     },
     {
       "name": "갈망-미르칼라",
       "en": "Yearning-Mircalla Meursault",
       "tier": "waw",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 7
     }
   ],
   "honglu": [
@@ -308,67 +359,80 @@
       "name": "허환경",
       "en": "Land of Illusion Hong Lu",
       "tier": "zayin",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 1
     },
     {
       "name": "거절선포",
       "en": "Repudiation Hong Lu",
       "tier": "zayin",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 10,
+      "no_guess": true
     },
     {
       "name": "낮은울음",
       "en": "Cavernous Wailing Hong Lu",
       "tier": "teth",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 6
     },
     {
       "name": "올가미",
       "en": "Lasso Hong Lu",
       "tier": "teth",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 7
     },
     {
       "name": "분홍욕망",
       "en": "Roseate Desire Hong Lu",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 2
     },
     {
       "name": "소다",
       "en": "Soda Hong Lu",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 4
     },
     {
       "name": "차원찢개",
       "en": "Dimension Shredder Hong Lu",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 3
     },
     {
       "name": "들끓는 부식",
       "en": "Effervescent Corrosion Hong Lu",
       "tier": "he",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 5
     },
     {
       "name": "눈물로 벼려낸 검",
       "en": "The Sword Sharpened with Tears Hong Lu",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 11,
+      "no_guess": true
     },
     {
       "name": "영작오 [宁作吾]",
       "en": "To Remain Oneself 宁作吾 Hong Lu",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 9
     },
     {
       "name": "오혈읍루 [汚血泣淚]",
       "en": "Tears of the Tarnished Blood 汚血泣淚 Hong Lu",
       "tier": "waw",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 8
     }
   ],
   "heathcliff": [
@@ -376,55 +440,64 @@
       "name": "시체자루",
       "en": "Bodysack Heathcliff",
       "tier": "zayin",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 1
     },
     {
       "name": "홀리데이",
       "en": "Holiday Heathcliff",
       "tier": "zayin",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 5
     },
     {
       "name": "AEDD",
       "en": "AEDD Heathcliff",
       "tier": "teth",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 3
     },
     {
       "name": "흉탄",
       "en": "Fell Bullet Heathcliff",
       "tier": "teth",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 7
     },
     {
       "name": "입주 신고",
       "en": "Move-in Reg. Heathcliff",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 9
     },
     {
       "name": "쏠린 관성",
       "en": "Asymmetrical Inertia Heathcliff",
       "tier": "he",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 8
     },
     {
       "name": "전봇대",
       "en": "Telepole Heathcliff",
       "tier": "he",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 2
     },
     {
       "name": "공즉시색",
       "en": "Ya Śunyatā Tad Rupam Heathcliff",
       "tier": "he",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 4
     },
     {
       "name": "구속",
       "en": "Binds Heathcliff",
       "tier": "waw",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 6
     }
   ],
   "ishmael": [
@@ -432,61 +505,71 @@
       "name": "즉저살 [蝍蛆殺]",
       "en": "Hundred-Footed Death Maggot 蝍蛆殺 Ishmael",
       "tier": "zayin",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 9
     },
     {
       "name": "작살박이",
       "en": "Snagharpoon Ishmael",
       "tier": "zayin",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 1
     },
     {
       "name": "지난 날",
       "en": "Bygone Days Ishmael",
       "tier": "teth",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 7
     },
     {
       "name": "카포테",
       "en": "Capote Ishmael",
       "tier": "teth",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 4
     },
     {
       "name": "분홍욕망",
       "en": "Roseate Desire Ishmael",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 2
     },
     {
       "name": "홍염살",
       "en": "Ardor Blossom Star Ishmael",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 3
     },
     {
       "name": "크리스마스 악몽",
       "en": "Christmas Nightmare Ishmael",
       "tier": "he",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 8
     },
     {
       "name": "파도의 만가",
       "en": "Tidal Elegy Ishmael",
       "tier": "he",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 10
     },
     {
       "name": "날갯짓",
       "en": "Wingbeat Ishmael",
       "tier": "he",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 6
     },
     {
       "name": "맹목",
       "en": "Blind Obsession Ishmael",
       "tier": "waw",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 5
     }
   ],
   "rodion": [
@@ -494,61 +577,72 @@
       "name": "노을 속으로",
       "en": "Into the Sunset Rodion",
       "tier": "zayin",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 9
     },
     {
       "name": "던져지는 것",
       "en": "What is Cast Rodion",
       "tier": "zayin",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 1
     },
     {
       "name": "들끓는 부식",
       "en": "Effervescent Corrosion Rodion",
       "tier": "teth",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 4
     },
     {
       "name": "거울촉각",
       "en": "Mirror-touch Rodion",
       "tier": "teth",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 10,
+      "no_guess": true
     },
     {
       "name": "얼음다리",
       "en": "Rime Shank Rodion",
       "tier": "teth",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 3
     },
     {
       "name": "4번째 성냥불",
       "en": "4th Match Flame Rodion",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 2
     },
     {
       "name": "저주못",
       "en": "Hex Nail Rodion",
       "tier": "he",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 7
     },
     {
       "name": "집행",
       "en": "Pursuance Rodion",
       "tier": "he",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 5
     },
     {
       "name": "지정 재판",
       "en": "Indicant's Trial Rodion",
       "tier": "waw",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 8
     },
     {
       "name": "핏빛욕망",
       "en": "Sanguine Desire Rodion",
       "tier": "waw",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 6
     }
   ],
   "sinclair": [
@@ -556,55 +650,64 @@
       "name": "지식나무의 가지",
       "en": "Branch of Knowledge Sinclair",
       "tier": "zayin",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 1
     },
     {
       "name": "낮은울음",
       "en": "Cavernous Wailing Sinclair",
       "tier": "zayin",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 6
     },
     {
       "name": "저주못",
       "en": "Hex Nail Sinclair",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 7
     },
     {
       "name": "다가올날",
       "en": "Impending Day Sinclair",
       "tier": "teth",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 2
     },
     {
       "name": "평생 스튜",
       "en": "Lifetime Stew Sinclair",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 3
     },
     {
       "name": "9장 2절",
       "en": "9:2 Sinclair",
       "tier": "he",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 5
     },
     {
       "name": "하모니",
       "en": "Harmony Sinclair",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 9
     },
     {
       "name": "초롱",
       "en": "Lantern Sinclair",
       "tier": "he",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 4
     },
     {
       "name": "오혈읍루 [汚血泣淚]",
       "en": "Tears of the Tarnished Blood 汚血泣淚 Sinclair",
       "tier": "waw",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 8
     }
   ],
   "outis": [
@@ -612,55 +715,64 @@
       "name": "난 가위를 낼게, 너는?",
       "en": "I'll Go fer Scissors. How 'Bout You? Outis",
       "tier": "zayin",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 9
     },
     {
       "name": "토 파토스 마토스",
       "en": "To Páthos Máthos Outis",
       "tier": "zayin",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 1
     },
     {
       "name": "여우비",
       "en": "Sunshower Outis",
       "tier": "teth",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 4
     },
     {
       "name": "공즉시색",
       "en": "Ya Śunyatā Tad Rupam Outis",
       "tier": "teth",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 3
     },
     {
       "name": "차원찢개",
       "en": "Dimension Shredder Outis",
       "tier": "he",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 7
     },
     {
       "name": "검은줄기",
       "en": "Ebony Stem Outis",
       "tier": "he",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 2
     },
     {
       "name": "홀리데이",
       "en": "Holiday Outis",
       "tier": "he",
-      "sin": "wrath"
+      "sin": "wrath",
+      "no": 5
     },
     {
       "name": "마탄",
       "en": "Magic Bullet Outis",
       "tier": "he",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 8
     },
     {
       "name": "구속",
       "en": "Binds Outis",
       "tier": "waw",
-      "sin": "pride"
+      "sin": "pride",
+      "no": 6
     }
   ],
   "gregor": [
@@ -668,61 +780,72 @@
       "name": "눈속임",
       "en": "Legerdemain Gregor",
       "tier": "zayin",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 2
     },
     {
       "name": "어느날 갑자기",
       "en": "Suddenly, One Day Gregor",
       "tier": "zayin",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 1
     },
     {
       "name": "지난 날",
       "en": "Bygone Days Gregor",
       "tier": "teth",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 6
     },
     {
       "name": "초롱",
       "en": "Lantern Gregor",
       "tier": "teth",
-      "sin": "gluttony"
+      "sin": "gluttony",
+      "no": 3
     },
     {
       "name": "입주 신고",
       "en": "Move-in Reg. Gregor",
       "tier": "teth",
-      "sin": "envy"
+      "sin": "envy",
+      "no": 10,
+      "no_guess": true
     },
     {
       "name": "AEDD",
       "en": "AEDD Gregor",
       "tier": "he",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 4
     },
     {
       "name": "크리스마스 악몽",
       "en": "Christmas Nightmare Gregor",
       "tier": "he",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 8
     },
     {
       "name": "엄숙한 애도",
       "en": "Solemn Lament Gregor",
       "tier": "he",
-      "sin": "gloom"
+      "sin": "gloom",
+      "no": 7
     },
     {
       "name": "가시 화원",
       "en": "Garden of Thorns Gregor",
       "tier": "waw",
-      "sin": "lust"
+      "sin": "lust",
+      "no": 5
     },
     {
       "name": "눈부시지 않은 영광",
       "en": "Unbrilliant Glory Gregor",
       "tier": "waw",
-      "sin": "sloth"
+      "sin": "sloth",
+      "no": 9
     }
   ]
 }

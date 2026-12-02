@@ -15,7 +15,8 @@
           "type": "slash",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 세븐 협회 6과 이상": {
       "en": "Seven Assoc. South Section 6 Yi Sang",
@@ -32,7 +33,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 2
     },
     "어금니 사무소 해결사 이상": {
       "en": "Molar Office Fixer Yi Sang",
@@ -49,7 +51,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 5
     },
     "피쿼드호 일등 항해사 이상": {
       "en": "The Pequod First Mate Yi Sang",
@@ -66,7 +69,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 7
     },
     "남부 디에치 협회 4과 이상": {
       "en": "Dieci Assoc. South Section 4 Yi Sang",
@@ -83,7 +87,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 8
     },
     "LCE E.G.O::초롱 이상": {
       "en": "LCE E.G.O::Lantern Yi Sang",
@@ -100,7 +105,8 @@
           "type": "blunt",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 11
     },
     "검계 살수 이상": {
       "en": "Blade Lineage Salsu Yi Sang",
@@ -117,7 +123,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 3
     },
     "개화 E.G.O::동백 이상": {
       "en": "Effloresced E.G.O::Spicebush Yi Sang",
@@ -134,7 +141,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 4
     },
     "W사 3등급 정리 요원 이상": {
       "en": "W Corp. L3 Cleanup Agent Yi Sang",
@@ -151,7 +159,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 6
     },
     "약지 점묘파 스튜던트 이상": {
       "en": "The Ring Pointillist Student Yi Sang",
@@ -168,7 +177,8 @@
           "type": "pierce",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 9
     },
     "로보토미 E.G.O::엄숙한 애도 이상": {
       "en": "Lobotomy E.G.O::Solemn Lament Yi Sang",
@@ -185,7 +195,8 @@
           "type": "pierce",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 10
     },
     "남부 리우 협회 3과 이상": {
       "en": "Liu Assoc. South Section 3 Yi Sang",
@@ -202,7 +213,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 12
     },
     "N사 E.G.O::흉탄 이상": {
       "en": "N Corp. E.G.O::Fell Bullet Yi Sang",
@@ -219,7 +231,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 13
     },
     "흑수 - 오 필두 이상": {
       "en": "Heishou Pack - Wu Branch Adept Yi Sang",
@@ -236,7 +249,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 14
     },
     "거미집 검지 아비 이상": {
       "en": "The House of Spiders: The Index Nursefather Yi Sang",
@@ -253,7 +267,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 15
     },
     "LCE E.G.O::차원찢개 이상": {
       "en": "LCE E.G.O::Dimension Shredder Yi Sang",
@@ -270,7 +285,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 16
     },
     "오트쿠튀르::르누아르 B3F 건조장 이상": {
       "en": "Haute Couture::Le Noir B3F Drying Room Yi Sang",
@@ -287,7 +303,9 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 17,
+      "no_guess": true
     }
   },
   "faust": {
@@ -306,7 +324,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 1
     },
     "W사 2등급 정리 요원 파우스트": {
       "en": "W Corp. L2 Cleanup Agent Faust",
@@ -323,7 +342,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 2
     },
     "살아남은 로보토미 직원 파우스트": {
       "en": "Lobotomy Corp. Remnant Faust",
@@ -340,7 +360,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 3
     },
     "남부 츠바이 협회 4과 파우스트": {
       "en": "Zwei Assoc. South Section 4 Faust",
@@ -357,7 +378,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 5
     },
     "워더링하이츠 버틀러 파우스트": {
       "en": "Wuthering Heights Butler Faust",
@@ -374,7 +396,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 9
     },
     "쥐는 자 파우스트": {
       "en": "The One Who Grips Faust",
@@ -391,7 +414,8 @@
           "type": "blunt",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 4
     },
     "남부 세븐 협회 4과 파우스트": {
       "en": "Seven Assoc. South Section 4 Faust",
@@ -408,7 +432,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 6
     },
     "로보토미 E.G.O::후회 파우스트": {
       "en": "Lobotomy E.G.O::Regret Faust",
@@ -425,7 +450,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 7
     },
     "검계 살수 파우스트": {
       "en": "Blade Lineage Salsu Faust",
@@ -442,7 +468,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 8
     },
     "멀티크랙 사무소 대표 파우스트": {
       "en": "MultiCrack Office Rep Faust",
@@ -459,7 +486,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 10
     },
     "LCE E.G.O::홍염살 파우스트": {
       "en": "LCE E.G.O::Ardor Blossom Star Faust",
@@ -476,7 +504,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 11
     },
     "흑수 - 묘 필두 파우스트": {
       "en": "Heishou Pack - Mao Branch Adept Faust",
@@ -493,7 +522,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 12
     },
     "동부 시 협회 3과 파우스트": {
       "en": "Shi Assoc. East Section 3 Faust",
@@ -510,7 +540,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 13
     },
     "검지 수행자: 【쪽지】 파우스트": {
       "en": "The Index Proselyte:【Paper Slip】Faust",
@@ -527,7 +558,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 14
     },
     "거미집 약지 제자 파우스트": {
       "en": "The House of Spiders: The Ring Apprentice Faust",
@@ -544,7 +576,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 15
     },
     "새벽 사무소 해결사 파우스트": {
       "en": "Dawn Office Fixer Faust",
@@ -561,7 +594,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 16
     }
   },
   "donquixote": {
@@ -580,7 +614,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 시 협회 5과 부장 돈키호테": {
       "en": "Shi Assoc. South Section 5 Director Don Quixote",
@@ -597,7 +632,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 3
     },
     "N사 중간 망치 돈키호테": {
       "en": "N Corp. Mittelhammer Don Quixote",
@@ -614,7 +650,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 4
     },
     "로보토미 E.G.O::초롱 돈키호테": {
       "en": "Lobotomy E.G.O::Lantern Don Quixote",
@@ -631,7 +668,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 7
     },
     "검계 살수 돈키호테": {
       "en": "Blade Lineage Salsu Don Quixote",
@@ -648,7 +686,8 @@
           "type": "slash",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 8
     },
     "W사 3등급 정리 요원 돈키호테": {
       "en": "W Corp. L3 Cleanup Agent Don Quixote",
@@ -665,7 +704,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 2
     },
     "남부 섕크 협회 5과 부장 돈키호테": {
       "en": "Cinq Assoc. South Section 5 Director Don Quixote",
@@ -682,7 +722,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 5
     },
     "중지 작은 아우 돈키호테": {
       "en": "The Middle Little Sister Don Quixote",
@@ -699,7 +740,8 @@
           "type": "blunt",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 6
     },
     "T사 3등급 징수직 직원 돈키호테": {
       "en": "T Corp. Class 3 Collection Staff Don Quixote",
@@ -716,7 +758,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 9
     },
     "라만차랜드 실장 돈키호테": {
       "en": "The Manager of La Manchaland Don Quixote",
@@ -733,7 +776,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 10
     },
     "동부 섕크 협회 3과 돈키호테": {
       "en": "Cinq Assoc. East Section 3 Don Quixote",
@@ -750,7 +794,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 11
     },
     "로보토미 E.G.O::사랑과 증오의 이름으로 돈키호테": {
       "en": "Lobotomy E.G.O::In the Name of Love and Hate Don Quixote",
@@ -767,7 +812,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 12
     },
     "흑수 - 미 돈키호테": {
       "en": "Heishou Pack - Wei Branch Don Quixote",
@@ -784,7 +830,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 13
     },
     "검지 대행자 - 개화 E.G.O::대행 돈키호테": {
       "en": "The Index Proxy - Effloresced E.G.O::Procuration Don Quixote",
@@ -801,7 +848,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 14
     },
     "오트쿠튀르::르누아르 브랜드 매니저 돈키호테": {
       "en": "Haute Couture::Le Noir Brand Manager Don Quixote",
@@ -818,7 +866,9 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 15,
+      "no_guess": true
     },
     "쐐기 사무소 해결사 돈키호테": {
       "en": "Wedge Office Fixer Don Quixote",
@@ -835,7 +885,9 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "ryoshu": {
@@ -854,7 +906,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 세븐 협회 6과 료슈": {
       "en": "Seven Assoc. South Section 6 Ryoshu",
@@ -871,7 +924,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 2
     },
     "LCCB 대리 료슈": {
       "en": "LCCB Assistant Manager Ryoshu",
@@ -888,7 +942,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 6
     },
     "남부 리우 협회 4과 료슈": {
       "en": "Liu Assoc. South Section 4 Ryoshu",
@@ -905,7 +960,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 7
     },
     "20구 유로지비 료슈": {
       "en": "District 20 Yurodivy Ryoshu",
@@ -922,7 +978,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 9
     },
     "흑운회 와카슈 료슈": {
       "en": "Kurokumo Clan Wakashu Ryoshu",
@@ -939,7 +996,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 3
     },
     "료. 고. 파. 주방장 료슈": {
       "en": "R.B. Chef de Cuisine Ryoshu",
@@ -956,7 +1014,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 4
     },
     "W사 3등급 정리 요원 료슈": {
       "en": "W Corp. L3 Cleanup Agent Ryoshu",
@@ -973,7 +1032,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 5
     },
     "에드가 가문 치프 버틀러 료슈": {
       "en": "Edgar Family Chief Butler Ryoshu",
@@ -990,7 +1050,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 8
     },
     "로보토미 E.G.O::적안・참회 료슈": {
       "en": "Lobotomy E.G.O::Red Eyes & Penitence Ryoshu",
@@ -1007,7 +1068,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 10
     },
     "흑수 - 묘 료슈": {
       "en": "Heishou Pack - Mao Branch Ryoshu",
@@ -1024,7 +1086,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 11
     },
     "N사 E.G.O::경멸, 경외 료슈": {
       "en": "N Corp. E.G.O::Contempt, Awe Ryoshu",
@@ -1041,7 +1104,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 12
     },
     "홍원 방랑무사 료슈": {
       "en": "Drifting Blade of Hongyuan Ryoshu",
@@ -1058,7 +1122,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 13
     },
     "로보토미 E.G.O::잔향・외로움 료슈": {
       "en": "Lobotomy E.G.O::Faint Aroma & Solitude Ryoshu",
@@ -1075,7 +1140,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 14
     },
     "거미집의 검 료슈": {
       "en": "Blade of the House of Spiders Ryoshu",
@@ -1092,7 +1158,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 15
     },
     "오트쿠튀르::르누아르 신발관 료슈": {
       "en": "Haute Couture::Le Noir Footwear Hall Ryoshu",
@@ -1109,7 +1176,9 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "meursault": {
@@ -1128,7 +1197,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 리우 협회 6과 뫼르소": {
       "en": "Liu Assoc. South Section 6 Meursault",
@@ -1145,7 +1215,8 @@
           "type": "pierce",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 2
     },
     "장미스패너 공방 해결사 뫼르소": {
       "en": "Rosespanner Workshop Fixer Meursault",
@@ -1162,7 +1233,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 5
     },
     "중지 작은 아우 뫼르소": {
       "en": "The Middle Little Brother Meursault",
@@ -1179,7 +1251,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 7
     },
     "데드레빗츠 보스 뫼르소": {
       "en": "Dead Rabbits Boss Meursault",
@@ -1196,7 +1269,8 @@
           "type": "blunt",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 9
     },
     "W사 2등급 정리 요원 뫼르소": {
       "en": "W Corp. L2 Cleanup Agent Meursault",
@@ -1213,7 +1287,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 3
     },
     "N사 큰 망치 뫼르소": {
       "en": "N Corp. Großhammer Meursault",
@@ -1230,7 +1305,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 4
     },
     "R사 제 4무리 코뿔소팀 뫼르소": {
       "en": "R Corp. 4th Pack Rhino Meursault",
@@ -1247,7 +1323,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 6
     },
     "검계 우두머리 뫼르소": {
       "en": "Blade Lineage Mentor Meursault",
@@ -1264,7 +1341,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 8
     },
     "남부 디에치 협회 4과 부장 뫼르소": {
       "en": "Dieci Assoc. South Section 4 Director Meursault",
@@ -1281,7 +1359,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 10
     },
     "서부 섕크 협회 3과 뫼르소": {
       "en": "Cinq Assoc. West Section 3 Meursault",
@@ -1298,7 +1377,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 11
     },
     "동부 엄지 카포IIII 뫼르소": {
       "en": "The Thumb East Capo IIII Meursault",
@@ -1315,7 +1395,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 12
     },
     "라만차랜드 왕자 뫼르소": {
       "en": "The Prince of La Manchaland Meursault",
@@ -1332,7 +1413,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 13
     },
     "로보토미 E.G.O::호넷【변조】 뫼르소": {
       "en": "Lobotomy E.G.O::Hornet【Alteration】Meursault",
@@ -1349,7 +1431,8 @@
           "type": "pierce",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 14
     },
     "약지 야수파 스튜던트 뫼르소": {
       "en": "The Ring Fauvist Student Meursault",
@@ -1366,7 +1449,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 15
     }
   },
   "honglu": {
@@ -1385,7 +1469,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 1
     },
     "흑운회 와카슈 홍루": {
       "en": "Kurokumo Clan Wakashu Hong Lu",
@@ -1402,7 +1487,8 @@
           "type": "slash",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 2
     },
     "남부 리우 협회 5과 홍루": {
       "en": "Liu Assoc. South Section 5 Hong Lu",
@@ -1419,7 +1505,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 4
     },
     "W사 2등급 정리 요원 홍루": {
       "en": "W Corp. L2 Cleanup Agent Hong Lu",
@@ -1436,7 +1523,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 6
     },
     "갈고리 사무소 해결사 홍루": {
       "en": "Hook Office Fixer Hong Lu",
@@ -1453,7 +1541,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 7
     },
     "송곳니 사냥 사무소 해결사 홍루": {
       "en": "Fanghunt Office Fixer Hong Lu",
@@ -1470,7 +1559,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 10
     },
     "콩콩이파 두목 홍루": {
       "en": "Tingtang Gang Gangleader Hong Lu",
@@ -1487,7 +1577,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 3
     },
     "K사 3등급 적출직 직원 홍루": {
       "en": "K Corp. Class 3 Excision Staff Hong Lu",
@@ -1504,7 +1595,8 @@
           "type": "slash",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 5
     },
     "남부 디에치 협회 4과 홍루": {
       "en": "Dieci Assoc. South Section 4 Hong Lu",
@@ -1521,7 +1613,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 8
     },
     "20구 유로지비 홍루": {
       "en": "District 20 Yurodivy Hong Lu",
@@ -1538,7 +1631,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 9
     },
     "마침표 사무소 대표 홍루": {
       "en": "Full-Stop Office Rep Hong Lu",
@@ -1555,7 +1649,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 11
     },
     "R사 제 4무리 순록팀 홍루": {
       "en": "R Corp. 4th Pack Reindeer Hong Lu",
@@ -1572,7 +1667,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 12
     },
     "홍원 군주 홍루": {
       "en": "The Lord of Hongyuan Hong Lu",
@@ -1589,7 +1685,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 13
     },
     "거미집 약지 아비 홍루": {
       "en": "The House of Spiders: The Ring Nursefather Hong Lu",
@@ -1606,7 +1703,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 14
     },
     "S사 추노꾼 홍루": {
       "en": "S Corp. Ch'unokkun Hong Lu",
@@ -1623,7 +1721,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 15
     },
     "동부 섕크 협회 3과 홍루": {
       "en": "Cinq Assoc. East Section 3 Hong Lu",
@@ -1640,7 +1739,9 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 16,
+      "no_guess": true
     },
     "오트쿠튀르::르누아르 3F 방송실 홍루": {
       "en": "Haute Couture::Le Noir 3F Public Address Room Hong Lu",
@@ -1657,7 +1758,9 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 17,
+      "no_guess": true
     }
   },
   "heathcliff": {
@@ -1676,7 +1779,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 시 협회 5과 히스클리프": {
       "en": "Shi Assoc. South Section 5 Heathcliff",
@@ -1693,7 +1797,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 2
     },
     "N사 작은 망치 히스클리프": {
       "en": "N Corp. Kleinhammer Heathcliff",
@@ -1710,7 +1815,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 4
     },
     "남부 세븐 협회 4과 히스클리프": {
       "en": "Seven Assoc. South Section 4 Heathcliff",
@@ -1727,7 +1833,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 6
     },
     "멀티크랙 사무소 해결사 히스클리프": {
       "en": "MultiCrack Office Fixer Heathcliff",
@@ -1744,7 +1851,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 9
     },
     "R사 제 4무리 토끼팀 히스클리프": {
       "en": "R Corp. 4th Pack Rabbit Heathcliff",
@@ -1761,7 +1869,8 @@
           "type": "pierce",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 3
     },
     "로보토미 E.G.O::여우비 히스클리프": {
       "en": "Lobotomy E.G.O::Sunshower Heathcliff",
@@ -1778,7 +1887,8 @@
           "type": "pierce",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 5
     },
     "피쿼드호 작살잡이 히스클리프": {
       "en": "The Pequod Harpooneer Heathcliff",
@@ -1795,7 +1905,8 @@
           "type": "pierce",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 7
     },
     "남부 외우피 협회 3과 히스클리프": {
       "en": "Öufi Assoc. South Section 3 Heathcliff",
@@ -1812,7 +1923,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 8
     },
     "와일드헌트 히스클리프": {
       "en": "Wild Hunt Heathcliff",
@@ -1829,7 +1941,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 10
     },
     "마침표 사무소 해결사 히스클리프": {
       "en": "Full-Stop Office Fixer Heathcliff",
@@ -1846,7 +1959,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 11
     },
     "흑운회 와카슈 히스클리프": {
       "en": "Kurokumo Clan Wakashu Heathcliff",
@@ -1863,7 +1977,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 12
     },
     "W사 4등급 정리 요원 - CCA 히스클리프": {
       "en": "W Corp. L4 Cleanup Agent - CCA Heathcliff",
@@ -1880,7 +1995,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 13
     },
     "흑수 - 유 필두 히스클리프": {
       "en": "Heishou Pack - You Branch Adept Heathcliff",
@@ -1897,7 +2013,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 14
     },
     "중지 작은 형님 히스클리프": {
       "en": "The Middle Big Brother Heathcliff",
@@ -1914,7 +2031,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 15
     },
     "거미집 엄지 제자 히스클리프": {
       "en": "The House of Spiders: The Thumb Apprentice Heathcliff",
@@ -1931,7 +2049,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 16
     },
     "오트쿠튀르::르루주 바느질의 왕 히스클리프": {
       "en": "Haute Couture::Le Rouge King of Needleworks Heathcliff",
@@ -1948,7 +2067,9 @@
           "type": "pierce",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 17,
+      "no_guess": true
     }
   },
   "ishmael": {
@@ -1967,7 +2088,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 시 협회 5과 이스마엘": {
       "en": "Shi Assoc. South Section 5 Ishmael",
@@ -1984,7 +2106,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 3
     },
     "LCCB 대리 이스마엘": {
       "en": "LCCB Assistant Manager Ishmael",
@@ -2001,7 +2124,8 @@
           "type": "blunt",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 4
     },
     "로보토미 E.G.O::출렁임 이스마엘": {
       "en": "Lobotomy E.G.O::Sloshing Ishmael",
@@ -2018,7 +2142,8 @@
           "type": "blunt",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 5
     },
     "에드가 가문 버틀러 이스마엘": {
       "en": "Edgar Family Butler Ishmael",
@@ -2035,7 +2160,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 9
     },
     "R사 제 4무리 순록팀 이스마엘": {
       "en": "R Corp. 4th Pack Reindeer Ishmael",
@@ -2052,7 +2178,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 2
     },
     "남부 리우 협회 4과 이스마엘": {
       "en": "Liu Assoc. South Section 4 Ishmael",
@@ -2069,7 +2196,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 6
     },
     "어금니 보트 센터 해결사 이스마엘": {
       "en": "Molar Boatworks Fixer Ishmael",
@@ -2086,7 +2214,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 7
     },
     "피쿼드호 선장 이스마엘": {
       "en": "The Pequod Captain Ishmael",
@@ -2103,7 +2232,8 @@
           "type": "pierce",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 8
     },
     "서부 츠바이 협회 3과 이스마엘": {
       "en": "Zwei Assoc. West Section 3 Ishmael",
@@ -2120,7 +2250,8 @@
           "type": "blunt",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 10
     },
     "흑운회 부조장 이스마엘": {
       "en": "Kurokumo Clan Captain Ishmael",
@@ -2137,7 +2268,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 11
     },
     "가주 후보 이스마엘": {
       "en": "Family Hierarch Candidate Ishmael",
@@ -2154,7 +2286,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 12
     },
     "정사무소 대표 이스마엘": {
       "en": "Jeong's Office Rep Ishmael",
@@ -2171,7 +2304,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 13
     },
     "거미집 중지 제자 이스마엘": {
       "en": "The House of Spiders: The Middle Apprentice Ishmael",
@@ -2188,7 +2322,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 14
     },
     "LCD 현장추리팀 이스마엘": {
       "en": "LCD OSIR Team Ishmael",
@@ -2205,7 +2340,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 15
     },
     "오트쿠튀르::르루주 부티크 이스마엘": {
       "en": "Haute Couture::Boutique du Rouge Ishmael",
@@ -2222,7 +2358,9 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "rodion": {
@@ -2241,7 +2379,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 1
     },
     "LCCB 대리 로쟈": {
       "en": "LCCB Assistant Manager Rodion",
@@ -2258,7 +2397,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 3
     },
     "N사 중간 망치 로쟈": {
       "en": "N Corp. Mittelhammer Rodion",
@@ -2275,7 +2415,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 4
     },
     "남부 츠바이 협회 5과 로쟈": {
       "en": "Zwei Assoc. South Section 5 Rodion",
@@ -2292,7 +2433,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 6
     },
     "T사 2등급 징수직 직원 로쟈": {
       "en": "T Corp. Class 2 Collection Staff Rodion",
@@ -2309,7 +2451,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 9
     },
     "흑운회 와카슈 로쟈": {
       "en": "Kurokumo Clan Wakashu Rodion",
@@ -2326,7 +2469,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 2
     },
     "장미스패너 공방 대표 로쟈": {
       "en": "Rosespanner Workshop Rep Rodion",
@@ -2343,7 +2487,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 5
     },
     "남부 디에치 협회 4과 로쟈": {
       "en": "Dieci Assoc. South Section 4 Rodion",
@@ -2360,7 +2505,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 7
     },
     "남부 리우 협회 4과 부장 로쟈": {
       "en": "Liu Assoc. South Section 4 Director Rodion",
@@ -2377,7 +2523,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 8
     },
     "북부 제뱌찌 협회 3과 로쟈": {
       "en": "Devyat' Assoc. North Section 3 Rodion",
@@ -2394,7 +2541,8 @@
           "type": "slash",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 10
     },
     "라만차랜드 공주 로쟈": {
       "en": "The Princess of La Manchaland Rodion",
@@ -2411,7 +2559,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 11
     },
     "흑수 - 사 로쟈": {
       "en": "Heishou Pack - Si Branch Rodion",
@@ -2428,7 +2577,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 12
     },
     "로보토미 E.G.O::눈물로 벼려낸 검 로쟈": {
       "en": "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion",
@@ -2445,7 +2595,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 13
     },
     "R사 제 4무리 순록팀 로쟈": {
       "en": "R Corp. 4th Pack Reindeer Rodion",
@@ -2462,7 +2613,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 14
     },
     "약지 야수파 도슨트 로쟈": {
       "en": "The Ring Fauvist Docent Rodion",
@@ -2479,7 +2631,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 15
     },
     "거미집 엄지 아비 로쟈": {
       "en": "The House of Spiders: The Thumb Nursefather Rodion",
@@ -2496,7 +2649,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 16
     },
     "오트쿠튀르::수선실 로쟈": {
       "en": "Haute Couture::Alteration Shop Rodion",
@@ -2513,7 +2667,9 @@
           "type": "slash",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 17,
+      "no_guess": true
     }
   },
   "sinclair": {
@@ -2532,7 +2688,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 츠바이 협회 6과 싱클레어": {
       "en": "Zwei Assoc. South Section 6 Sinclair",
@@ -2549,7 +2706,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 3
     },
     "마리아치 보스 싱클레어": {
       "en": "Los Mariachis Jefe Sinclair",
@@ -2566,7 +2724,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 4
     },
     "로보토미 E.G.O::홍적 싱클레어": {
       "en": "Lobotomy E.G.O::Red Sheet Sinclair",
@@ -2583,7 +2742,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 6
     },
     "어금니 보트 센터 해결사 싱클레어": {
       "en": "Molar Boatworks Fixer Sinclair",
@@ -2600,7 +2760,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 7
     },
     "서부 츠바이 협회 3과 싱클레어": {
       "en": "Zwei Assoc. West Section 3 Sinclair",
@@ -2617,7 +2778,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 10
     },
     "검계 살수 싱클레어": {
       "en": "Blade Lineage Salsu Sinclair",
@@ -2634,7 +2796,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 2
     },
     "쥐어들 자 싱클레어": {
       "en": "The One Who Shall Grip Sinclair",
@@ -2651,7 +2814,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 5
     },
     "남부 섕크 협회 4과 부장 싱클레어": {
       "en": "Cinq Assoc. South Section 4 Director Sinclair",
@@ -2668,7 +2832,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 8
     },
     "새벽 사무소 해결사 싱클레어": {
       "en": "Dawn Office Fixer Sinclair",
@@ -2685,7 +2850,8 @@
           "type": "pierce",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 9
     },
     "북부 제뱌찌 협회 3과 싱클레어": {
       "en": "Devyat' Assoc. North Section 3 Sinclair",
@@ -2702,7 +2868,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 11
     },
     "중지 작은 아우 싱클레어": {
       "en": "The Middle Little Brother Sinclair",
@@ -2719,7 +2886,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 12
     },
     "동부 엄지 솔다토II 싱클레어": {
       "en": "The Thumb East Soldato II Sinclair",
@@ -2736,7 +2904,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 13
     },
     "흑수 - 유 싱클레어": {
       "en": "Heishou Pack - You Branch Sinclair",
@@ -2753,7 +2922,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 14
     },
     "거미집 소지 제자 싱클레어": {
       "en": "The House of Spiders: The Pinky Apprentice Sinclair",
@@ -2770,7 +2940,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 15
     },
     "오트쿠튀르::르루주 붉은 신 싱클레어": {
       "en": "Haute Couture::The Crimson God of Le Rouge Sinclair",
@@ -2787,7 +2958,9 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 16,
+      "no_guess": true
     },
     "쐐기 사무소 해결사 싱클레어": {
       "en": "Wedge Office Fixer Sinclair",
@@ -2804,7 +2977,9 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 17,
+      "no_guess": true
     }
   },
   "outis": {
@@ -2823,7 +2998,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 1
     },
     "검계 살수 오티스": {
       "en": "Blade Lineage Salsu Outis",
@@ -2840,7 +3016,8 @@
           "type": "slash",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 2
     },
     "G사 부장 오티스": {
       "en": "G Corp. Head Manager Outis",
@@ -2857,7 +3034,8 @@
           "type": "blunt",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 3
     },
     "남부 섕크 협회 4과 오티스": {
       "en": "Cinq Assoc. South Section 4 Outis",
@@ -2874,7 +3052,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 6
     },
     "약지 점묘파 스튜던트 오티스": {
       "en": "The Ring Pointillist Student Outis",
@@ -2891,7 +3070,8 @@
           "type": "pierce",
           "sin": "gluttony"
         }
-      ]
+      ],
+      "no": 9
     },
     "남부 세븐 협회 6과 부장 오티스": {
       "en": "Seven Assoc. South Section 6 Director Outis",
@@ -2908,7 +3088,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 4
     },
     "어금니 사무소 해결사 오티스": {
       "en": "Molar Office Fixer Outis",
@@ -2925,7 +3106,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 5
     },
     "로보토미 E.G.O::마탄 오티스": {
       "en": "Lobotomy E.G.O::Magic Bullet Outis",
@@ -2942,7 +3124,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 7
     },
     "워더링하이츠 치프 버틀러 오티스": {
       "en": "Wuthering Heights Chief Butler Outis",
@@ -2959,7 +3142,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 8
     },
     "W사 3등급 정리 요원 팀장 오티스": {
       "en": "W Corp. L3 Cleanup Captain Outis",
@@ -2976,7 +3160,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 10
     },
     "라만차랜드 이발사 오티스": {
       "en": "The Barber of La Manchaland Outis",
@@ -2993,7 +3178,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 11
     },
     "흑수 - 묘 오티스": {
       "en": "Heishou Pack - Mao Branch Outis",
@@ -3010,7 +3196,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 12
     },
     "T사 3등급 강력징수직 직원 오티스": {
       "en": "T Corp. Class 3 VDCU Staff Outis",
@@ -3027,7 +3214,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 13
     },
     "LCA 우제트 선봉 3팀 팀장 오티스": {
       "en": "LCA Udjat Vanguard Team 3 Leader Outis",
@@ -3044,7 +3232,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 14
     },
     "거미집 중지 아비 오티스": {
       "en": "The House of Spiders: The Middle Nursefather Outis",
@@ -3061,7 +3250,8 @@
           "type": "blunt",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 15
     },
     "쐐기 사무소 대표 오티스": {
       "en": "Wedge Office Rep Outis",
@@ -3078,7 +3268,9 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "gregor": {
@@ -3097,7 +3289,8 @@
           "type": "pierce",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 1
     },
     "남부 리우 협회 6과 그레고르": {
       "en": "Liu Assoc. South Section 6 Gregor",
@@ -3114,7 +3307,8 @@
           "type": "blunt",
           "sin": "sloth"
         }
-      ]
+      ],
+      "no": 2
     },
     "료. 고. 파. 조수 그레고르": {
       "en": "R.B. Sous-chef Gregor",
@@ -3131,7 +3325,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 4
     },
     "장미스패너 공방 해결사 그레고르": {
       "en": "Rosespanner Workshop Fixer Gregor",
@@ -3148,7 +3343,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 5
     },
     "흑운회 부조장 그레고르": {
       "en": "Kurokumo Clan Captain Gregor",
@@ -3165,7 +3361,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 8
     },
     "G사 일등대리 그레고르": {
       "en": "G Corp. Manager Corporal Gregor",
@@ -3182,7 +3379,8 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 3
     },
     "남부 츠바이 협회 4과 그레고르": {
       "en": "Zwei Assoc. South Section 4 Gregor",
@@ -3199,7 +3397,8 @@
           "type": "slash",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 6
     },
     "쌍갈고리 해적단 부선장 그레고르": {
       "en": "Twinhook Pirates First Mate Gregor",
@@ -3216,7 +3415,8 @@
           "type": "pierce",
           "sin": "gloom"
         }
-      ]
+      ],
+      "no": 7
     },
     "에드가 가문 승계자 그레고르": {
       "en": "Edgar Family Heir Gregor",
@@ -3233,7 +3433,8 @@
           "type": "slash",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 9
     },
     "라만차랜드 신부 그레고르": {
       "en": "The Priest of La Manchaland Gregor",
@@ -3250,7 +3451,8 @@
           "type": "blunt",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 10
     },
     "불주먹 사무소 생존자 그레고르": {
       "en": "Firefist Office Survivor Gregor",
@@ -3267,7 +3469,8 @@
           "type": "blunt",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 11
     },
     "흑수 - 사 그레고르": {
       "en": "Heishou Pack - Si Branch Gregor",
@@ -3284,7 +3487,8 @@
           "type": "pierce",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 12
     },
     "밤의 송곳 카피타노 그레고르": {
       "en": "Night Awls Capitano Gregor",
@@ -3301,7 +3505,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 13
     },
     "로보토미 E.G.O::램프 그레고르": {
       "en": "Lobotomy E.G.O::Lamp Gregor",
@@ -3318,7 +3523,8 @@
           "type": "pierce",
           "sin": "pride"
         }
-      ]
+      ],
+      "no": 14
     },
     "LCE E.G.O::AEDD 그레고르": {
       "en": "LCE E.G.O::AEDD Gregor",
@@ -3335,7 +3541,8 @@
           "type": "slash",
           "sin": "envy"
         }
-      ]
+      ],
+      "no": 15
     },
     "새벽 사무소 대표 그레고르": {
       "en": "Dawn Office Rep Gregor",
@@ -3352,7 +3559,8 @@
           "type": "slash",
           "sin": "wrath"
         }
-      ]
+      ],
+      "no": 16
     },
     "오트쿠튀르::르루주 B2F 타래둥지 그레고르": {
       "en": "Haute Couture::Le Rouge B2F Skein Nest Gregor",
@@ -3369,7 +3577,9 @@
           "type": "pierce",
           "sin": "lust"
         }
-      ]
+      ],
+      "no": 17,
+      "no_guess": true
     }
   }
 }

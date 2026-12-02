@@ -345,8 +345,6 @@
   /* ---------- E.G.O 칸 (인격 아래, 게임 E.G.O 현황처럼 가로 띠) ---------- */
   .ego-strip{width:100%;display:flex;flex-direction:column;gap:3px;}
   .ego-strip[hidden], body.no-ego .ego-strip, body.no-ego .ego-link, body.no-ego .ego-reroll, body.no-ego .ego-only{display:none;}
-  .ego-reroll{width:100%;font-size:11px;padding:5px 4px;border-radius:3px;border:1px solid var(--line-soft);background:transparent;color:var(--ink-faint);cursor:pointer;font-family:var(--sans);}
-  .ego-reroll:hover{border-color:var(--gold);color:var(--gold-bright);}
   .ego-row{position:relative;display:flex;align-items:center;height:30px;border:1px solid var(--line-soft);border-radius:3px;
     background:var(--bg-1) center/cover no-repeat;overflow:hidden;}
   .ego-row::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,6,.92) 0%,rgba(10,8,6,.55) 38%,rgba(10,8,6,.15) 100%);}
@@ -688,8 +686,8 @@
     <button class="btn" id="stopAll">전체 정지</button>
     <button class="btn" id="resetAll">전체 초기화</button>
     <button class="btn" id="copyResults">결과 복사</button>
-    <label class="ego-toggle" title="인격을 뽑을 때 보유 E.G.O도 등급별로 함께 뽑습니다. ZAYIN은 항상 장착되며 ZAYIN끼리만 바뀌고, TETH 이상은 미장착이 나올 수도 있습니다."><input type="checkbox" id="egoToggle" checked> E.G.O도 뽑기</label>
-    <button class="btn ego-only" id="rollEgoAll" title="인격은 그대로 두고 12명의 E.G.O만 다시 뽑습니다.">E.G.O만 전체 뽑기</button>
+    <label class="ego-toggle" title="전체 뽑기 때 보유 E.G.O도 등급별로 함께 뽑고, 각 칸에 E.G.O 뽑기 버튼을 보여 줍니다. ZAYIN은 항상 장착되며 ZAYIN끼리만 바뀌고, TETH 이상은 미장착이 나올 수도 있습니다."><input type="checkbox" id="egoToggle" checked> E.G.O도 뽑기</label>
+    <button class="btn ego-only" id="rollEgoAll" title="인격은 그대로 두고 12명의 E.G.O만 다시 뽑습니다.">E.G.O 전체 뽑기</button>
     <button class="btn" id="copyGameCode" title="뽑은 인격으로 림버스 컴퍼니 편성 코드를 만들어 복사합니다. 뽑지 않은 수감자는 LCB 수감자, E.G.O는 뽑은 결과(없으면 기본 ZAYIN), 순서는 이상부터 그레고르까지입니다.">인게임 코드 복사</button>
   </div>
 
@@ -1740,10 +1738,10 @@ function renderRoster(){
       <div class="identity-cell">
         <div class="identity-media" id="media-${s.id}"><img id="img-${s.id}" alt="${s.name} 인격 이미지"></div>
         <div class="identity-display empty" id="display-${s.id}">인격을 뽑아보세요</div>
-        <button class="roll-btn" id="btn-${s.id}">뽑기</button>
-        <div class="ego-strip" id="ego-${s.id}"></div>
+        <button class="roll-btn" id="btn-${s.id}">인격 뽑기</button>
         <div class="edit-link" data-target="${s.id}">보유 인격 체크</div>
-        <button class="ego-reroll" type="button" data-ego-roll="${s.id}">E.G.O만 뽑기</button>
+        <div class="ego-strip" id="ego-${s.id}"></div>
+        <button class="roll-btn ego-reroll" type="button" data-ego-roll="${s.id}">E.G.O 뽑기</button>
         <div class="edit-link ego-link" data-ego-target="${s.id}">보유 E.G.O 체크</div>
       </div>
     `;
@@ -1777,7 +1775,7 @@ function handleRollClick(id){
   // 'stopping' 중에는 클릭 무시
 }
 
-function startSpin(id){
+function startSpin(id, withEgo){
   const list = activePool(id);
   if(!list || list.length === 0){
     alert('먼저 "인격 목록 편집"에서 해당 칸의 인격을 1개 이상 체크해주세요.');
@@ -1785,6 +1783,7 @@ function startSpin(id){
   }
   const s = state[id];
   s.mode = 'spinning';
+  s.withEgo = !!withEgo;   // 전체 뽑기일 때만 E.G.O도 함께(개별 칸은 인격·E.G.O 버튼이 따로)
 
   const colEl = document.getElementById('col-'+id);
   const btnEl = document.getElementById('btn-'+id);
@@ -1825,14 +1824,14 @@ function startStop(id){
   function tick(now){
     const elapsed = now - startTime;
     if(elapsed >= duration){
-      btnEl.textContent = '뽑기';
+      btnEl.textContent = '인격 뽑기';
       btnEl.classList.remove('is-stopping');
       s.mode = 'idle';
       // 쐐기 사무소 해결사 연동: 짝이 이미 직접 쐐기를 뽑았으면 이쪽도 쐐기로 고정
       const forced = linkedForLanding(id, final);
       showResult(id, forced || final);
       s.forced = !!forced;
-      rollEgo(id);
+      if(s.withEgo) rollEgo(id);
       applyWedgeLink(id);
       saveLastResult(); // 거울 던전 플래너에서 불러올 수 있도록 마지막 결과를 이 브라우저에 보관
       return;
@@ -1906,7 +1905,7 @@ function applyWedgeLink(id){
 document.getElementById('rollAll').addEventListener('click', ()=>{
   SINNERS.forEach((s, i)=>{
     setTimeout(()=>{
-      if(state[s.id].mode === 'idle') startSpin(s.id);
+      if(state[s.id].mode === 'idle') startSpin(s.id, true);
     }, i * 70);
   });
 });
@@ -1934,7 +1933,7 @@ document.getElementById('resetAll').addEventListener('click', ()=>{
     const mediaEl = document.getElementById('media-'+s.id);
     const imgEl = document.getElementById('img-'+s.id);
     colEl.classList.remove('spinning','landed');
-    btnEl.textContent = '뽑기';
+    btnEl.textContent = '인격 뽑기';
     btnEl.classList.remove('is-spinning','is-stopping');
     dispEl.textContent = '인격을 뽑아보세요';
     dispEl.className = 'identity-display empty';

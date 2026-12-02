@@ -344,7 +344,9 @@
 
   /* ---------- E.G.O 칸 (인격 아래, 게임 E.G.O 현황처럼 가로 띠) ---------- */
   .ego-strip{width:100%;display:flex;flex-direction:column;gap:3px;}
-  .ego-strip[hidden], body.no-ego .ego-strip, body.no-ego .ego-link{display:none;}
+  .ego-strip[hidden], body.no-ego .ego-strip, body.no-ego .ego-link, body.no-ego .ego-reroll, body.no-ego .ego-only{display:none;}
+  .ego-reroll{width:100%;font-size:11px;padding:5px 4px;border-radius:3px;border:1px solid var(--line-soft);background:transparent;color:var(--ink-faint);cursor:pointer;font-family:var(--sans);}
+  .ego-reroll:hover{border-color:var(--gold);color:var(--gold-bright);}
   .ego-row{position:relative;display:flex;align-items:center;height:30px;border:1px solid var(--line-soft);border-radius:3px;
     background:var(--bg-1) center/cover no-repeat;overflow:hidden;}
   .ego-row::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,6,.92) 0%,rgba(10,8,6,.55) 38%,rgba(10,8,6,.15) 100%);}
@@ -686,7 +688,8 @@
     <button class="btn" id="stopAll">전체 정지</button>
     <button class="btn" id="resetAll">전체 초기화</button>
     <button class="btn" id="copyResults">결과 복사</button>
-    <label class="ego-toggle" title="인격을 뽑을 때 보유 E.G.O도 등급별로 함께 뽑습니다. ZAYIN은 항상 장착되며 ZAYIN끼리만 바뀝니다."><input type="checkbox" id="egoToggle" checked> E.G.O도 뽑기</label>
+    <label class="ego-toggle" title="인격을 뽑을 때 보유 E.G.O도 등급별로 함께 뽑습니다. ZAYIN은 항상 장착되며 ZAYIN끼리만 바뀌고, TETH 이상은 미장착이 나올 수도 있습니다."><input type="checkbox" id="egoToggle" checked> E.G.O도 뽑기</label>
+    <button class="btn ego-only" id="rollEgoAll" title="인격은 그대로 두고 12명의 E.G.O만 다시 뽑습니다.">E.G.O만 전체 뽑기</button>
     <button class="btn" id="copyGameCode" title="뽑은 인격으로 림버스 컴퍼니 편성 코드를 만들어 복사합니다. 뽑지 않은 수감자는 LCB 수감자, E.G.O는 뽑은 결과(없으면 기본 ZAYIN), 순서는 이상부터 그레고르까지입니다.">인게임 코드 복사</button>
   </div>
 
@@ -1740,6 +1743,7 @@ function renderRoster(){
         <button class="roll-btn" id="btn-${s.id}">뽑기</button>
         <div class="ego-strip" id="ego-${s.id}"></div>
         <div class="edit-link" data-target="${s.id}">보유 인격 체크</div>
+        <button class="ego-reroll" type="button" data-ego-roll="${s.id}">E.G.O만 뽑기</button>
         <div class="edit-link ego-link" data-ego-target="${s.id}">보유 E.G.O 체크</div>
       </div>
     `;
@@ -1921,6 +1925,7 @@ document.getElementById('resetAll').addEventListener('click', ()=>{
     st.mode = 'idle';
     st.current = null;
     st.forced = false;
+    clearInterval(st.egoTimer);
     st.ego = null;
     renderEgo(s.id);
     const colEl = document.getElementById('col-'+s.id);
@@ -2024,16 +2029,34 @@ function baseZayin(sid){
   return list.find(isBaseEgo) || list[0] || null;
 }
 function egoByName(sid, name){ return (egoData[sid] || []).find(e=>e.name === name) || null; }
-function rollEgo(id){
-  if(!egoEnabled() || !egoData[id]) return;
+// 등급별로 하나씩: ZAYIN은 항상 장착, TETH 이상은 보유 E.G.O와 "미장착" 중에서 고름
+function pickEgo(id){
   const ego = {};
   EGO_TIERS.forEach(t=>{
-    let pool = egoData[id].filter(e=>e.tier === t.id && egoOwned(id, e));
-    if(t.id === 'zayin' && !pool.length && baseZayin(id)) pool = [baseZayin(id)];  // ZAYIN은 항상 장착
-    if(pool.length) ego[t.id] = randomFrom(pool).name;
+    let pool = egoData[id].filter(e=>e.tier === t.id && egoOwned(id, e)).map(e=>e.name);
+    if(t.id === 'zayin'){
+      if(!pool.length && baseZayin(id)) pool = [baseZayin(id).name];
+    } else {
+      pool.push(null);   // 미장착
+    }
+    const v = pool.length ? randomFrom(pool) : null;
+    if(v) ego[t.id] = v;
   });
-  state[id].ego = ego;
-  renderEgo(id, true);
+  return ego;
+}
+function rollEgo(id, animate){
+  if(!egoEnabled() || !egoData[id]) return;
+  const st = state[id];
+  clearInterval(st.egoTimer);
+  if(!animate){ st.ego = pickEgo(id); renderEgo(id, true); return; }
+  // E.G.O만 뽑을 때는 잠깐 돌아가는 연출
+  const t0 = performance.now();
+  st.egoTimer = setInterval(()=>{
+    st.ego = pickEgo(id);
+    const done = performance.now() - t0 > 650;
+    renderEgo(id, done);
+    if(done){ clearInterval(st.egoTimer); saveLastResult(); }
+  }, 60);
 }
 function renderEgo(id, landed){
   const box = document.getElementById('ego-'+id);
@@ -2088,6 +2111,10 @@ document.getElementById('egoClose').addEventListener('click', closeEgoModal);
 document.getElementById('egoSave').addEventListener('click', closeEgoModal);
 document.getElementById('egoOverlay').addEventListener('click', e=>{ if(e.target.id === 'egoOverlay') closeEgoModal(); });
 rosterEl.querySelectorAll('.ego-link').forEach(el=>el.addEventListener('click', ()=>openEgoModal(el.dataset.egoTarget)));
+rosterEl.querySelectorAll('[data-ego-roll]').forEach(el=>el.addEventListener('click', ()=>rollEgo(el.dataset.egoRoll, true)));
+document.getElementById('rollEgoAll').addEventListener('click', ()=>{
+  SINNERS.forEach((s, i)=>setTimeout(()=>rollEgo(s.id, true), i * 50));
+});
 (function(){
   const tg = document.getElementById('egoToggle');
   try{ if(localStorage.getItem(EGO_TOGGLE_KEY) === '0') tg.checked = false; }catch(e){}

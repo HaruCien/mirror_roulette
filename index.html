@@ -1821,29 +1821,16 @@ function startStop(id){
   function tick(now){
     const elapsed = now - startTime;
     if(elapsed >= duration){
-      dispEl.textContent = final;
-      dispEl.classList.remove('spinning');
-      dispEl.classList.add('landed');
-      colEl.classList.remove('spinning');
-      colEl.classList.add('landed');
       btnEl.textContent = '뽑기';
       btnEl.classList.remove('is-stopping');
       s.mode = 'idle';
-      s.current = final;
+      // 쐐기 사무소 해결사 연동: 짝이 이미 직접 쐐기를 뽑았으면 이쪽도 쐐기로 고정
+      const forced = linkedForLanding(id, final);
+      showResult(id, forced || final);
+      s.forced = !!forced;
       rollEgo(id);
+      applyWedgeLink(id);
       saveLastResult(); // 거울 던전 플래너에서 불러올 수 있도록 마지막 결과를 이 브라우저에 보관
-
-      const mediaEl = document.getElementById('media-'+id);
-      const imgEl = document.getElementById('img-'+id);
-      const finalItem = identities[id].find(it=>it.text === final);
-      if(finalItem && finalItem.img){
-        imgEl.onerror = ()=>{ mediaEl.classList.remove('show'); };
-        imgEl.src = finalItem.img;
-        mediaEl.classList.add('show');
-      } else {
-        mediaEl.classList.remove('show');
-        imgEl.removeAttribute('src');
-      }
       return;
     }
     dispEl.textContent = randomFrom(list);
@@ -1852,6 +1839,63 @@ function startStop(id){
     s.timer = setTimeout(()=>requestAnimationFrame(tick), nextDelay);
   }
   requestAnimationFrame(tick);
+}
+
+// 결과 칸에 인격 표시(이름, 그림)
+function showResult(id, text){
+  const st = state[id];
+  st.current = text;
+  const dispEl = document.getElementById('display-'+id);
+  const colEl = document.getElementById('col-'+id);
+  dispEl.textContent = text;
+  dispEl.className = 'identity-display';
+  void dispEl.offsetWidth;  // 애니메이션 다시 재생
+  dispEl.classList.add('landed');
+  colEl.classList.remove('spinning');
+  colEl.classList.add('landed');
+  const mediaEl = document.getElementById('media-'+id);
+  const imgEl = document.getElementById('img-'+id);
+  const item = identities[id].find(it=>it.text === text);
+  if(item && item.img){
+    imgEl.onerror = ()=>{ mediaEl.classList.remove('show'); };
+    imgEl.src = item.img;
+    mediaEl.classList.add('show');
+  } else {
+    mediaEl.classList.remove('show');
+    imgEl.removeAttribute('src');
+  }
+}
+
+// ---- 쐐기 사무소 해결사 돈키호테·싱클레어 연동 ----
+// 게임에서 두 인격은 한 쌍이라 한쪽을 편성하면 다른 쪽도 강제로 편성됩니다.
+// 한쪽이 쐐기를 뽑으면 다른 쪽도 쐐기로 바꾸고, 쐐기에서 다른 인격으로 바뀌면 강제로 따라온 짝은 LCB 수감자로 되돌립니다.
+const WEDGE_PAIR = {donquixote:'sinclair', sinclair:'donquixote'};
+function isWedge(text){ return normName(text).includes('쐐기사무소해결사'); }
+function rosterTextOf(id, test, fallback){
+  const it = (identities[id] || []).find(it=>test(it.text));
+  return it ? it.text : fallback;
+}
+function wedgeText(id){ return rosterTextOf(id, isWedge, '[000] | 쐐기 사무소 해결사 ' + SINNERS.find(s=>s.id === id).name); }
+function lcbText(id){ return rosterTextOf(id, t=>normName(t).startsWith('LCB수감자'), '[000] | LCB 수감자 ' + SINNERS.find(s=>s.id === id).name); }
+// 이번에 멈춘 결과 대신 써야 할 인격(짝이 스스로 쐐기를 뽑아 둔 경우), 없으면 null
+function linkedForLanding(id, final){
+  const p = WEDGE_PAIR[id];
+  if(!p || isWedge(final)) return null;
+  const ps = state[p];
+  if(ps.mode !== 'idle' || !isWedge(ps.current)) return null;
+  return ps.forced ? null : wedgeText(id);
+}
+// id의 결과에 맞춰 짝을 바꿈
+function applyWedgeLink(id){
+  const p = WEDGE_PAIR[id];
+  if(!p) return;
+  const me = state[id], ps = state[p];
+  if(ps.mode !== 'idle') return;   // 짝이 아직 도는 중이면 멈출 때 맞춰짐
+  if(isWedge(me.current) && !isWedge(ps.current)){
+    showResult(p, wedgeText(p)); ps.forced = true;
+  } else if(!isWedge(me.current) && isWedge(ps.current) && ps.forced){
+    showResult(p, lcbText(p)); ps.forced = false;
+  }
 }
 
 // ---- 전체 제어 ----
@@ -1876,6 +1920,7 @@ document.getElementById('resetAll').addEventListener('click', ()=>{
     clearTimeout(st.timer);
     st.mode = 'idle';
     st.current = null;
+    st.forced = false;
     st.ego = null;
     renderEgo(s.id);
     const colEl = document.getElementById('col-'+s.id);

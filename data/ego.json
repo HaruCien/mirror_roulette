@@ -5,63 +5,72 @@
       "en": "Bygone Days Yi Sang",
       "tier": "zayin",
       "sin": "gloom",
-      "no": 6
+      "no": 6,
+      "img": "egos/bygone-days-yi-sang.webp"
     },
     {
       "name": "오감도",
       "en": "Crow's Eye View Yi Sang",
       "tier": "zayin",
       "sin": "sloth",
-      "no": 1
+      "no": 1,
+      "img": "egos/crow-s-eye-view-yi-sang.webp"
     },
     {
       "name": "4번째 성냥불",
       "en": "4th Match Flame Yi Sang",
       "tier": "teth",
       "sin": "wrath",
-      "no": 2
+      "no": 2,
+      "img": "egos/4th-match-flame-yi-sang.webp"
     },
     {
       "name": "소망석",
       "en": "Wishing Cairn Yi Sang",
       "tier": "teth",
       "sin": "sloth",
-      "no": 3
+      "no": 3,
+      "img": "egos/wishing-cairn-yi-sang.webp"
     },
     {
       "name": "차원찢개",
       "en": "Dimension Shredder Yi Sang",
       "tier": "he",
       "sin": "pride",
-      "no": 4
+      "no": 4,
+      "img": "egos/dimension-shredder-yi-sang.webp"
     },
     {
       "name": "흉탄",
       "en": "Fell Bullet Yi Sang",
       "tier": "he",
       "sin": "pride",
-      "no": 7
+      "no": 7,
+      "img": "egos/fell-bullet-yi-sang.webp"
     },
     {
       "name": "엄숙한 애도",
       "en": "Solemn Lament Yi Sang",
       "tier": "he",
       "sin": "gloom",
-      "no": 9
+      "no": 9,
+      "img": "egos/solemn-lament-yi-sang.webp"
     },
     {
       "name": "삼천대세계 [三千大世界]",
       "en": "Great Trichiliocosm 三千大世界 Yi Sang",
       "tier": "waw",
       "sin": "wrath",
-      "no": 8
+      "no": 8,
+      "img": "egos/great-trichiliocosm-yi-sang.webp"
     },
     {
       "name": "여우비",
       "en": "Sunshower Yi Sang",
       "tier": "waw",
       "sin": "sloth",
-      "no": 5
+      "no": 5,
+      "img": "egos/sunshower-yi-sang.webp"
     }
   ],
   "faust": [
@@ -70,7 +79,8 @@
       "en": "Representation Emitter Faust",
       "tier": "zayin",
       "sin": "pride",
-      "no": 1
+      "no": 1,
+      "img": "egos/representation-emitter-faust.webp"
     },
     {
       "name": "9장 2절",
@@ -84,21 +94,24 @@
       "en": "Hex Nail Faust",
       "tier": "teth",
       "sin": "envy",
-      "no": 3
+      "no": 3,
+      "img": "egos/hex-nail-faust.webp"
     },
     {
       "name": "올가미",
       "en": "Lasso Faust",
       "tier": "teth",
       "sin": "gluttony",
-      "no": 7
+      "no": 7,
+      "img": "egos/lasso-faust.webp"
     },
     {
       "name": "홍염살",
       "en": "Ardor Blossom Star Faust",
       "tier": "he",
       "sin": "wrath",
-      "no": 10
+      "no": 10,
+      "img": "egos/ardor-blossom-star-faust.webp"
     },
     {
       "name": "명령 : 용해",
@@ -112,28 +125,32 @@
       "en": "Fluid Sac Faust",
       "tier": "he",
       "sin": "gloom",
-      "no": 2
+      "no": 2,
+      "img": "egos/fluid-sac-faust.webp"
     },
     {
       "name": "전봇대",
       "en": "Telepole Faust",
       "tier": "he",
       "sin": "envy",
-      "no": 4
+      "no": 4,
+      "img": "egos/telepole-faust.webp"
     },
     {
       "name": "흉통",
       "en": "Thoracalgia Faust",
       "tier": "he",
       "sin": "pride",
-      "no": 8
+      "no": 8,
+      "img": "egos/thoracalgia-faust.webp"
     },
     {
       "name": "영속",
       "en": "Everlasting Faust",
       "tier": "waw",
       "sin": "sloth",
-      "no": 6
+      "no": 6,
+      "img": "egos/everlasting-faust.webp"
     },
     {
       "name": "구멍",
@@ -141,7 +158,8 @@
       "tier": "waw",
       "sin": "pride",
       "no": 11,
-      "no_guess": true
+      "no_guess": true,
+      "img": "egos/hollow-faust.webp"
     }
   ],
   "donquixote": [
@@ -150,70 +168,80 @@
       "en": "I'll Go fer Scissors. How 'Bout You? Don Quixote",
       "tier": "zayin",
       "sin": "envy",
-      "no": 10
+      "no": 10,
+      "img": "egos/i-ll-go-fer-scissors-how-bout-you-don-quixote.webp"
     },
     {
       "name": "라 샹그레 데 산쵸",
       "en": "La Sangre de Sancho Don Quixote",
       "tier": "zayin",
       "sin": "lust",
-      "no": 1
+      "no": 1,
+      "img": "egos/la-sangre-de-sancho-don-quixote.webp"
     },
     {
       "name": "전기울음",
       "en": "Electric Screaming Don Quixote",
       "tier": "teth",
       "sin": "envy",
-      "no": 6
+      "no": 6,
+      "img": "egos/electric-screaming-don-quixote.webp"
     },
     {
       "name": "평생 스튜",
       "en": "Lifetime Stew Don Quixote",
       "tier": "teth",
       "sin": "lust",
-      "no": 4
+      "no": 4,
+      "img": "egos/lifetime-stew-don-quixote.webp"
     },
     {
       "name": "소망석",
       "en": "Wishing Cairn Don Quixote",
       "tier": "teth",
       "sin": "sloth",
-      "no": 5
+      "no": 5,
+      "img": "egos/wishing-cairn-don-quixote.webp"
     },
     {
       "name": "물주머니",
       "en": "Fluid Sac Don Quixote",
       "tier": "he",
       "sin": "gloom",
-      "no": 2
+      "no": 2,
+      "img": "egos/fluid-sac-don-quixote.webp"
     },
     {
       "name": "홍적",
       "en": "Red Sheet Don Quixote",
       "tier": "he",
       "sin": "gluttony",
-      "no": 8
+      "no": 8,
+      "img": "egos/red-sheet-don-quixote.webp"
     },
     {
       "name": "전봇대",
       "en": "Telepole Don Quixote",
       "tier": "he",
       "sin": "envy",
-      "no": 3
+      "no": 3,
+      "img": "egos/telepole-don-quixote.webp"
     },
     {
       "name": "사랑과 증오의 이름으로",
       "en": "In the Name of Love and Hate Don Quixote",
       "tier": "waw",
       "sin": "envy",
-      "no": 9
+      "no": 9,
+      "img": "egos/in-the-name-of-love-and-hate-don-quixote.webp"
     },
     {
       "name": "갈망-미르칼라",
       "en": "Yearning-Mircalla Don Quixote",
       "tier": "waw",
       "sin": "lust",
-      "no": 7
+      "no": 7,
+      "img": "egos/yearning-mircalla-don-quixote.webp"
     }
   ],
   "ryoshu": [
@@ -222,63 +250,72 @@
       "en": "Forest for the Flames Ryoshu",
       "tier": "zayin",
       "sin": "lust",
-      "no": 1
+      "no": 1,
+      "img": "egos/forest-for-the-flames-ryoshu.webp"
     },
     {
       "name": "소다",
       "en": "Soda Ryoshu",
       "tier": "zayin",
       "sin": "gloom",
-      "no": 5
+      "no": 5,
+      "img": "egos/soda-ryoshu.webp"
     },
     {
       "name": "맹목",
       "en": "Blind Obsession Ryoshu",
       "tier": "teth",
       "sin": "pride",
-      "no": 6
+      "no": 6,
+      "img": "egos/blind-obsession-ryoshu.webp"
     },
     {
       "name": "적안",
       "en": "Red Eyes Ryoshu",
       "tier": "teth",
       "sin": "lust",
-      "no": 3
+      "no": 3,
+      "img": "egos/red-eyes-ryoshu.webp"
     },
     {
       "name": "4번째 성냥불",
       "en": "4th Match Flame Ryoshu",
       "tier": "he",
       "sin": "wrath",
-      "no": 2
+      "no": 2,
+      "img": "egos/4th-match-flame-ryoshu.webp"
     },
     {
       "name": "적안(開)",
       "en": "Red Eyes (Open) Ryoshu",
       "tier": "he",
       "sin": "envy",
-      "no": 4
+      "no": 4,
+      "img": "egos/red-eyes-open-ryoshu.webp"
     },
     {
       "name": "흉통",
       "en": "Thoracalgia Ryoshu",
       "tier": "he",
       "sin": "pride",
-      "no": 8
+      "no": 8,
+      "img": "egos/thoracalgia-ryoshu.webp"
     },
     {
       "name": "경멸, 경외",
       "en": "Contempt, Awe Ryoshu",
       "tier": "waw",
       "sin": "lust",
-      "no": 7
+      "no": 7,
+      "img": "egos/contempt-awe-ryoshu.webp"
     },
     {
       "name": "삼천대세계 [三千大世界]",
       "en": "Great Trichiliocosm 三千大世界 Ryoshu",
       "tier": "waw",
       "sin": "wrath",
-      "no": 9
+      "no": 9,
+      "img": "egos/great-trichiliocosm-ryoshu.webp"
     }
   ],
   "meursault": [
@@ -287,56 +324,64 @@
       "en": "Chains of Others Meursault",
       "tier": "zayin",
       "sin": "pride",
-      "no": 1
+      "no": 1,
+      "img": "egos/chains-of-others-meursault.webp"
     },
     {
       "name": "전기울음",
       "en": "Electric Screaming Meursault",
       "tier": "teth",
       "sin": "envy",
-      "no": 6
+      "no": 6,
+      "img": "egos/electric-screaming-meursault.webp"
     },
     {
       "name": "후회",
       "en": "Regret Meursault",
       "tier": "teth",
       "sin": "wrath",
-      "no": 5
+      "no": 5,
+      "img": "egos/regret-meursault.webp"
     },
     {
       "name": "나사빠진 일격",
       "en": "Screwloose Wallop Meursault",
       "tier": "teth",
       "sin": "envy",
-      "no": 2
+      "no": 2,
+      "img": "egos/screwloose-wallop-meursault.webp"
     },
     {
       "name": "카포테",
       "en": "Capote Meursault",
       "tier": "he",
       "sin": "wrath",
-      "no": 4
+      "no": 4,
+      "img": "egos/capote-meursault.webp"
     },
     {
       "name": "집행",
       "en": "Pursuance Meursault",
       "tier": "he",
       "sin": "sloth",
-      "no": 3
+      "no": 3,
+      "img": "egos/pursuance-meursault.webp"
     },
     {
       "name": "착영휘도[着影揮刀]",
       "en": "Shadow-vested Bladesinger 着影揮刀 Meursault",
       "tier": "he",
       "sin": "pride",
-      "no": 9
+      "no": 9,
+      "img": "egos/shadow-vested-bladesinger-meursault.webp"
     },
     {
       "name": "분쇄될 과거",
       "en": "Crushbound Past Meursault",
       "tier": "waw",
       "sin": "sloth",
-      "no": 8
+      "no": 8,
+      "img": "egos/crushbound-past-meursault.webp"
     },
     {
       "name": "구멍",
@@ -344,14 +389,16 @@
       "tier": "waw",
       "sin": "pride",
       "no": 10,
-      "no_guess": true
+      "no_guess": true,
+      "img": "egos/hollow-meursault.webp"
     },
     {
       "name": "갈망-미르칼라",
       "en": "Yearning-Mircalla Meursault",
       "tier": "waw",
       "sin": "lust",
-      "no": 7
+      "no": 7,
+      "img": "egos/yearning-mircalla-meursault.webp"
     }
   ],
   "honglu": [
@@ -360,7 +407,8 @@
       "en": "Land of Illusion Hong Lu",
       "tier": "zayin",
       "sin": "gloom",
-      "no": 1
+      "no": 1,
+      "img": "egos/land-of-illusion-hong-lu.webp"
     },
     {
       "name": "거절선포",
@@ -368,49 +416,56 @@
       "tier": "zayin",
       "sin": "envy",
       "no": 10,
-      "no_guess": true
+      "no_guess": true,
+      "img": "egos/repudiation-hong-lu.webp"
     },
     {
       "name": "낮은울음",
       "en": "Cavernous Wailing Hong Lu",
       "tier": "teth",
       "sin": "sloth",
-      "no": 6
+      "no": 6,
+      "img": "egos/cavernous-wailing-hong-lu.webp"
     },
     {
       "name": "올가미",
       "en": "Lasso Hong Lu",
       "tier": "teth",
       "sin": "gluttony",
-      "no": 7
+      "no": 7,
+      "img": "egos/lasso-hong-lu.webp"
     },
     {
       "name": "분홍욕망",
       "en": "Roseate Desire Hong Lu",
       "tier": "teth",
       "sin": "lust",
-      "no": 2
+      "no": 2,
+      "img": "egos/roseate-desire-hong-lu.webp"
     },
     {
       "name": "소다",
       "en": "Soda Hong Lu",
       "tier": "teth",
       "sin": "envy",
-      "no": 4
+      "no": 4,
+      "img": "egos/soda-hong-lu.webp"
     },
     {
       "name": "차원찢개",
       "en": "Dimension Shredder Hong Lu",
       "tier": "he",
       "sin": "pride",
-      "no": 3
+      "no": 3,
+      "img": "egos/dimension-shredder-hong-lu.webp"
     },
     {
       "name": "들끓는 부식",
       "en": "Effervescent Corrosion Hong Lu",
       "tier": "he",
       "sin": "gluttony",
-      "no": 5
+      "no": 5,
+      "img": "egos/effervescent-corrosion-hong-lu.webp"
     },
     {
       "name": "눈물로 벼려낸 검",
@@ -418,21 +473,24 @@
       "tier": "he",
       "sin": "pride",
       "no": 11,
-      "no_guess": true
+      "no_guess": true,
+      "img": "egos/the-sword-sharpened-with-tears-hong-lu.webp"
     },
     {
       "name": "영작오 [宁作吾]",
       "en": "To Remain Oneself 宁作吾 Hong Lu",
       "tier": "he",
       "sin": "pride",
-      "no": 9
+      "no": 9,
+      "img": "egos/to-remain-oneself-hong-lu.webp"
     },
     {
       "name": "오혈읍루 [汚血泣淚]",
       "en": "Tears of the Tarnished Blood 汚血泣淚 Hong Lu",
       "tier": "waw",
       "sin": "gluttony",
-      "no": 8
+      "no": 8,
+      "img": "egos/tears-of-the-tarnished-blood-hong-lu.webp"
     }
   ],
   "heathcliff": [
@@ -441,49 +499,56 @@
       "en": "Bodysack Heathcliff",
       "tier": "zayin",
       "sin": "envy",
-      "no": 1
+      "no": 1,
+      "img": "egos/bodysack-heathcliff.webp"
     },
     {
       "name": "홀리데이",
       "en": "Holiday Heathcliff",
       "tier": "zayin",
       "sin": "gluttony",
-      "no": 5
+      "no": 5,
+      "img": "egos/holiday-heathcliff.webp"
     },
     {
       "name": "AEDD",
       "en": "AEDD Heathcliff",
       "tier": "teth",
       "sin": "gloom",
-      "no": 3
+      "no": 3,
+      "img": "egos/aedd-heathcliff.webp"
     },
     {
       "name": "흉탄",
       "en": "Fell Bullet Heathcliff",
       "tier": "teth",
       "sin": "pride",
-      "no": 7
+      "no": 7,
+      "img": "egos/fell-bullet-heathcliff.webp"
     },
     {
       "name": "입주 신고",
       "en": "Move-in Reg. Heathcliff",
       "tier": "teth",
       "sin": "envy",
-      "no": 9
+      "no": 9,
+      "img": "egos/move-in-reg-heathcliff.webp"
     },
     {
       "name": "쏠린 관성",
       "en": "Asymmetrical Inertia Heathcliff",
       "tier": "he",
       "sin": "sloth",
-      "no": 8
+      "no": 8,
+      "img": "egos/asymmetrical-inertia-heathcliff.webp"
     },
     {
       "name": "전봇대",
       "en": "Telepole Heathcliff",
       "tier": "he",
       "sin": "envy",
-      "no": 2
+      "no": 2,
+      "img": "egos/telepole-heathcliff.webp"
     },
     {
       "name": "공즉시색",
@@ -497,7 +562,8 @@
       "en": "Binds Heathcliff",
       "tier": "waw",
       "sin": "gloom",
-      "no": 6
+      "no": 6,
+      "img": "egos/binds-heathcliff.webp"
     }
   ],
   "ishmael": [
@@ -506,70 +572,80 @@
       "en": "Hundred-Footed Death Maggot 蝍蛆殺 Ishmael",
       "tier": "zayin",
       "sin": "gloom",
-      "no": 9
+      "no": 9,
+      "img": "egos/hundred-footed-death-maggot-ishmael.webp"
     },
     {
       "name": "작살박이",
       "en": "Snagharpoon Ishmael",
       "tier": "zayin",
       "sin": "gloom",
-      "no": 1
+      "no": 1,
+      "img": "egos/snagharpoon-ishmael.webp"
     },
     {
       "name": "지난 날",
       "en": "Bygone Days Ishmael",
       "tier": "teth",
       "sin": "gloom",
-      "no": 7
+      "no": 7,
+      "img": "egos/bygone-days-ishmael.webp"
     },
     {
       "name": "카포테",
       "en": "Capote Ishmael",
       "tier": "teth",
       "sin": "wrath",
-      "no": 4
+      "no": 4,
+      "img": "egos/capote-ishmael.webp"
     },
     {
       "name": "분홍욕망",
       "en": "Roseate Desire Ishmael",
       "tier": "teth",
       "sin": "lust",
-      "no": 2
+      "no": 2,
+      "img": "egos/roseate-desire-ishmael.webp"
     },
     {
       "name": "홍염살",
       "en": "Ardor Blossom Star Ishmael",
       "tier": "he",
       "sin": "wrath",
-      "no": 3
+      "no": 3,
+      "img": "egos/ardor-blossom-star-ishmael.webp"
     },
     {
       "name": "크리스마스 악몽",
       "en": "Christmas Nightmare Ishmael",
       "tier": "he",
       "sin": "sloth",
-      "no": 8
+      "no": 8,
+      "img": "egos/christmas-nightmare-ishmael.webp"
     },
     {
       "name": "파도의 만가",
       "en": "Tidal Elegy Ishmael",
       "tier": "he",
       "sin": "gloom",
-      "no": 10
+      "no": 10,
+      "img": "egos/tidal-elegy-ishmael.webp"
     },
     {
       "name": "날갯짓",
       "en": "Wingbeat Ishmael",
       "tier": "he",
       "sin": "gluttony",
-      "no": 6
+      "no": 6,
+      "img": "egos/wingbeat-ishmael.webp"
     },
     {
       "name": "맹목",
       "en": "Blind Obsession Ishmael",
       "tier": "waw",
       "sin": "pride",
-      "no": 5
+      "no": 5,
+      "img": "egos/blind-obsession-ishmael.webp"
     }
   ],
   "rodion": [
@@ -578,21 +654,24 @@
       "en": "Into the Sunset Rodion",
       "tier": "zayin",
       "sin": "lust",
-      "no": 9
+      "no": 9,
+      "img": "egos/into-the-sunset-rodion.webp"
     },
     {
       "name": "던져지는 것",
       "en": "What is Cast Rodion",
       "tier": "zayin",
       "sin": "pride",
-      "no": 1
+      "no": 1,
+      "img": "egos/what-is-cast-rodion.webp"
     },
     {
       "name": "들끓는 부식",
       "en": "Effervescent Corrosion Rodion",
       "tier": "teth",
       "sin": "gluttony",
-      "no": 4
+      "no": 4,
+      "img": "egos/effervescent-corrosion-rodion.webp"
     },
     {
       "name": "거울촉각",
@@ -600,49 +679,56 @@
       "tier": "teth",
       "sin": "sloth",
       "no": 10,
-      "no_guess": true
+      "no_guess": true,
+      "img": "egos/mirror-touch-rodion.webp"
     },
     {
       "name": "얼음다리",
       "en": "Rime Shank Rodion",
       "tier": "teth",
       "sin": "gloom",
-      "no": 3
+      "no": 3,
+      "img": "egos/rime-shank-rodion.webp"
     },
     {
       "name": "4번째 성냥불",
       "en": "4th Match Flame Rodion",
       "tier": "he",
       "sin": "wrath",
-      "no": 2
+      "no": 2,
+      "img": "egos/4th-match-flame-rodion.webp"
     },
     {
       "name": "저주못",
       "en": "Hex Nail Rodion",
       "tier": "he",
       "sin": "envy",
-      "no": 7
+      "no": 7,
+      "img": "egos/hex-nail-rodion.webp"
     },
     {
       "name": "집행",
       "en": "Pursuance Rodion",
       "tier": "he",
       "sin": "sloth",
-      "no": 5
+      "no": 5,
+      "img": "egos/pursuance-rodion.webp"
     },
     {
       "name": "지정 재판",
       "en": "Indicant's Trial Rodion",
       "tier": "waw",
       "sin": "wrath",
-      "no": 8
+      "no": 8,
+      "img": "egos/indicant-s-trial-rodion.webp"
     },
     {
       "name": "핏빛욕망",
       "en": "Sanguine Desire Rodion",
       "tier": "waw",
       "sin": "lust",
-      "no": 6
+      "no": 6,
+      "img": "egos/sanguine-desire-rodion.webp"
     }
   ],
   "sinclair": [
@@ -651,35 +737,40 @@
       "en": "Branch of Knowledge Sinclair",
       "tier": "zayin",
       "sin": "gluttony",
-      "no": 1
+      "no": 1,
+      "img": "egos/branch-of-knowledge-sinclair.webp"
     },
     {
       "name": "낮은울음",
       "en": "Cavernous Wailing Sinclair",
       "tier": "zayin",
       "sin": "gloom",
-      "no": 6
+      "no": 6,
+      "img": "egos/cavernous-wailing-sinclair.webp"
     },
     {
       "name": "저주못",
       "en": "Hex Nail Sinclair",
       "tier": "teth",
       "sin": "envy",
-      "no": 7
+      "no": 7,
+      "img": "egos/hex-nail-sinclair.webp"
     },
     {
       "name": "다가올날",
       "en": "Impending Day Sinclair",
       "tier": "teth",
       "sin": "wrath",
-      "no": 2
+      "no": 2,
+      "img": "egos/impending-day-sinclair.webp"
     },
     {
       "name": "평생 스튜",
       "en": "Lifetime Stew Sinclair",
       "tier": "teth",
       "sin": "lust",
-      "no": 3
+      "no": 3,
+      "img": "egos/lifetime-stew-sinclair.webp"
     },
     {
       "name": "9장 2절",
@@ -693,21 +784,24 @@
       "en": "Harmony Sinclair",
       "tier": "he",
       "sin": "wrath",
-      "no": 9
+      "no": 9,
+      "img": "egos/harmony-sinclair.webp"
     },
     {
       "name": "초롱",
       "en": "Lantern Sinclair",
       "tier": "he",
       "sin": "gluttony",
-      "no": 4
+      "no": 4,
+      "img": "egos/lantern-sinclair.webp"
     },
     {
       "name": "오혈읍루 [汚血泣淚]",
       "en": "Tears of the Tarnished Blood 汚血泣淚 Sinclair",
       "tier": "waw",
       "sin": "gluttony",
-      "no": 8
+      "no": 8,
+      "img": "egos/tears-of-the-tarnished-blood-sinclair.webp"
     }
   ],
   "outis": [
@@ -716,21 +810,24 @@
       "en": "I'll Go fer Scissors. How 'Bout You? Outis",
       "tier": "zayin",
       "sin": "envy",
-      "no": 9
+      "no": 9,
+      "img": "egos/i-ll-go-fer-scissors-how-bout-you-outis.webp"
     },
     {
       "name": "토 파토스 마토스",
       "en": "To Páthos Máthos Outis",
       "tier": "zayin",
       "sin": "pride",
-      "no": 1
+      "no": 1,
+      "img": "egos/to-p-thos-m-thos-outis.webp"
     },
     {
       "name": "여우비",
       "en": "Sunshower Outis",
       "tier": "teth",
       "sin": "gluttony",
-      "no": 4
+      "no": 4,
+      "img": "egos/sunshower-outis.webp"
     },
     {
       "name": "공즉시색",
@@ -744,35 +841,40 @@
       "en": "Dimension Shredder Outis",
       "tier": "he",
       "sin": "envy",
-      "no": 7
+      "no": 7,
+      "img": "egos/dimension-shredder-outis.webp"
     },
     {
       "name": "검은줄기",
       "en": "Ebony Stem Outis",
       "tier": "he",
       "sin": "gluttony",
-      "no": 2
+      "no": 2,
+      "img": "egos/ebony-stem-outis.webp"
     },
     {
       "name": "홀리데이",
       "en": "Holiday Outis",
       "tier": "he",
       "sin": "wrath",
-      "no": 5
+      "no": 5,
+      "img": "egos/holiday-outis.webp"
     },
     {
       "name": "마탄",
       "en": "Magic Bullet Outis",
       "tier": "he",
       "sin": "pride",
-      "no": 8
+      "no": 8,
+      "img": "egos/magic-bullet-outis.webp"
     },
     {
       "name": "구속",
       "en": "Binds Outis",
       "tier": "waw",
       "sin": "pride",
-      "no": 6
+      "no": 6,
+      "img": "egos/binds-outis.webp"
     }
   ],
   "gregor": [
@@ -781,28 +883,32 @@
       "en": "Legerdemain Gregor",
       "tier": "zayin",
       "sin": "gluttony",
-      "no": 2
+      "no": 2,
+      "img": "egos/legerdemain-gregor.webp"
     },
     {
       "name": "어느날 갑자기",
       "en": "Suddenly, One Day Gregor",
       "tier": "zayin",
       "sin": "sloth",
-      "no": 1
+      "no": 1,
+      "img": "egos/suddenly-one-day-gregor.webp"
     },
     {
       "name": "지난 날",
       "en": "Bygone Days Gregor",
       "tier": "teth",
       "sin": "gloom",
-      "no": 6
+      "no": 6,
+      "img": "egos/bygone-days-gregor.webp"
     },
     {
       "name": "초롱",
       "en": "Lantern Gregor",
       "tier": "teth",
       "sin": "gluttony",
-      "no": 3
+      "no": 3,
+      "img": "egos/lantern-gregor.webp"
     },
     {
       "name": "입주 신고",
@@ -810,42 +916,48 @@
       "tier": "teth",
       "sin": "envy",
       "no": 10,
-      "no_guess": true
+      "no_guess": true,
+      "img": "egos/move-in-reg-gregor.webp"
     },
     {
       "name": "AEDD",
       "en": "AEDD Gregor",
       "tier": "he",
       "sin": "gloom",
-      "no": 4
+      "no": 4,
+      "img": "egos/aedd-gregor.webp"
     },
     {
       "name": "크리스마스 악몽",
       "en": "Christmas Nightmare Gregor",
       "tier": "he",
       "sin": "sloth",
-      "no": 8
+      "no": 8,
+      "img": "egos/christmas-nightmare-gregor.webp"
     },
     {
       "name": "엄숙한 애도",
       "en": "Solemn Lament Gregor",
       "tier": "he",
       "sin": "gloom",
-      "no": 7
+      "no": 7,
+      "img": "egos/solemn-lament-gregor.webp"
     },
     {
       "name": "가시 화원",
       "en": "Garden of Thorns Gregor",
       "tier": "waw",
       "sin": "lust",
-      "no": 5
+      "no": 5,
+      "img": "egos/garden-of-thorns-gregor.webp"
     },
     {
       "name": "눈부시지 않은 영광",
       "en": "Unbrilliant Glory Gregor",
       "tier": "waw",
       "sin": "sloth",
-      "no": 9
+      "no": 9,
+      "img": "egos/unbrilliant-glory-gregor.webp"
     }
   ]
 }

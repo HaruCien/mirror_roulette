@@ -151,6 +151,27 @@ def save_wiki_thumb(path, img_file, width, quality=80):
         return False, False
 
 
+def save_wiki_image(path, img_file, max_w, quality=90):
+    """작은 아이콘용: 위키 원본 그림(/images/파일)을 받아 max_w 폭 이하로 줄여 WebP로 저장. 이미 있으면 건드리지 않음."""
+    if os.path.exists(path):
+        return True, False
+    name = urllib.parse.quote(img_file.replace(" ", "_"))
+    try:
+        time.sleep(0.5)
+        data = get(f"{WIKI}/images/{name}").content
+        from PIL import Image
+        im = Image.open(io.BytesIO(data))
+        im = im.convert("RGBA")
+        if im.width > max_w:
+            im = im.resize((max_w, round(im.height * max_w / im.width)), Image.LANCZOS)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        im.save(path, "WEBP", quality=quality, method=6)
+        return True, True
+    except Exception as e:
+        print(f"그림 받기 실패({img_file}): {e}")
+        return False, False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")

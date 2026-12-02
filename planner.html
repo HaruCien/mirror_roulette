@@ -1048,6 +1048,23 @@ function renderPick(){
     return `<button type="button" data-pick="${esc(t)}" class="${t === cur ? 'on' : ''}" title="${esc(t)}"${img ? ` style="background-image:url('${esc(img).replace(/'/g,'%27')}')"` : ''}><span>${esc(nameOf(t))}</span></button>`;
   }).join('') : '<p class="hint" style="grid-column:1/-1;margin:0;">인격 목록을 불러오지 못했습니다. 위 칸에 직접 입력해 주세요.</p>';
 }
+// 쐐기 사무소 해결사 돈키호테·싱클레어는 게임에서 한 쌍이라 한쪽을 편성하면 다른 쪽도 강제로 편성됩니다.
+// 한쪽을 쐐기로 바꾸면 짝도 쐐기로, 쐐기였던 쪽을 다른 인격으로 바꾸면 짝은 LCB 수감자로 되돌립니다.
+const WEDGE_PAIR = {donquixote:'sinclair', sinclair:'donquixote'};
+function isWedge(text){ return nameKey(nameOf(text)).includes('쐐기사무소해결사'); }
+function linkWedge(id){
+  const p = WEDGE_PAIR[id];
+  if(!p) return;
+  const mine = partyRow(id).identity, other = partyRow(p);
+  const sname = SINNERS.find(s=>s.id === p).name;
+  const pick = (test, ko)=>(roster[p] || []).find(t=>test(t)) || ko;
+  if(isWedge(mine) && !isWedge(other.identity)){
+    other.identity = pick(isWedge, '쐐기 사무소 해결사 ' + sname);
+  } else if(!isWedge(mine) && isWedge(other.identity)){
+    other.identity = pick(t=>nameKey(nameOf(t)).startsWith('lcb수감자'), 'LCB 수감자 ' + sname);
+  } else return;
+  updateCard(p);
+}
 function partyRow(id){
   const r = plan.party[id] = plan.party[id] || {};
   if(typeof r.identity !== 'string') r.identity = '';
@@ -1058,6 +1075,11 @@ function partyRow(id){
 document.getElementById('editIdentity').addEventListener('input', e=>{
   if(!editing) return;
   partyRow(editing).identity = e.target.value; savePlan(); updateCard(editing); renderSinSum(); renderPick();
+});
+// 직접 입력은 입력을 마쳤을 때(칸을 벗어날 때) 쐐기 연동
+document.getElementById('editIdentity').addEventListener('change', ()=>{
+  if(!editing) return;
+  linkWedge(editing); savePlan(); renderSinSum();
 });
 document.getElementById('editNote').addEventListener('input', e=>{
   if(!editing) return;
@@ -1073,11 +1095,13 @@ document.getElementById('editPick').addEventListener('click', e=>{
   if(!b || !editing) return;
   partyRow(editing).identity = b.dataset.pick;
   document.getElementById('editIdentity').value = b.dataset.pick;
+  linkWedge(editing);
   savePlan(); updateCard(editing); renderSinSum(); renderPick();
 });
 document.getElementById('editClear').addEventListener('click', ()=>{
   if(!editing) return;
   plan.party[editing] = {identity:'', note:'', ego:{}};
+  linkWedge(editing);
   savePlan(); updateCard(editing); renderSinSum();
   openEditor(editing);
 });

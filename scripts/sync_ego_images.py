@@ -22,14 +22,18 @@ IMG_DIR = os.path.join(ROOT, "egos")
 SRC_W = 480                  # 위키에서 받을 정사각 그림 폭
 BAND = (0.07, 0.36, 0.93, 0.64)   # 잘라 낼 가로 띠(왼, 위, 오른, 아래 비율). 원형 테두리를 피해 가운데만
 OUT_W = 360
+FILE_FIXES = {"Ya Śunyatā Tad Rupam": "Ya Śūnyatā Tad Rūpam"}  # 데이터 표와 그림 파일 이름 철자가 다른 경우
 
 
 def save_band(path, en):
     if os.path.exists(path):
         return True, False
     data = None
-    # 위키 파일 이름은 료슈를 "Ryōshū"로 적음
-    for cand in dict.fromkeys([en, en.replace("Ryoshu", "Ryōshū")]):
+    # 위키 파일 이름은 료슈를 "Ryōshū"로, ':'를 '-'로 적고, 일부는 장음 부호가 붙음
+    base = en.replace("Ryoshu", "Ryōshū")
+    for a, b in FILE_FIXES.items():
+        base = base.replace(a, b)
+    for cand in dict.fromkeys([en, base, base.replace(":", "-")]):
         name = urllib.parse.quote((cand + ".png").replace(" ", "_"))
         try:
             time.sleep(0.4)

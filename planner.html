@@ -1434,6 +1434,12 @@ document.getElementById('loadRoulette').addEventListener('click', ()=>{
       plan.party[s.id].identity = data.picks[s.id];
       n++;
     }
+    // 룰렛에서 E.G.O도 뽑았으면 함께 장착
+    if(data.egos && data.egos[s.id]){
+      const r = partyRow(s.id);
+      r.ego = {};
+      EGO_TIERS.forEach(t=>{ if(typeof data.egos[s.id][t.id] === 'string') r.ego[t.id] = data.egos[s.id][t.id]; });
+    }
   });
   savePlan(); refreshPartyInputs();
   toast('룰렛 결과 ' + n + '명을 불러왔습니다.');

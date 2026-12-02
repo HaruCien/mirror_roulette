@@ -342,6 +342,23 @@
   }
   .edit-link:hover{color:var(--gold);}
 
+  /* ---------- E.G.O 칸 (인격 아래, 게임 E.G.O 현황처럼 가로 띠) ---------- */
+  .ego-strip{width:100%;display:flex;flex-direction:column;gap:3px;}
+  .ego-strip[hidden], body.no-ego .ego-strip, body.no-ego .ego-link{display:none;}
+  .ego-row{position:relative;display:flex;align-items:center;height:30px;border:1px solid var(--line-soft);border-radius:3px;
+    background:var(--bg-1) center/cover no-repeat;overflow:hidden;}
+  .ego-row::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,6,.92) 0%,rgba(10,8,6,.55) 38%,rgba(10,8,6,.15) 100%);}
+  .ego-row.empty{background-image:none !important;opacity:.45;}
+  .ego-row.landed{animation:land-pulse .45s ease;border-color:var(--line);}
+  .ego-row .tier{position:relative;flex:none;width:34px;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:.04em;color:var(--gold);}
+  .ego-row .nm{position:relative;flex:1;min-width:0;font-size:10.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:4px;text-shadow:0 1px 2px #000;}
+  .ego-row.empty .nm{color:var(--ink-faint);}
+  .ego-toggle{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-dim);cursor:pointer;user-select:none;}
+  .ego-toggle input{accent-color:var(--gold);}
+  .ego-tier-group{margin-top:8px;}
+  .ego-tier-group > b{display:block;font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:.05em;color:var(--gold);margin-bottom:2px;font-weight:400;}
+  .check-row.fixed .check-label span::after{content:' (기본 · 항상 보유)';color:var(--ink-faint);font-size:10px;}
+
   footer{
     text-align:center;
     margin-top:50px;
@@ -669,7 +686,8 @@
     <button class="btn" id="stopAll">전체 정지</button>
     <button class="btn" id="resetAll">전체 초기화</button>
     <button class="btn" id="copyResults">결과 복사</button>
-    <button class="btn" id="copyGameCode" title="뽑은 인격으로 림버스 컴퍼니 편성 코드를 만들어 복사합니다. 뽑지 않은 수감자는 LCB 수감자, E.G.O는 기본 ZAYIN, 순서는 이상부터 그레고르까지입니다.">인게임 코드 복사</button>
+    <label class="ego-toggle" title="인격을 뽑을 때 보유 E.G.O도 등급별로 함께 뽑습니다. ZAYIN은 항상 장착되며 ZAYIN끼리만 바뀝니다."><input type="checkbox" id="egoToggle" checked> E.G.O도 뽑기</label>
+    <button class="btn" id="copyGameCode" title="뽑은 인격으로 림버스 컴퍼니 편성 코드를 만들어 복사합니다. 뽑지 않은 수감자는 LCB 수감자, E.G.O는 뽑은 결과(없으면 기본 ZAYIN), 순서는 이상부터 그레고르까지입니다.">인게임 코드 복사</button>
   </div>
 
   <div class="roster" id="roster"></div>
@@ -727,6 +745,22 @@
       <button class="btn admin-only" id="modalApplyImages">저장소 이미지 경로 자동 적용</button>
       <button class="btn admin-only" id="modalResetList">전체 목록 초기화</button>
       <button class="btn primary" id="modalSave">완료</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="egoOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h2>보유 E.G.O 체크</h2>
+        <p>체크된 E.G.O만 룰렛에 포함됩니다. 기본 ZAYIN은 항상 보유로 취급합니다. 이 브라우저에만 저장됩니다.</p>
+      </div>
+      <button class="modal-close" id="egoClose">×</button>
+    </div>
+    <div class="modal-body" id="egoBody"></div>
+    <div class="modal-foot">
+      <button class="btn primary" id="egoSave">완료</button>
     </div>
   </div>
 </div>
@@ -1073,7 +1107,7 @@ function applyAdminUI(){
   btn.textContent = isAdmin ? '관리자 로그아웃' : '관리자 로그인';
   btn.disabled = false;
   btn.classList.toggle('is-on', isAdmin);
-  document.querySelectorAll('.edit-link').forEach(el=>{
+  document.querySelectorAll('.edit-link[data-target]').forEach(el=>{
     el.textContent = isAdmin ? '이 칸 관리/편집' : '보유 인격 체크';
   });
 }
@@ -1704,7 +1738,9 @@ function renderRoster(){
         <div class="identity-media" id="media-${s.id}"><img id="img-${s.id}" alt="${s.name} 인격 이미지"></div>
         <div class="identity-display empty" id="display-${s.id}">인격을 뽑아보세요</div>
         <button class="roll-btn" id="btn-${s.id}">뽑기</button>
+        <div class="ego-strip" id="ego-${s.id}"></div>
         <div class="edit-link" data-target="${s.id}">보유 인격 체크</div>
+        <div class="edit-link ego-link" data-ego-target="${s.id}">보유 E.G.O 체크</div>
       </div>
     `;
     rosterEl.appendChild(col);
@@ -1712,7 +1748,7 @@ function renderRoster(){
     document.getElementById('btn-'+s.id).addEventListener('click', ()=>handleRollClick(s.id));
   });
 
-  rosterEl.querySelectorAll('.edit-link').forEach(el=>{
+  rosterEl.querySelectorAll('.edit-link[data-target]').forEach(el=>{
     el.addEventListener('click', ()=>openModal(el.dataset.target));
   });
 }
@@ -1794,6 +1830,7 @@ function startStop(id){
       btnEl.classList.remove('is-stopping');
       s.mode = 'idle';
       s.current = final;
+      rollEgo(id);
       saveLastResult(); // 거울 던전 플래너에서 불러올 수 있도록 마지막 결과를 이 브라우저에 보관
 
       const mediaEl = document.getElementById('media-'+id);
@@ -1839,6 +1876,8 @@ document.getElementById('resetAll').addEventListener('click', ()=>{
     clearTimeout(st.timer);
     st.mode = 'idle';
     st.current = null;
+    st.ego = null;
+    renderEgo(s.id);
     const colEl = document.getElementById('col-'+s.id);
     const btnEl = document.getElementById('btn-'+s.id);
     const dispEl = document.getElementById('display-'+s.id);
@@ -1857,17 +1896,21 @@ document.getElementById('resetAll').addEventListener('click', ()=>{
 // ---- 마지막 룰렛 결과 보관 (플래너의 "룰렛 결과 불러오기"가 사용) ----
 function saveLastResult(){
   try{
-    const picks = {};
-    SINNERS.forEach(s=>{ if(state[s.id] && state[s.id].current) picks[s.id] = state[s.id].current; });
-    localStorage.setItem('mdr-last-result', JSON.stringify({savedAt: Date.now(), picks}));
+    const picks = {}, egos = {};
+    SINNERS.forEach(s=>{
+      if(state[s.id] && state[s.id].current) picks[s.id] = state[s.id].current;
+      if(state[s.id] && state[s.id].ego) egos[s.id] = state[s.id].ego;
+    });
+    localStorage.setItem('mdr-last-result', JSON.stringify({savedAt: Date.now(), picks, egos}));
   }catch(e){}
 }
 
 // ---- 결과 복사 ----
 function buildResultText(){
   return SINNERS.map(s=>{
-    const cur = state[s.id].current;
-    return `${s.name} : ${cur ? cur : '(미뽑음)'}`;
+    const cur = state[s.id].current, ego = state[s.id].ego;
+    const egoTxt = ego ? EGO_TIERS.filter(t=>ego[t.id]).map(t=>t.label + ' ' + ego[t.id]).join(' / ') : '';
+    return `${s.name} : ${cur ? cur : '(미뽑음)'}` + (egoTxt ? `\n   E.G.O : ${egoTxt}` : '');
   }).join('\n');
 }
 
@@ -1908,13 +1951,110 @@ document.getElementById('copyGameCode').addEventListener('click', async ()=>{
     setTimeout(()=>{ btn.textContent = original; btn.disabled = false; }, 1800);
   };
   const party = {};
-  SINNERS.forEach(s=>{ if(state[s.id] && state[s.id].current) party[s.id] = {identity: state[s.id].current}; });
+  SINNERS.forEach(s=>{
+    const st = state[s.id] || {};
+    if(st.current || st.ego) party[s.id] = {identity: st.current || '', ego: st.ego || {}};
+  });
   let r;
   try{ r = await DeckCode.encode({party, order: []}); }
   catch(e){ flash('이 브라우저는 지원 안 함'); return; }
   try{ await navigator.clipboard.writeText(r.code); }catch(e){ fallbackCopy(r.code); }
   flash(r.unknown.length ? '복사됨 (일부는 LCB로)' : '코드 복사됨!');
 });
+
+// ---- E.G.O 뽑기 ----
+// data/ego.json : {sinnerId:[{name, en, tier, sin, no, img}]} — 기본 ZAYIN은 no 1
+const EGO_TIERS = [
+  {id:'zayin', label:'ZAYIN'}, {id:'teth', label:'TETH'}, {id:'he', label:'HE'}, {id:'waw', label:'WAW'}, {id:'aleph', label:'ALEPH'}
+];
+const EGO_OWNED_KEY = 'mdr-ego-unowned', EGO_TOGGLE_KEY = 'mdr-ego-roll';
+let egoData = {};
+let egoUnowned = {};   // {sinnerId:{E.G.O 이름:true}} — 체크 해제한 것만 기록(새 E.G.O는 기본 보유)
+try{ egoUnowned = JSON.parse(localStorage.getItem(EGO_OWNED_KEY) || '{}') || {}; }catch(e){ egoUnowned = {}; }
+function egoEnabled(){ return document.getElementById('egoToggle').checked; }
+function isBaseEgo(e){ return e.tier === 'zayin' && e.no === 1; }
+function egoOwned(sid, e){ return isBaseEgo(e) || !(egoUnowned[sid] || {})[e.name]; }
+function baseZayin(sid){
+  const list = (egoData[sid] || []).filter(e=>e.tier === 'zayin');
+  return list.find(isBaseEgo) || list[0] || null;
+}
+function egoByName(sid, name){ return (egoData[sid] || []).find(e=>e.name === name) || null; }
+function rollEgo(id){
+  if(!egoEnabled() || !egoData[id]) return;
+  const ego = {};
+  EGO_TIERS.forEach(t=>{
+    let pool = egoData[id].filter(e=>e.tier === t.id && egoOwned(id, e));
+    if(t.id === 'zayin' && !pool.length && baseZayin(id)) pool = [baseZayin(id)];  // ZAYIN은 항상 장착
+    if(pool.length) ego[t.id] = randomFrom(pool).name;
+  });
+  state[id].ego = ego;
+  renderEgo(id, true);
+}
+function renderEgo(id, landed){
+  const box = document.getElementById('ego-'+id);
+  if(!box) return;
+  const ego = state[id].ego;
+  box.innerHTML = EGO_TIERS.map(t=>{
+    // 뽑기 전에는 ZAYIN 칸에 기본 ZAYIN을 보여 줌
+    const name = ego ? ego[t.id] : (t.id === 'zayin' && baseZayin(id) ? baseZayin(id).name : '');
+    const info = name ? egoByName(id, name) : null;
+    const bg = info && info.img ? ` style="background-image:url('${info.img}')"` : '';
+    return `<div class="ego-row${name ? '' : ' empty'}${landed && name ? ' landed' : ''}"${bg} title="${t.label}${name ? ' · ' + escapeHtml(name) : ''}">
+      <span class="tier">${t.label}</span><span class="nm">${name ? escapeHtml(name) : '—'}</span></div>`;
+  }).join('');
+}
+function renderAllEgo(){ SINNERS.forEach(s=>renderEgo(s.id)); }
+function buildEgoModal(focusId){
+  const body = document.getElementById('egoBody');
+  body.innerHTML = SINNERS.map(s=>{
+    const list = egoData[s.id] || [];
+    const owned = list.filter(e=>egoOwned(s.id, e)).length;
+    return `<div class="edit-block" id="egoblock-${s.id}">
+      <div class="block-title">${s.name} <span class="count">${owned} / ${list.length}</span></div>
+      ${list.length ? EGO_TIERS.map(t=>{
+        const items = list.filter(e=>e.tier === t.id);
+        if(!items.length) return '';
+        return `<div class="ego-tier-group"><b>${t.label}</b>` + items.map(e=>`
+          <div class="check-row${isBaseEgo(e) ? ' fixed' : ''}"><label class="check-label">
+            <input type="checkbox" data-ego-sinner="${s.id}" data-ego-name="${escapeHtml(e.name)}" ${egoOwned(s.id, e) ? 'checked' : ''} ${isBaseEgo(e) ? 'disabled' : ''}>
+            <span>${escapeHtml(e.name)}</span></label></div>`).join('') + '</div>';
+      }).join('') : '<p class="hint">E.G.O 목록을 불러오지 못했습니다.</p>'}
+    </div>`;
+  }).join('');
+  if(focusId) setTimeout(()=>{ const b = document.getElementById('egoblock-'+focusId); if(b) b.scrollIntoView({block:'center'}); }, 30);
+}
+document.getElementById('egoBody').addEventListener('change', e=>{
+  const cb = e.target.closest('input[data-ego-sinner]');
+  if(!cb) return;
+  const sid = cb.dataset.egoSinner, name = cb.dataset.egoName;
+  const m = egoUnowned[sid] = egoUnowned[sid] || {};
+  if(cb.checked) delete m[name]; else m[name] = true;
+  try{ localStorage.setItem(EGO_OWNED_KEY, JSON.stringify(egoUnowned)); }catch(err){}
+  const list = egoData[sid] || [];
+  const cnt = document.querySelector('#egoblock-' + sid + ' .count');
+  if(cnt) cnt.textContent = list.filter(x=>egoOwned(sid, x)).length + ' / ' + list.length;
+});
+function openEgoModal(focusId){
+  buildEgoModal(focusId);
+  document.getElementById('egoOverlay').classList.add('open');
+}
+function closeEgoModal(){ document.getElementById('egoOverlay').classList.remove('open'); }
+document.getElementById('egoClose').addEventListener('click', closeEgoModal);
+document.getElementById('egoSave').addEventListener('click', closeEgoModal);
+document.getElementById('egoOverlay').addEventListener('click', e=>{ if(e.target.id === 'egoOverlay') closeEgoModal(); });
+rosterEl.querySelectorAll('.ego-link').forEach(el=>el.addEventListener('click', ()=>openEgoModal(el.dataset.egoTarget)));
+(function(){
+  const tg = document.getElementById('egoToggle');
+  try{ if(localStorage.getItem(EGO_TOGGLE_KEY) === '0') tg.checked = false; }catch(e){}
+  const apply = ()=>document.body.classList.toggle('no-ego', !tg.checked);
+  tg.addEventListener('change', ()=>{
+    try{ localStorage.setItem(EGO_TOGGLE_KEY, tg.checked ? '1' : '0'); }catch(e){}
+    if(!tg.checked){ SINNERS.forEach(s=>{ state[s.id].ego = null; }); renderAllEgo(); saveLastResult(); }
+    apply();
+  });
+  apply();
+})();
+fetch('data/ego.json', {cache:'no-cache'}).then(r=>r.ok ? r.json() : {}).catch(()=>({})).then(d=>{ egoData = d || {}; renderAllEgo(); });
 
 // ---- 편집 모달 ----
 const modalOverlay = document.getElementById('modalOverlay');

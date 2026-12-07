@@ -23,6 +23,9 @@ import xml.etree.ElementTree as ET
 import requests
 from bs4 import BeautifulSoup
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import steam_notes  # noqa: E402
+
 WIKI = "https://limbuscompany.wiki.gg"
 DATA_PAGE = WIKI + "/wiki/List_of_Identities/Data"
 GALLERY_PAGE = WIKI + "/wiki/List_of_Identities"
@@ -32,6 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEEN_PATH = os.path.join(ROOT, "data", "wiki_seen.json")
 AUTO_PATH = os.path.join(ROOT, "data", "auto_identities.json")
 PV_PATH = os.path.join(ROOT, "data", "pv_names.json")
+OVERRIDES_PATH = os.path.join(ROOT, "data", "name_overrides.json")
 
 # 공식 유튜브 PV: 제목 예) "LimbusCompany [000] 오트쿠튀르:: 르루주 B2F 타래둥지 그레고르 / [000] 오트쿠튀르:: 르누아르 B3F 건조장 이상"
 # 유튜브가 공개로 제공하는 채널 RSS 피드만 읽습니다(웹페이지는 읽지 않음).
@@ -61,6 +65,13 @@ KO_PHRASES = [
     ("LCE E.G.O::", "LCE E.G.O::"),
     ("The House of Spiders", "거미집"),
     ("Kurokumo Clan", "흑운회"),
+    ("Heishou Pack - Si Branch Adept", "흑수 - 사 필두"),
+    ("Heishou Pack - Si Branch", "흑수 - 사"),
+    ("Heishou Pack - Mao Branch", "흑수 - 묘"),
+    ("Heishou Pack - Wu Branch", "흑수 - 오"),
+    ("Heishou Pack - You Branch", "흑수 - 유"),
+    ("Heishou Pack - Wei Branch", "흑수 - 미"),
+    ("Heishou Pack", "흑수"),
     ("Blade Lineage", "검계"),
     ("Heishou Pack", "흑수"),
     ("Wuthering Heights", "워더링하이츠"),
@@ -315,6 +326,8 @@ def write_json(path, obj):
 
 DEBUG = False
 PIPE = "\\|"
+SOURCE_LABEL = {"youtube": "공식 PV 제목", "override": "직접 등록한 이름",
+                "steam": "Steam 공지 이미지 인식 ⚠️ 확인 필요", "guess": "번역 추정 ⚠️ 확인 필요"}
 
 
 def main():
@@ -352,6 +365,19 @@ def main():
         print("유튜브 PV 확인 실패(추정 이름으로 진행): " + str(e))
     if not args.dry_run:
         write_json(PV_PATH, pv)
+
+    overrides = {k: v for k, v in load_json(OVERRIDES_PATH, {}).items() if not k.startswith("_") and v}
+    _steam = []
+    def steam_frags():
+        """Steam 한국어 공지는 PV 이름이 없는 인격이 있을 때만 한 번 읽음(이미지 인식은 느리므로)."""
+        if not _steam:
+            try:
+                found = steam_notes.collect()
+                _steam.append([(f["stars"], f["name"]) for f in found])
+            except Exception as e:
+                print("Steam 공지 확인 실패(번역 추정으로 진행): " + str(e))
+                _steam.append([])
+        return _steam[0]
 
     seen_exists = os.path.exists(SEEN_PATH)
     seen = set(load_json(SEEN_PATH, []))
@@ -398,20 +424,31 @@ def main():
             continue
         rel = f"{folder}/{slug(r['name'], en, suffix)}{ext}"
         stars = "0" * max(1, min(3, r["rarity"] or 1))
+        # 이름 우선순위: 공식 PV 제목 → 직접 등록한 이름 → Steam 한국어 공지 인식 → 번역 추정
         hit = match_pv(pv, sid, r["name"])
+        override = overrides.get(r["name"])
+        source = "guess"
         if hit:
-            ko, confident, stars = hit["name"], True, hit["stars"]
+            ko, confident, stars, source = hit["name"], True, hit["stars"], "youtube"
             if not args.dry_run:
                 hit["used_by"] = r["name"]
+        elif override:
+            m = re.match(r"^\[(0{1,3})\]\s*\|?\s*(.+)$", override.strip())
+            stars, ko = (m.group(1), m.group(2)) if m else (stars, override.strip())
+            confident, source = True, "override"
         else:
             ko, confident = guess_ko(r["name"], en, ko_sinner)
+            got = steam_notes.best_match(steam_frags(), ko_sinner, ko)
+            if got:
+                stars, ko = got
+                confident, source = False, "steam"
         entry = {
             "sinner": sid,
             "text": f"[{stars}] | {ko}",
             "img": rel,
             "en": r["name"],
             "release": r["date"],
-            "ko_source": "youtube" if hit else "guess",
+            "ko_source": source,
         }
         added.append((entry, confident))
         if not args.dry_run:
@@ -434,10 +471,10 @@ def main():
 
     if args.report:
         lines = ["위키에서 새 인격을 찾아 이미지를 내려받았습니다. **한국어 인격명이 공식 표기와 맞는지 확인**한 뒤 머지해 주세요.",
-                 "이름이 다르면 `data/auto_identities.json`의 `text`를 고치면 됩니다.", "",
+                 "이름이 다르면 `data/auto_identities.json`의 `text`를 고치면 됩니다. 미리 알고 있는 이름은 `data/name_overrides.json`에 등록해 두면 다음부터 그대로 쓰입니다.", "",
                  "| 수감자 | 한국어 이름 (출처) | 위키 이름 | 출시일 | 이미지 |", "|---|---|---|---|---|"]
         for e, ok in added:
-            lines.append(f"| {e['sinner']} | {e['text'].replace('|', PIPE)} ({'공식 PV 제목' if e['ko_source'] == 'youtube' else '번역 추정 ⚠️' if not ok else '번역 추정'}) | {e['en']} | {e['release']} | `{e['img']}` |")
+            lines.append(f"| {e['sinner']} | {e['text'].replace('|', PIPE)} ({SOURCE_LABEL.get(e['ko_source'], '번역 추정 ⚠️')}) | {e['en']} | {e['release']} | `{e['img']}` |")
         if waiting:
             lines += ["", "아직 위키에 이미지가 없어 다음 실행에서 다시 확인할 인격: " + ", ".join(waiting)]
         if unknown:

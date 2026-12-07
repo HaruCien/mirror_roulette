@@ -88,19 +88,43 @@ def ocr_image(url):
         return res.stdout
 
 
-def candidate_lines(text):
-    """수감자 이름으로 끝나는 줄 = 인격명 후보."""
+def new_identity_fragments(text):
+    """업데이트 공지의 신규 인격 줄("3성 : 이름, 이름")에서 (등급, 이름 조각) 목록을 뽑습니다."""
     out = []
     for line in text.splitlines():
-        line = re.sub(r"\s+", " ", line).strip(" -·•|[]")
-        line = re.sub(r"^\[?0{1,3}\]?\s*\|?\s*", "", line)  # 앞의 [000] 등급 표기 제거
-        if 4 <= len(line) <= 60 and any(line.endswith(" " + s) or line.endswith(s) for s in SINNERS_KO):
-            if line not in out:
-                out.append(line)
+        line = re.sub(r"\s+", " ", line).strip()
+        m = re.match(r"^.{0,4}?([123])\s*성\s*[:：]\s*(.+)$", line)
+        if not m:
+            continue
+        for frag in re.split(r"\s*[,，]\s*", m.group(2)):
+            frag = frag.strip(" -·•|[]")
+            if 3 <= len(frag) <= 60 and re.search(r"[가-힣]", frag):
+                out.append(("0" * int(m.group(1)), frag))
     return out
 
 
-def collect(log=print, max_images=12):
+def ends_with_sinner(frag):
+    return next((s for s in SINNERS_KO if frag == s or frag.endswith(" " + s)), None)
+
+
+def best_match(frags, sinner_ko, guess):
+    """같은 수감자로 끝나는 조각을 우선, 없으면 수감자명이 깨진 조각 중 추정 이름과 가장 겹치는 것.
+    깨진 조각은 마지막 낱말을 수감자 이름으로 바꿔 씁니다. 반환: (등급, 이름) 또는 None."""
+    toks = {t for t in re.findall(r"[가-힣]+", guess) if t != sinner_ko}
+    def overlap(f):
+        return len(toks & set(re.findall(r"[가-힣]+", f)))
+    exact = [(st, f) for st, f in frags if ends_with_sinner(f) == sinner_ko]
+    if exact:
+        return max(exact, key=lambda x: overlap(x[1]))
+    broken = [(st, f) for st, f in frags if not ends_with_sinner(f) and overlap(f) > 0]
+    if broken:
+        st, f = max(broken, key=lambda x: overlap(x[1]))
+        head = f.rsplit(" ", 1)[0] if " " in f else f
+        return st, f"{head} {sinner_ko}"
+    return None
+
+
+def collect(log=print, max_images=30):
     """최근 Steam 공지에서 [{name, source, news_title, date}] 후보 목록."""
     found = []
     news = fetch_news()
@@ -113,9 +137,9 @@ def collect(log=print, max_images=12):
         imgs = image_urls(contents)
         log(f"  공지: {date} {title} (이미지 {len(imgs)}개)")
 
-        for name in candidate_lines(plain_text(contents)):
-            found.append({"name": name, "source": "steam_text", "news_title": title, "date": date})
-        if not ocr_available():
+        for st, frag in new_identity_fragments(plain_text(contents)):
+            found.append({"stars": st, "name": frag, "source": "steam_text", "news_title": title, "date": date})
+        if not ocr_available() or not re.search(r"정기 업데이트|신규 인격", title):
             continue
         for url in imgs:
             if used >= max_images:
@@ -126,12 +150,10 @@ def collect(log=print, max_images=12):
             except Exception as e:
                 log(f"    이미지 인식 실패: {e}")
                 continue
-            if os.environ.get("OCR_DEBUG") and "인격" in title:
-                log(f"    [OCR {url.rsplit('/',1)[-1][:40]}] " + re.sub(r"\s+", " ", text)[:400])
-            for name in candidate_lines(text):
-                found.append({"name": name, "source": "steam_ocr", "news_title": title, "date": date})
+            for st, frag in new_identity_fragments(text):
+                found.append({"stars": st, "name": frag, "source": "steam_ocr", "news_title": title, "date": date})
     for f in found:
-        log(f"    후보({f['source']}): {f['name']}")
+        log(f"    후보({f['source']}): [{f['stars']}] {f['name']}")
     return found
 
 

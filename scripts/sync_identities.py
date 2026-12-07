@@ -368,12 +368,25 @@ def main():
 
     overrides = {k: v for k, v in load_json(OVERRIDES_PATH, {}).items() if not k.startswith("_") and v}
     _steam = []
+    def key(t):
+        return re.sub(r"[^가-힣A-Za-z0-9]", "", t)
+
     def steam_frags():
         """Steam 한국어 공지는 PV 이름이 없는 인격이 있을 때만 한 번 읽음(이미지 인식은 느리므로)."""
         if not _steam:
             try:
                 found = steam_notes.collect()
-                _steam.append([(f["stars"], f["name"]) for f in found])
+                # 이미 있는 인격(복각·픽업 안내 등)은 후보에서 제외
+                known = set()
+                try:
+                    with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
+                        known |= {key(m) for m in re.findall(r'"\[0{1,3}\] \| ([^"]+)"', f.read())}
+                except OSError:
+                    pass
+                known |= {key(e["text"].split("|", 1)[-1]) for e in auto}
+                frags = [(f["stars"], f["name"]) for f in found if key(f["name"]) not in known]
+                print(f"Steam 공지 후보 {len(found)}개 중 기존 인격 제외 후 {len(frags)}개")
+                _steam.append(frags)
             except Exception as e:
                 print("Steam 공지 확인 실패(번역 추정으로 진행): " + str(e))
                 _steam.append([])

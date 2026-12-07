@@ -103,6 +103,8 @@ def collect(log=print, max_images=12):
         contents = it.get("contents", "")
         imgs = image_urls(contents)
         log(f"  공지: {date} {title} (이미지 {len(imgs)}개)")
+        if os.environ.get("OCR_DEBUG") and "Identity" in title:
+            log("    [본문] " + re.sub(r"\s+", " ", plain_text(contents))[:1500])
         for name in candidate_lines(plain_text(contents)):
             found.append({"name": name, "source": "steam_text", "news_title": title, "date": date})
         if not ocr_available():
@@ -116,6 +118,8 @@ def collect(log=print, max_images=12):
             except Exception as e:
                 log(f"    이미지 인식 실패: {e}")
                 continue
+            if os.environ.get("OCR_DEBUG") and "Identity" in title:
+                log(f"    [OCR {url.rsplit('/',1)[-1][:40]}] " + re.sub(r"\s+", " ", text)[:400])
             for name in candidate_lines(text):
                 found.append({"name": name, "source": "steam_ocr", "news_title": title, "date": date})
     for f in found:

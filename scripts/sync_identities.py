@@ -205,16 +205,23 @@ def fetch_pv_names(pv):
     """채널 RSS(최근 영상 15개)에서 PV 인격명을 모아 pv["names"]에 누적합니다."""
     cid = YOUTUBE_CHANNEL_ID
     xml = get("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid).content
-    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+          "media": "http://search.yahoo.com/mrss/"}
     known = {(n["sinner"], n["name"]) for n in pv.setdefault("names", [])}
     ko2sid = {ko: sid for _, sid, _, _, ko in SINNERS}
     for entry in ET.fromstring(xml).findall("a:entry", ns):
         title = entry.findtext("a:title", "", ns)
         vid = entry.findtext("yt:videoId", "", ns)
         published = entry.findtext("a:published", "", ns)[:10]
+        desc = entry.findtext("media:group/media:description", "", ns)
         if DEBUG and len(pv.setdefault("_seen_titles", [])) < 8:
             pv["_seen_titles"].append(f"{published} {title}")
-        for stars, name in parse_pv_title(title):
+            if len(pv["_seen_titles"]) <= 2:
+                pv["_seen_titles"].append("    설명: " + desc.replace("\n", " / ")[:600])
+        # 제목뿐 아니라 설명란에서도 "[000] 인격명" 형식을 찾음(스토리 PV처럼 제목에 인격명이 없는 경우)
+        lines = [title] + [l for l in desc.splitlines() if re.search(r"\[0{1,3}\]", l)]
+        found = [x for l in lines for x in parse_pv_title(l)]
+        for stars, name in found:
             sid = ko2sid.get(name.split(" ")[-1])
             if not sid or (sid, name) in known:
                 continue

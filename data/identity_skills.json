@@ -850,44 +850,6 @@
         }
       ],
       "no": 14
-    },
-    "오트쿠튀르::르누아르 브랜드 매니저 돈키호테": {
-      "en": "Haute Couture::Le Noir Brand Manager Don Quixote",
-      "skills": [
-        {
-          "type": "blunt",
-          "sin": "pride"
-        },
-        {
-          "type": "blunt",
-          "sin": "envy"
-        },
-        {
-          "type": "blunt",
-          "sin": "sloth"
-        }
-      ],
-      "no": 15,
-      "no_guess": true
-    },
-    "쐐기 사무소 해결사 돈키호테": {
-      "en": "Wedge Office Fixer Don Quixote",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "sloth"
-        },
-        {
-          "type": "pierce",
-          "sin": "gluttony"
-        },
-        {
-          "type": "pierce",
-          "sin": "pride"
-        }
-      ],
-      "no": 16,
-      "no_guess": true
     }
   },
   "ryoshu": {
@@ -1160,25 +1122,6 @@
         }
       ],
       "no": 15
-    },
-    "오트쿠튀르::르누아르 신발관 료슈": {
-      "en": "Haute Couture::Le Noir Footwear Hall Ryoshu",
-      "skills": [
-        {
-          "type": "blunt",
-          "sin": "envy"
-        },
-        {
-          "type": "blunt",
-          "sin": "pride"
-        },
-        {
-          "type": "blunt",
-          "sin": "sloth"
-        }
-      ],
-      "no": 16,
-      "no_guess": true
     }
   },
   "meursault": {
@@ -1723,44 +1666,6 @@
         }
       ],
       "no": 15
-    },
-    "동부 섕크 협회 3과 홍루": {
-      "en": "Cinq Assoc. East Section 3 Hong Lu",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "gloom"
-        },
-        {
-          "type": "pierce",
-          "sin": "wrath"
-        },
-        {
-          "type": "pierce",
-          "sin": "pride"
-        }
-      ],
-      "no": 16,
-      "no_guess": true
-    },
-    "오트쿠튀르::르누아르 3F 방송실 홍루": {
-      "en": "Haute Couture::Le Noir 3F Public Address Room Hong Lu",
-      "skills": [
-        {
-          "type": "blunt",
-          "sin": "gloom"
-        },
-        {
-          "type": "blunt",
-          "sin": "envy"
-        },
-        {
-          "type": "blunt",
-          "sin": "sloth"
-        }
-      ],
-      "no": 17,
-      "no_guess": true
     }
   },
   "heathcliff": {
@@ -2051,25 +1956,6 @@
         }
       ],
       "no": 16
-    },
-    "오트쿠튀르::르루주 바느질의 왕 히스클리프": {
-      "en": "Haute Couture::Le Rouge King of Needleworks Heathcliff",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "envy"
-        },
-        {
-          "type": "pierce",
-          "sin": "lust"
-        },
-        {
-          "type": "pierce",
-          "sin": "wrath"
-        }
-      ],
-      "no": 17,
-      "no_guess": true
     }
   },
   "ishmael": {
@@ -2342,25 +2228,6 @@
         }
       ],
       "no": 15
-    },
-    "오트쿠튀르::르루주 부티크 이스마엘": {
-      "en": "Haute Couture::Boutique du Rouge Ishmael",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "wrath"
-        },
-        {
-          "type": "pierce",
-          "sin": "envy"
-        },
-        {
-          "type": "pierce",
-          "sin": "lust"
-        }
-      ],
-      "no": 16,
-      "no_guess": true
     }
   },
   "rodion": {
@@ -2651,25 +2518,6 @@
         }
       ],
       "no": 16
-    },
-    "오트쿠튀르::수선실 로쟈": {
-      "en": "Haute Couture::Alteration Shop Rodion",
-      "skills": [
-        {
-          "type": "slash",
-          "sin": "pride"
-        },
-        {
-          "type": "slash",
-          "sin": "envy"
-        },
-        {
-          "type": "slash",
-          "sin": "sloth"
-        }
-      ],
-      "no": 17,
-      "no_guess": true
     }
   },
   "sinclair": {
@@ -2942,44 +2790,6 @@
         }
       ],
       "no": 15
-    },
-    "오트쿠튀르::르루주 붉은 신 싱클레어": {
-      "en": "Haute Couture::The Crimson God of Le Rouge Sinclair",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "gluttony"
-        },
-        {
-          "type": "pierce",
-          "sin": "wrath"
-        },
-        {
-          "type": "pierce",
-          "sin": "lust"
-        }
-      ],
-      "no": 16,
-      "no_guess": true
-    },
-    "쐐기 사무소 해결사 싱클레어": {
-      "en": "Wedge Office Fixer Sinclair",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "gluttony"
-        },
-        {
-          "type": "pierce",
-          "sin": "sloth"
-        },
-        {
-          "type": "pierce",
-          "sin": "pride"
-        }
-      ],
-      "no": 17,
-      "no_guess": true
     }
   },
   "outis": {
@@ -3252,25 +3062,6 @@
         }
       ],
       "no": 15
-    },
-    "쐐기 사무소 대표 오티스": {
-      "en": "Wedge Office Rep Outis",
-      "skills": [
-        {
-          "type": "pierce",
-          "sin": "lust"
-        },
-        {
-          "type": "pierce",
-          "sin": "sloth"
-        },
-        {
-          "type": "pierce",
-          "sin": "pride"
-        }
-      ],
-      "no": 16,
-      "no_guess": true
     }
   },
   "gregor": {

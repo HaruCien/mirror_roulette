@@ -18,7 +18,8 @@ import time
 import requests
 
 APP_ID = 1973530
-NEWS_API = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/"
+EVENTS_API = "https://store.steampowered.com/events/ajaxgetadjacentpartnerevents/"
+CLAN_ID = 43587230
 CLAN_IMAGE = "https://clan.akamai.steamstatic.com/images/"
 USER_AGENT = "MirrorRouletteSync/1.0 (weekly identity sync for a fan roulette site)"
 SINNERS_KO = ["이상", "파우스트", "돈키호테", "료슈", "뫼르소", "홍루", "히스클리프",
@@ -26,14 +27,22 @@ SINNERS_KO = ["이상", "파우스트", "돈키호테", "료슈", "뫼르소", "
 
 
 def fetch_news(count=10, max_age_days=21):
-    r = requests.get(NEWS_API, params={"appid": APP_ID, "count": count, "maxlength": 0, "format": "json"},
+    """한국어판 공식 공지 목록. 기본 뉴스 API(ISteamNews)는 영어판만 주므로,
+    Steam 상점 이벤트 페이지가 쓰는 공지 목록(언어 4=한국어)을 읽습니다."""
+    r = requests.get(EVENTS_API, params={"clan_accountid": CLAN_ID, "appid": APP_ID, "count_before": 0,
+                                         "count_after": count, "lang_list": "4_0"},
                      headers={"User-Agent": USER_AGENT}, timeout=60)
     r.raise_for_status()
     cutoff = time.time() - max_age_days * 86400
-    items = r.json().get("appnews", {}).get("newsitems", [])
-    # Steam 공식 공지(개발사 게시물)만: feedname이 steam_community_announcements
-    return [it for it in items
-            if it.get("date", 0) >= cutoff and it.get("feedname") == "steam_community_announcements"]
+    out = []
+    for ev in r.json().get("events", []):
+        ab = ev.get("announcement_body") or {}
+        if (ab.get("posttime") or ev.get("rtime32_start_time") or 0) < cutoff:
+            continue
+        out.append({"title": ab.get("headline") or ev.get("event_name", ""),
+                    "date": ab.get("posttime") or ev.get("rtime32_start_time") or 0,
+                    "contents": ab.get("body", "")})
+    return out
 
 
 def image_urls(contents):
@@ -95,7 +104,7 @@ def collect(log=print, max_images=12):
     """최근 Steam 공지에서 [{name, source, news_title, date}] 후보 목록."""
     found = []
     news = fetch_news()
-    log(f"Steam 공지 {len(news)}개(최근 3주)를 확인합니다. OCR {'사용 가능' if ocr_available() else '없음'}")
+    log(f"Steam 한국어 공지 {len(news)}개(최근 3주)를 확인합니다. OCR {'사용 가능' if ocr_available() else '없음'}")
     used = 0
     for it in news:
         title = it.get("title", "")
@@ -103,8 +112,7 @@ def collect(log=print, max_images=12):
         contents = it.get("contents", "")
         imgs = image_urls(contents)
         log(f"  공지: {date} {title} (이미지 {len(imgs)}개)")
-        if os.environ.get("OCR_DEBUG") and "Identity" in title:
-            log("    [본문] " + re.sub(r"\s+", " ", plain_text(contents))[:1500])
+
         for name in candidate_lines(plain_text(contents)):
             found.append({"name": name, "source": "steam_text", "news_title": title, "date": date})
         if not ocr_available():
@@ -118,7 +126,7 @@ def collect(log=print, max_images=12):
             except Exception as e:
                 log(f"    이미지 인식 실패: {e}")
                 continue
-            if os.environ.get("OCR_DEBUG") and "Identity" in title:
+            if os.environ.get("OCR_DEBUG") and "인격" in title:
                 log(f"    [OCR {url.rsplit('/',1)[-1][:40]}] " + re.sub(r"\s+", " ", text)[:400])
             for name in candidate_lines(text):
                 found.append({"name": name, "source": "steam_ocr", "news_title": title, "date": date})

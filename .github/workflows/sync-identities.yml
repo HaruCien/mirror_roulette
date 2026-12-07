@@ -30,6 +30,13 @@ jobs:
 
       - run: pip install -r requirements-sync.txt
 
+      - name: 이미지 글자 인식(OCR) 설치
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-kor > /dev/null
+
+      - name: Steam 공지 인식 확인 (확인만 하기)
+        if: ${{ inputs.dry_run }}
+        run: python scripts/steam_notes.py
+
       - name: 위키에서 신규 인격 확인
         id: sync
         run: python scripts/sync_identities.py --report "$RUNNER_TEMP/report.md" ${{ inputs.dry_run && '--dry-run' || '' }}

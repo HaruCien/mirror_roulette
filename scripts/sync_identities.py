@@ -212,6 +212,8 @@ def fetch_pv_names(pv):
         title = entry.findtext("a:title", "", ns)
         vid = entry.findtext("yt:videoId", "", ns)
         published = entry.findtext("a:published", "", ns)[:10]
+        if DEBUG and len(pv.setdefault("_seen_titles", [])) < 8:
+            pv["_seen_titles"].append(f"{published} {title}")
         for stars, name in parse_pv_title(title):
             sid = ko2sid.get(name.split(" ")[-1])
             if not sid or (sid, name) in known:
@@ -335,6 +337,8 @@ def main():
         fetch_pv_names(pv)
         print(f"유튜브 PV 인격명 {len(pv.get('names', []))}개를 알고 있습니다.")
         if args.dry_run:
+            for t in pv.pop("_seen_titles", []):
+                print("  RSS 최근 영상: " + t)
             for n in pv.get("names", [])[-6:]:
                 print(f"  PV 인격명: {n['published']} [{n['stars']}] {n['name']}")
     except Exception as e:  # 유튜브 실패는 치명적이지 않음: 추정 이름으로 진행

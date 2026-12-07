@@ -35,7 +35,7 @@ jobs:
 
       - name: Steam 공지 인식 확인 (확인만 하기)
         if: ${{ inputs.dry_run }}
-        run: python scripts/steam_notes.py
+        run: python scripts/steam_ko_probe.py
         env:
           OCR_DEBUG: "1"
 

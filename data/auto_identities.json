@@ -14,5 +14,21 @@
     "en": "Haute Couture::Le Rouge B2F Skein Nest Gregor",
     "release": "2026.11.26",
     "ko_source": "youtube"
+  },
+  {
+    "sinner": "meursault",
+    "text": "[000] | 흑수 - 사 필두 뫼르소",
+    "img": "image_meursault/heishou_pack_si_branch_adept_meursault.png",
+    "en": "Heishou Pack - Si Branch Adept Meursault",
+    "release": "2026.12.10",
+    "ko_source": "steam"
+  },
+  {
+    "sinner": "sinclair",
+    "text": "[000] | 취수야객 싱클레어",
+    "img": "image_sinclair/night_drifter_of_the_drunken_palm_sinclair.png",
+    "en": "Night Drifter of the Drunken Palm Sinclair",
+    "release": "2026.12.10",
+    "ko_source": "steam"
   }
 ]

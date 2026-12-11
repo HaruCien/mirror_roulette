@@ -649,6 +649,15 @@
       "sin": "pride",
       "no": 5,
       "img": "egos/blind-obsession-ishmael.webp"
+    },
+    {
+      "name": "Tears of the Tarnished Blood 汚血泣淚",
+      "en": "Tears of the Tarnished Blood 汚血泣淚 Ishmael",
+      "tier": "waw",
+      "sin": "gluttony",
+      "no": 11,
+      "no_guess": true,
+      "img": "egos/tears-of-the-tarnished-blood-ishmael.webp"
     }
   ],
   "rodion": [

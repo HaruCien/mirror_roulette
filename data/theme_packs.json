@@ -1617,6 +1617,37 @@
       ]
     },
     {
+      "id": "spring-cultivation-bokgak",
+      "name": "Spring Cultivation BokGak",
+      "en": "Spring Cultivation BokGak",
+      "ko": false,
+      "img": "themepacks/spring-cultivation-bokgak.webp",
+      "floors": {
+        "hard": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "gifts": [
+        "Bloodflame Sword",
+        "Black Faceguard",
+        "Blackiron Barding",
+        "Dragon-Motif Playing Tiles",
+        "Crimson Fan",
+        "Virtue - Zhi (智)",
+        "Virtue - Yong (勇)",
+        "Virtue - Ren (仁)",
+        "Snakeskin Scarf",
+        "Bottle of Clear Wine",
+        "Red Cloth that Closes the Heart",
+        "Shaoxing Wine"
+      ]
+    },
+    {
       "id": "line-1",
       "name": "1호선",
       "en": "Line 1",
@@ -1851,6 +1882,7 @@
         ]
       },
       "gifts": [
+        "Seven Association Badge",
         "Entangled Fate"
       ]
     },
@@ -2044,7 +2076,9 @@
           10
         ]
       },
-      "gifts": []
+      "gifts": [
+        "Seven Association Badge"
+      ]
     },
     {
       "id": "sinking-pang",
@@ -2501,6 +2535,91 @@
       "en": "A Midspring Night's Dream 2",
       "ko": true,
       "img": "themepacks/a-midspring-night-s-dream-2.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "line-6-tarnishing",
+      "name": "Line 6 - Tarnishing",
+      "en": "Line 6 - Tarnishing",
+      "ko": false,
+      "img": "themepacks/line-6-tarnishing.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "line-6-recollection",
+      "name": "Line 6 - Recollection",
+      "en": "Line 6 - Recollection",
+      "ko": false,
+      "img": "themepacks/line-6-recollection.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "line-6-affection-and-resentment",
+      "name": "Line 6 - Affection and Resentment",
+      "en": "Line 6 - Affection and Resentment",
+      "ko": false,
+      "img": "themepacks/line-6-affection-and-resentment.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "line-2-terminus",
+      "name": "Line 2 - Terminus",
+      "en": "Line 2 - Terminus",
+      "ko": false,
+      "img": "themepacks/line-2-terminus.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "difficult-customers",
+      "name": "Difficult Customers",
+      "en": "Difficult Customers",
+      "ko": false,
+      "img": "themepacks/difficult-customers.webp",
       "floors": {
         "extreme": [
           11,

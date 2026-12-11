@@ -3736,6 +3736,21 @@
       "desc": "혈귀인 모든 아군의 기본 스킬 코인 위력 +1\n\n적이 증원되는 전투에서 새로운 적이 등장하면, 전투 시작 시 해당 적에게 출혈 3, 출혈 횟수 3 부여.\n\n아군에 <혈귀>가 있다면, 적이 증원될 때 모든 적의 출혈을 1회 발동시키고, 모든 적의 출혈 횟수 1 감소"
     },
     {
+      "id": "a-drop",
+      "name": "떨어진 한 방울",
+      "en": "A Drop",
+      "ko": true,
+      "img": "gifts/a-drop.webp",
+      "tier": "IV",
+      "cost": 398,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "La Manchaland Re-opening The Infinite Procession The Dream Ending",
+      "desc": "턴 시작 시, 혈찬을 소모하는 스킬을 보유한 인격이 3인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n전투 시작 시 혈찬을 소모하는 인격이 공격하는 대상의 출혈 위력이 30 이상일 때, 대상의 출혈 위력을 15로 감소시키고, 감소한 출혈 위력만큼 혈찬을 생성함. (턴 당 적 전체에서 1회 발동, 광역 스킬의 경우 메인 타겟에게만 적용됨)\n\n해당 효과로 생성된 혈찬 10 당, 혈찬을 소모하는 스킬을 보유한 인격에게 다음 턴에 위력 증가 1, 피해량 증가 1 부여 (최대 4)"
+    },
+    {
       "id": "miniature-ferris-wheel",
       "name": "미니어처 대관람차",
       "en": "Miniature Ferris Wheel",
@@ -3839,6 +3854,21 @@
       ],
       "source": "Textbook",
       "desc": "화상 위력 또는 화상 횟수 또는 특수 화상을 부여하는 스킬 3의 합 위력 +2, 피해량 +30%"
+    },
+    {
+      "id": "tributary-cigar",
+      "name": "상납된 시가",
+      "en": "Tributary Cigar",
+      "ko": true,
+      "img": "gifts/tributary-cigar.webp",
+      "tier": "IV",
+      "cost": 390,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Textbook",
+      "desc": "턴 시작시, 엄지 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함)\n엄지 소속 인격이 턴 시작 시 더하기 코인 강화 1, 피해량 증가 2 얻음\n엄지 소속 인격 1명당 엄지 소속 인격이 공격 레벨 증가 1 얻음 (최대 4)\n대상이 보유한 진동 - 작열 1당 피해량 +1% (최대 20%)\n- 탄환을 소모하는 스킬이면, 추가로 +1% (최대 20%)\n- 엄지 소속이면, 추가로 +1% (최대 20%)\n\n자신의 스킬 효과로 진동 폭발이 발동되었다면, 다음 턴에 공격 레벨 증가 2 얻음 (턴당 3회)\n\n거미집 엄지 아비 로쟈의 스킬 3 공격 종료시 거미집 엄지 제자 히스클리프에게 완성되어가는 교본 1 부여"
     },
     {
       "id": "uniform-liu-assoc",
@@ -4021,6 +4051,126 @@
       "desc": "사망한 아군 인격 1명당, 모든 아군의 공격 레벨 1, 방어 레벨 1 증가 (최대 10)\n\n거미집의 검 료슈가 덱에 편성되어 있으면, 거미집의 검 료슈 이외의 인격이 사망할 시 전투 종료 후 부활이 발동하지 않음 (보스층, 히든 노드 클리어)\n\n[편성 1번 인격 전용 효과]\n\n턴 시작 시 자신을 제외한 모든 아군이 사망했을 경우, 찢겨나온나비 얻음\n\n[거미집의 검 료슈 전용 효과]\n\n스테이지에 첫 등장 시 사망한 거미집 소속 아군 인격 1명당, 지혜성도 5 얻음\n사망한 거미집 소속 아군 인격 2명당, 최종 위력 +1, 코인 위력 +1, 가하는 피해량 10% (각각 최대 3, 30%)\n거미집의 검 료슈 외에 생존한 아군이 없으면, 모든 선택지 보정 +12"
     },
     {
+      "id": "out-of-style-rouge-clothing",
+      "name": "Out-of-style Rouge Clothing",
+      "en": "Out-of-style Rouge Clothing",
+      "ko": false,
+      "img": "",
+      "tier": "III",
+      "cost": 258,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Readvent of Gluttony",
+      "desc": ""
+    },
+    {
+      "id": "soda-pop",
+      "name": "Soda Pop",
+      "en": "Soda Pop",
+      "ko": false,
+      "img": "",
+      "tier": "II",
+      "cost": 201,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Readvent of Gluttony",
+      "desc": ""
+    },
+    {
+      "id": "maison-du-noir-slacks",
+      "name": "Maison du Noir Slacks",
+      "en": "Maison du Noir Slacks",
+      "ko": false,
+      "img": "",
+      "tier": "III",
+      "cost": 258,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Creed of Preservation",
+      "desc": ""
+    },
+    {
+      "id": "le-noir-mary-janes",
+      "name": "Le Noir Mary Janes",
+      "en": "Le Noir Mary Janes",
+      "ko": false,
+      "img": "",
+      "tier": "III",
+      "cost": 254,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "Creed of Preservation",
+      "desc": ""
+    },
+    {
+      "id": "straight-pin-of-the-king-of-needleworks",
+      "name": "Straight Pin of the King of Needleworks",
+      "en": "Straight Pin of the King of Needleworks",
+      "ko": false,
+      "img": "",
+      "tier": "III",
+      "cost": 249,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "An Anarchy of Colors",
+      "desc": ""
+    },
+    {
+      "id": "cartilage",
+      "name": "Cartilage",
+      "en": "Cartilage",
+      "ko": false,
+      "img": "",
+      "tier": "III",
+      "cost": 256,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "An Anarchy of Colors",
+      "desc": ""
+    },
+    {
+      "id": "blanket",
+      "name": "Blanket",
+      "en": "Blanket",
+      "ko": false,
+      "img": "",
+      "tier": "II",
+      "cost": 199,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "Storefront Campout",
+      "desc": ""
+    },
+    {
+      "id": "blossom-scissors",
+      "name": "Blossom Scissors",
+      "en": "Blossom Scissors",
+      "ko": false,
+      "img": "",
+      "tier": "II",
+      "cost": 204,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "Storefront Campout",
+      "desc": ""
+    },
+    {
       "id": "hot-n-juicy-drumstick",
       "name": "뜨거운 육즙 다리살",
       "en": "Hot ‘n Juicy Drumstick",
@@ -4186,6 +4336,111 @@
       "desc": "아군이 본인의 정신력에 비례하여 적에게 입히는 피해량 +(정신력 절댓값/1.5, 최소 0)%\n\n더하기 코인 스킬을 보유한 아군이 흐트러짐 상태에서 풀려날 때 정신력 최대로 회복 (침식 상태일 경우에는 발동하지 않음).\n\n모든 스킬이 빼기 코인 스킬인 아군의 경우에는 턴 시작 시 마비 3 얻음."
     },
     {
+      "id": "snuffed-lantern",
+      "name": "불 꺼진 랜턴",
+      "en": "Snuffed Lantern",
+      "ko": true,
+      "img": "gifts/snuffed-lantern.webp",
+      "tier": "I",
+      "cost": 152,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Miracle in District 20 BokGak",
+      "desc": "[편성 7번 인격 전용 효과]\n\n스킬, 코인 효과로 얻는 진동 횟수의 값 +1\n\n- 공격 대상이 흐트러짐, 사기저하, 패닉 상태면 대신 +2"
+    },
+    {
+      "id": "snuffed-candlestick",
+      "name": "불 꺼진 촛대",
+      "en": "Snuffed Candlestick",
+      "ko": true,
+      "img": "gifts/snuffed-candlestick.webp",
+      "tier": "II",
+      "cost": 205,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Miracle in District 20 BokGak",
+      "desc": "[편성 1번 인격 전용 효과]\n\n턴 시작시 흐트러짐, 사기저하, 패닉 상태인 적이 있으면, 모든 적에게 공격 레벨 감소 1 또는 방어 레벨 감소 1 부여. (턴 당 최대 3회)\n\n흐트러짐, 사기저하, 패닉 상태인 적에게 공격 적중시, 공격 레벨 감소 1 또는 방어 레벨 감소 1 부여 (턴 당 최대 3회)"
+    },
+    {
+      "id": "packaging-box",
+      "name": "포장용 상자",
+      "en": "Packaging Box",
+      "ko": true,
+      "img": "gifts/packaging-box.webp",
+      "tier": "I",
+      "cost": 151,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Miracle in District 20 BokGak",
+      "desc": "아군의 스킬 적중 시마다, 화상, 출혈, 진동, 파열, 침잠 중 무작위 1개 효과의 위력 1 부여 (턴 당 3회)\n\n아군이 적 처치 시 무작위 아군에게 다음 턴에 호흡 횟수, 충전 횟수, 신속, 공격 레벨 증가, 방어 레벨 증가 중 무작위 1개 효과 1 부여 (턴 당 3회)"
+    },
+    {
+      "id": "packaging-ribbon",
+      "name": "포장용 끈",
+      "en": "Packaging Ribbon",
+      "ko": true,
+      "img": "gifts/packaging-ribbon.webp",
+      "tier": "III",
+      "cost": 249,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Miracle in District 20 BokGak",
+      "desc": "턴 시작시, 모든 아군이 '분노 ~ 질투 피해량 증가' 중 무작위 효과 1 얻음\n\n턴 시작시, 모든 적에게 '분노 ~ 질투 취약' 중 무작위 효과 1 부여"
+    },
+    {
+      "id": "shadow-monster",
+      "name": "그림자 괴물",
+      "en": "Shadow Monster",
+      "ko": true,
+      "img": "gifts/shadow-monster.webp",
+      "tier": "III",
+      "cost": 251,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Fuse E.G.O Gifts: Snuffed Lantern, and Snuffed Candlestick",
+      "desc": "[편성 1, 2, 7, 8번 인격 전용 효과]\n\n스킬, 코인 효과로 얻는 진동 횟수의 값 +1\n  - 공격 대상이 흐트러짐, 사기저하, 패닉 상태면 대신 +2\n\n턴 시작시 흐트러짐, 사기저하, 패닉 상태인 적이 있으면, 모든 적에게 공격 레벨 감소 2 또는 방어 레벨 감소 2 부여 (턴 당 최대 3회)\n\n흐트러짐, 사기저하, 패닉 상태인 적에게 공격 적중시, 공격 레벨 감소 1 또는 방어 레벨 감소 1 부여 (턴 당 최대 3회. 다른 인격과 횟수 공유)"
+    },
+    {
+      "id": "gift",
+      "name": "선물",
+      "en": "Gift",
+      "ko": true,
+      "img": "gifts/gift.webp",
+      "tier": "IV",
+      "cost": 398,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Fuse E.G.O Gifts: Packaging Box, and Packaging Ribbon",
+      "desc": "아군의 스킬 적중 시마다, 화상, 출혈, 진동, 파열, 침잠 중 무작위 2개 효과의 위력 1 부여 (턴 당 3회)\n\n아군의 스킬 적중 시마다, 무작위 아군 두 명에게 다음 턴에 호흡 횟수, 충전 횟수, 신속, 공격 레벨 증가, 방어 레벨 증가 중 무작위 1개 효과 1 부여 (턴 당 3회)\n\n턴 시작시, 모든 아군이 '분노 ~ 질투 피해량 증가' 중 무작위 효과 2가지를 1씩 얻음\n\n턴 시작시, 모든 적에게 '분노 ~ 질투 취약' 중 무작위 효과 2가지를 1씩 부여"
+    },
+    {
+      "id": "jolly-plushie",
+      "name": "기쁜 봉제인형",
+      "en": "Jolly Plushie",
+      "ko": true,
+      "img": "gifts/jolly-plushie.webp",
+      "tier": "IV",
+      "cost": 399,
+      "keyword": "poise",
+      "categories": [
+        "themed"
+      ],
+      "source": "Fuse E.G.O Gifts: Pom-pom Hat, Huge Gift Sack, and Sad Plushie",
+      "desc": "아군이 턴 종료 시 피해를 입힌 공격 스킬 수에 비례하여 다음 턴에 호흡 위력 2 획득.\n- 집중 전투 방식의 스테이지에서는 효과가 강화되어 호흡 위력 4 획득.\n\n턴 시작 시, 체력이 가장 낮은 아군에게 호흡 2, 호흡 횟수 2, 보호 2 부여.\n\n아군이 본인의 정신력에 비례하여 적에게 입히는 피해량 +(정신력 절댓값. 최소 0)%\n\n더하기 코인 스킬을 보유한 아군이 흐트러짐 상태에서 풀려날 때 정신력 최대로 회복 (침식 상태일 경우에는 발동하지 않음).\n\n모든 스킬이 빼기 코인인 아군의 경우에는 턴 시작 시 마비 5 얻음"
+    },
+    {
       "id": "black-ledger",
       "name": "검은 장부",
       "en": "Black Ledger",
@@ -4261,6 +4516,36 @@
       "desc": "적의 참격 내성이 1.5 이하인 경우, 참격 내성 +0.3."
     },
     {
+      "id": "ragged-bamboo-hat",
+      "name": "해진 삿갓",
+      "en": "Ragged Bamboo Hat",
+      "ko": true,
+      "img": "gifts/ragged-bamboo-hat.webp",
+      "tier": "IV",
+      "cost": 432,
+      "keyword": "poise",
+      "categories": [
+        "themed"
+      ],
+      "source": "Yield My Flesh to Claim Their Bones",
+      "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우, 호흡 상태일 때 치명타 발동 확률이 100%로 고정됨.\n\n검계 소속일 경우 효과가 강화되어 치명타로 가하는 피해량이 1.5배 증가"
+    },
+    {
+      "id": "old-dopo-robe",
+      "name": "낡은 도포",
+      "en": "Old Dopo Robe",
+      "ko": true,
+      "img": "gifts/old-dopo-robe.webp",
+      "tier": "IV",
+      "cost": 432,
+      "keyword": "slash",
+      "categories": [
+        "themed"
+      ],
+      "source": "Yield My Flesh to Claim Their Bones",
+      "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우 스킬 1의 코인 위력 +1, 해당 스킬이 단일 코인인 경우에는 코인 위력 +3.\n\n[검계 우두머리 뫼르소 전용 효과] '육참' 스킬을 장착한 턴 동안 흐트러지지 않음. '육참' 스킬 합 최종 위력 -36, '골단' 스킬의 가하는 피해량 +50%."
+    },
+    {
       "id": "sublimity",
       "name": "장관",
       "en": "Sublimity",
@@ -4291,34 +4576,79 @@
       "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 참격 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 호흡 위력만큼 추가 오만 피해를 입힘."
     },
     {
-      "id": "ragged-bamboo-hat",
-      "name": "해진 삿갓",
-      "en": "Ragged Bamboo Hat",
+      "id": "hardwood-liquor-cup",
+      "name": "원목 술잔",
+      "en": "Hardwood Liquor Cup",
       "ko": true,
-      "img": "gifts/ragged-bamboo-hat.webp",
-      "tier": "IV",
-      "cost": 432,
-      "keyword": "poise",
+      "img": "gifts/hardwood-liquor-cup.webp",
+      "tier": "III",
+      "cost": 250,
+      "keyword": "",
       "categories": [
         "themed"
       ],
-      "source": "Yield My Flesh to Claim Their Bones",
-      "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우, 호흡 상태일 때 치명타 발동 확률이 100%로 고정됨.\n\n검계 소속일 경우 효과가 강화되어 치명타로 가하는 피해량이 1.5배 증가"
+      "source": "Yield My Flesh to Claim Their Bones BokGak",
+      "desc": "합 패배 시, 보호 1 얻고 정신력 3~6만큼 회복 (인격 별로 턴 당 1회).\n\n합에서 패배한 스킬의 파괴 불가 코인 효과(E.G.O 스킬 제외)로 적 공격 시, 더하기 코인 스킬이면 더하기 코인 위력 +(3/코인 수), 피해량 +20% (더하기 코인 위력 증가값 최소 1), 빼기 코인이면, 피해량 +40%."
     },
     {
-      "id": "old-dopo-robe",
-      "name": "낡은 도포",
-      "en": "Old Dopo Robe",
+      "id": "worn-hilt",
+      "name": "낡은 칼자루",
+      "en": "Worn Hilt",
       "ko": true,
-      "img": "gifts/old-dopo-robe.webp",
-      "tier": "IV",
-      "cost": 432,
+      "img": "gifts/worn-hilt.webp",
+      "tier": "III",
+      "cost": 248,
       "keyword": "slash",
       "categories": [
         "themed"
       ],
-      "source": "Yield My Flesh to Claim Their Bones",
-      "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우 스킬 1의 코인 위력 +1, 해당 스킬이 단일 코인인 경우에는 코인 위력 +3.\n\n[검계 우두머리 뫼르소 전용 효과] '육참' 스킬을 장착한 턴 동안 흐트러지지 않음. '육참' 스킬 합 최종 위력 -36, '골단' 스킬의 가하는 피해량 +50%."
+      "source": "Yield My Flesh to Claim Their Bones BokGak",
+      "desc": "아군이 턴 시작 시 색욕 위력 증가 1 얻음.\n\n검계 또는 흑운회 소속일 경우 효과가 강화되어 색욕 위력 증가 2, 참격 위력 증가 1 얻음."
+    },
+    {
+      "id": "swarmcloud",
+      "name": "떼구름",
+      "en": "Swarmcloud",
+      "ko": true,
+      "img": "gifts/swarmcloud.webp",
+      "tier": "IV",
+      "cost": 400,
+      "keyword": "slash",
+      "categories": [
+        "themed"
+      ],
+      "source": "Yield My Flesh to Claim Their Bones BokGak",
+      "desc": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n기본 공격 스킬의 파괴 불가 코인으로 적중 시 피해량 +(40/코인 수)% (E.G.O 스킬 제외). 흑운회 소속 인격일 경우 효과가 강화되어 피해량 +(80/코인 수)%.\n\n참격 기본 공격 스킬을 보유한 흑운회 소속 인격이 턴 시작 시 참격 피해량 증가 2 얻음. 턴 종료 시 흑운회 소속 인격이 자신의 잃은 체력 10%당 다음 턴에 공격 레벨 증가 1, 방어 레벨 증가 1 얻음 (각각 최대 5).\n\n흑운회 소속 인격 사망 시, 다음 턴에 흑운회 소속 모든 인격이 피해량 증가 2 얻음 (턴 당 1회)."
+    },
+    {
+      "id": "resplendence",
+      "name": "절경",
+      "en": "Resplendence",
+      "ko": true,
+      "img": "gifts/resplendence.webp",
+      "tier": "IV",
+      "cost": 408,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "Fuse E.G.O Gifts: Worn Hilt, and Fractured Blade",
+      "desc": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 색욕 위력 증가 2, 참격 위력 증가 1 얻음.\n\n흑운회 소속 인격이 사용하는 기본 공격 스킬의 코인 위력 +(4/코인 수, 최소 1), 출혈 위력 부여량 +1, 출혈 횟수 부여량 +1, 피해량 +(80/코인 수)%.\n\n흑운회 소속 인격의 첫 흐트러짐 구간을 무효로 하고, 체력이 최대 체력의 50% 미만이면 턴 시작 시 보호 2 얻음. 이번 턴에 적에게 피해를 받은 흑운회 소속 인격이 다음 턴에 신속 2 얻음."
+    },
+    {
+      "id": "cultivation",
+      "name": "탁마",
+      "en": "Cultivation",
+      "ko": true,
+      "img": "gifts/cultivation.webp",
+      "tier": "IV",
+      "cost": 387,
+      "keyword": "slash",
+      "categories": [
+        "themed"
+      ],
+      "source": "Fuse E.G.O Gifts: Worn Hilt, and Broken Blade",
+      "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 (호흡 위력/2)만큼 추가 오만 피해를 입힘.\n\n검계 소속 인격이 턴 종료 시 호흡 위력을 30 이상 보유하였다면, 호흡 위력을 10 소모하여 다음 턴에 참격 피해량 증가 2 얻음."
     },
     {
       "id": "silver-watch-case",
@@ -4484,6 +4814,66 @@
       ],
       "source": "Fuse E.G.O Gifts: Faded Watch Case, and Rusted Clock Hands",
       "desc": "턴 시작 시, 진동 위력 또는 진동 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n진동 위력 또는 진동 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 더하기 코인 위력 +2, 피해량 +25%.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(8/코인 수) (최소 1, 소수점 버림)\n\n진동 위력 또는 진동 횟수 또는 특수 진동을 부여하는 아군이 합을 진행할 때, 자신보다 속도가 2 이상 높은 적과 진행할 경우 합 위력 +2, 가하는 피해량 +(대상이 보유한 진동 위력, 최대 50)%.\n\n 턴 시작 시, 속도가 제일 느린 아군 셋이 속도가 느린 순으로 공격 레벨 증가 5, 공격 레벨 증가 3, 공격 레벨 증가 2를 얻음."
+    },
+    {
+      "id": "interlinked-time",
+      "name": "엇낀 시간",
+      "en": "Interlinked Time",
+      "ko": true,
+      "img": "gifts/interlinked-time.webp",
+      "tier": "II",
+      "cost": 147,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Timekilling Time BokGak",
+      "desc": "적에게 진폭 변환 혹은 진폭 얽힘 시킬 경우, 대상에게 진동 폭발 (인격마다 턴 당 1회)"
+    },
+    {
+      "id": "emergency-investigator-badge",
+      "name": "긴급 부여형 수사관 배지",
+      "en": "Emergency Investigator Badge",
+      "ko": true,
+      "img": "gifts/emergency-investigator-badge.webp",
+      "tier": "II",
+      "cost": 172,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Timekilling Time BokGak",
+      "desc": "[편성 순서 3번 인격 전용 효과]\n\n체력이 0이 될 때, 체력이 1 미만으로 감소하지 않고, 전체 체력의 80%만큼 즉시 회복. 흐트러짐 상태 해제 (전투마다 인격당 1회 발동, 소수점 올림)\nE.G.O 기프트의 효과 발동 시 다음 턴부터 스테이지동안 턴 시작 시 공격 위력 증가 2, 취약 1 얻음\nT사 직원이면, 시간 대여를 얻을 때 1 추가로 얻음\nT사 직원이면, 대상에게 시간 유예가 있으면, 공격 스킬로 가하는 피해량 +10%"
+    },
+    {
+      "id": "entanglement-override-sequencer",
+      "name": "강제 얽힘 시퀀스 장치",
+      "en": "Entanglement Override Sequencer",
+      "ko": true,
+      "img": "gifts/entanglement-override-sequencer.webp",
+      "tier": "III",
+      "cost": 243,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Timekilling Time BokGak",
+      "desc": "턴 시작 시 진동 횟수가 가장 많은 인격 1명의 진동을 진동 - 분배로 진폭 얽힘"
+    },
+    {
+      "id": "microprecision-time-accelerator",
+      "name": "초정밀 시간 가속 장치",
+      "en": "Microprecision Time Accelerator",
+      "ko": true,
+      "img": "gifts/microprecision-time-accelerator.webp",
+      "tier": "IV",
+      "cost": 393,
+      "keyword": "tremor",
+      "categories": [
+        "themed"
+      ],
+      "source": "Timekilling Time BokGak",
+      "desc": "[편성 순서 1번 인격 전용 효과]\n\n기본 공격 스킬 중에 진동 위력, 횟수를 부여하거나, 진동 폭발 효과를 보유한 스킬이 있는 인격에게 적용됨\n스테이지 시작시, 초정밀 시간 가속을 5 얻음"
     },
     {
       "id": "economy-class-discount-voucher",
@@ -4666,424 +5056,79 @@
       "desc": "턴 시작 시, 충전 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n충전 횟수 또는 특수 충전을 소모하는 더하기 코인 기본 공격 스킬의 코인 위력 +1, 피해량 +(해당 스킬로 소모한 충전 횟수와 특수 충전의 합 x 4)% (최대 40%).\n- 빼기 코인 기본 공격 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n보유한 충전 횟수와 특수 충전의 합이 15 이상인 상태에서 충전 횟수 또는 특수 충전을 소모하는 스킬 3을 사용할 경우, 공격 종료 시에 충전 횟수 또는 특수 충전이 남아있다면 이를 전부 소모하여 입힌 피해의 (소모한 충전 횟수와 특수 충전의 합 x 7.5)%만큼 추가 고정 피해를 입힘 (최대 75%).\n\n충전 횟수 최대치 +5."
     },
     {
-      "id": "filial-love",
-      "name": "치사랑",
-      "en": "Filial Love",
+      "id": "bloody-flesh-fleshy-blood",
+      "name": "피로 된 살점, 살점으로 된 피",
+      "en": "Bloody Flesh, Fleshy Blood",
       "ko": true,
-      "img": "gifts/filial-love.webp",
-      "tier": "II",
-      "cost": 203,
+      "img": "gifts/bloody-flesh-fleshy-blood.webp",
+      "tier": "III",
+      "cost": 252,
       "keyword": "bleed",
       "categories": [
         "themed"
       ],
-      "source": "The Noon of Violet",
-      "desc": "기본 공격 스킬 효과로 출혈 위력 또는 특수 출혈을 적에게 부여할 때마다 대상의 출혈 횟수 2 증가 (모든 인격 합하여 턴 당 3회 발동)\n\n대상의 출혈 횟수당 피해량 +1% (최대 20%)"
+      "source": "Murder on the WARP Express BokGak",
+      "desc": "혈찬을 소모하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외. 편성 인원 포함)\n\n웨이브 첫 턴 시작 시, 혈찬을 (편성된 수 x 20)만큼 생성하고, 모든 대상에게 출혈, 출혈 횟수를 3만큼 부여 (웨이브 첫 턴당 혈찬 생산량 최대 100)\n\n아군이 받는 출혈 피해량이 (편성된 수 x 10)% 감소 (출혈 최소 피해량 1. 최대 40%)\n- 감소된 피해량은 혈찬의 저장량에 영향을 주지 않음\n\n적이 받는 출혈 피해량이 (편성된 수 x 5)% 증가 (최대 20%)"
     },
     {
-      "id": "misaligned-transistor",
-      "name": "어긋난 트랜지스터",
-      "en": "Misaligned Transistor",
+      "id": "hardblood-glaive",
+      "name": "경혈식 글레이브",
+      "en": "Hardblood Glaive",
       "ko": true,
-      "img": "gifts/misaligned-transistor.webp",
+      "img": "gifts/hardblood-glaive.webp",
+      "tier": "III",
+      "cost": 248,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "Murder on the WARP Express BokGak",
+      "desc": "혈찬을 소모하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외. 편성 인원 포함)\n\n스테이지 시작 시, 모든 아군이 주조된 경혈을 (편성된 수 - 2)만큼 얻음 (최대 3)"
+    },
+    {
+      "id": "w-corp-standard-issue-cap",
+      "name": "W사 보급 모자",
+      "en": "W Corp. Standard Issue Cap",
+      "ko": true,
+      "img": "gifts/w-corp-standard-issue-cap.webp",
       "tier": "II",
-      "cost": 207,
+      "cost": 204,
       "keyword": "charge",
       "categories": [
         "themed"
       ],
-      "source": "The Noon of Violet",
-      "desc": "기본 공격 스킬에서 소모하는 충전 횟수 또는 특수 충전의 절반만큼 추가 소모\n기본 공격 스킬에서 소모한 충전 횟수 또는 특수 충전당 피해량 +2% (최대 20%)"
+      "source": "Murder on the WARP Express BokGak",
+      "desc": "충전 횟수 또는 특수 충전을 획득하는 스킬 사용 종료 시, 획득한 수치만큼 비상용 역장 배터리 얻음 (인격당 최대 7)"
     },
     {
-      "id": "mental-corruption-boosting-gas",
-      "name": "정신 오염 가속 가스",
-      "en": "Mental Corruption Boosting Gas",
+      "id": "discarded-dimensional-gauntlet",
+      "name": "남겨진 차원 건틀릿",
+      "en": "Discarded Dimensional Gauntlet",
       "ko": true,
-      "img": "gifts/mental-corruption-boosting-gas.webp",
-      "tier": "II",
-      "cost": 192,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Noon of Violet",
-      "desc": "침잠 위력, 침잠 횟수 또는 특수 침잠를 부여하는 공격 스킬로 합을 진행한 후 공격 피해를 입힐 경우, 적중시 진행한 합 횟수만큼 침잠 위력 부여 (최대 부여량 3, 턴 당 3회 발동)"
-    },
-    {
-      "id": "leaked-enkephalin",
-      "name": "흘러내린 엔케팔린",
-      "en": "Leaked Enkephalin",
-      "ko": true,
-      "img": "gifts/leaked-enkephalin.webp",
-      "tier": "II",
-      "cost": 195,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Noon of Violet",
-      "desc": "적의 침잠 횟수 감소 또는 소모 시 (대상의 침잠 위력)% 확률로 감소 또는 소모 직전 침잠 횟수 1 증가 (턴 당 3회 발동, 최대 100%)\n- (최대 공명 수 x 2)%만큼 기본 확률 증가 (최대 12%)\n- 해당 최대 공명이 우울 또는 질투 공명이면 부여하는 침잠 횟수 +1"
-    },
-    {
-      "id": "hardship",
-      "name": "고초",
-      "en": "Hardship",
-      "ko": true,
-      "img": "gifts/hardship.webp",
-      "tier": "III",
-      "cost": 267,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Noon of Violet",
-      "desc": "합 승리시, 진행한 합 횟수만큼 정신력 회복 (최대 3)\n정신력이 45이상에서 회복한다면, 합 횟수의 절반만큼 다음 턴에 공격 레벨 증가 얻음 (최대 3)"
-    },
-    {
-      "id": "crown-of-thorns",
-      "name": "가시나무 관",
-      "en": "Crown of Thorns",
-      "ko": true,
-      "img": "gifts/crown-of-thorns.webp",
-      "tier": "III",
-      "cost": 270,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Noon of Violet",
-      "desc": "턴 시작 시 정신력이 가장 낮은 아군 1명의 정신력 8 회복 (패닉 상태, E.G.O 침식 상태 제외)\n해당 캐릭터의 정신력이 최대였으면, 이번 턴동안 합 위력 +1\n이번 턴동안 해당 캐릭터의 정신력 회복 효율 +1, 정신력 감소 효율 -1"
-    },
-    {
-      "id": "rest",
-      "name": "안식",
-      "en": "Rest",
-      "ko": true,
-      "img": "gifts/rest.webp",
-      "tier": "III",
-      "cost": 250,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Noon of Violet",
-      "desc": "기본 공격 스킬에서 자신의 정신력이 감소할 때, 소모량 1 감소\n대상에게 침잠이 있을 경우, 이 공격 스킬에서 코인 앞면이 나온 수에 따라 피해량 +2%씩 증가 (최대 16%)"
-    },
-    {
-      "id": "snake-slough",
-      "name": "뱀 허물",
-      "en": "Snake Slough",
-      "ko": true,
-      "img": "gifts/snake-slough.webp",
-      "tier": "II",
-      "cost": 188,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 1",
-      "desc": "턴 시작시, 모든 아군이 방어 레벨 증가 2 얻음.\n각 아군이 (자신의 방어 레벨 증가/4)만큼 공격 레벨이 증가함. (최대 10)"
-    },
-    {
-      "id": "false-halo",
-      "name": "거짓 광배",
-      "en": "False Halo",
-      "ko": true,
-      "img": "gifts/false-halo.webp",
-      "tier": "IV",
-      "cost": 391,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 1",
-      "desc": "공격 적중시마다 참선 1 얻음. (스킬 당 2회)\n자신이 이번 턴에 적에게 스킬로 피격 당한 상태면, 얻는 참선 +1."
-    },
-    {
-      "id": "metronome",
-      "name": "메트로놈",
-      "en": "Metronome",
-      "ko": true,
-      "img": "gifts/metronome.webp",
-      "tier": "II",
-      "cost": 207,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 2",
-      "desc": "홀수 턴이면, 모든 아군이 피해량 증가 1 얻음. 짝수 턴이면, 모든 아군이 보호 1 얻음."
-    },
-    {
-      "id": "bridle",
-      "name": "굴레",
-      "en": "Bridle",
-      "ko": true,
-      "img": "gifts/bridle.webp",
-      "tier": "IV",
-      "cost": 396,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 2",
-      "desc": "스테이지 시작 시 (현재 층 x 2)%만큼 모든 아군의 최대 체력이 증가 (최대 20%)"
-    },
-    {
-      "id": "contempt-of-the-gaze-of-contempt",
-      "name": "경멸의 시선의 경멸",
-      "en": "Contempt of the Gaze of Contempt",
-      "ko": true,
-      "img": "gifts/contempt-of-the-gaze-of-contempt.webp",
-      "tier": "II",
-      "cost": 208,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 3",
-      "desc": "[편성 6번 인격 전용 효과]\n\n전투 시작 시, 자신을 타겟팅한 적의 공격 스킬당 가하는 피해량 +10% (최대 20%)\n\n전투 시작 시 2개 이상의 공격 스킬의 타겟이 되었으면, 자신을 타겟팅한 적에게 타겟팅한 스킬 수만큼 체력 고정 피해와 정신력 피해를 줌. (최대 3. 아군에게는 피해를 주지 않음)"
-    },
-    {
-      "id": "unhatched-embers",
-      "name": "부화하지 않은 불씨",
-      "en": "Unhatched Embers",
-      "ko": true,
-      "img": "gifts/unhatched-embers.webp",
-      "tier": "IV",
-      "cost": 393,
-      "keyword": "burn",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 3",
-      "desc": "사망할 정도의 피해를 입었다면, 해당 공격동안 체력이 1로 유지되고 해당 공격 종료시 전체 체력의 20%만큼 회복함. (전투당 1회 발동)"
-    },
-    {
-      "id": "anti-ovine-grounding-plug",
-      "name": "대양전 접지 플러그",
-      "en": "Anti-Ovine Grounding Plug",
-      "ko": true,
-      "img": "gifts/anti-ovine-grounding-plug.webp",
-      "tier": "II",
-      "cost": 203,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 4",
-      "desc": "전투 중 피격당했다면, 공격자에게 다음 턴에 마비 1 부여. (캐릭터 1명당 턴 당 1 회)"
-    },
-    {
-      "id": "vestiges-of-the-king",
-      "name": "왕의 잔재",
-      "en": "Vestiges of the King",
-      "ko": true,
-      "img": "gifts/vestiges-of-the-king.webp",
-      "tier": "IV",
-      "cost": 397,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 4",
-      "desc": "턴 시작 시 대기 해제된 인격이 있으면, 해당 인격이 정신력 10 회복, 공격 위력 증가 2, 합 위력 증가 2 얻음, 자신의 스킬 1, 2, 3 속성의 E.G.O 자원을 1개씩 얻음."
-    },
-    {
-      "id": "snuffed-lantern",
-      "name": "불 꺼진 랜턴",
-      "en": "Snuffed Lantern",
-      "ko": true,
-      "img": "gifts/snuffed-lantern.webp",
-      "tier": "I",
-      "cost": 152,
-      "keyword": "tremor",
-      "categories": [
-        "themed"
-      ],
-      "source": "Miracle in District 20 BokGak",
-      "desc": "[편성 7번 인격 전용 효과]\n\n스킬, 코인 효과로 얻는 진동 횟수의 값 +1\n\n- 공격 대상이 흐트러짐, 사기저하, 패닉 상태면 대신 +2"
-    },
-    {
-      "id": "snuffed-candlestick",
-      "name": "불 꺼진 촛대",
-      "en": "Snuffed Candlestick",
-      "ko": true,
-      "img": "gifts/snuffed-candlestick.webp",
-      "tier": "II",
-      "cost": 205,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Miracle in District 20 BokGak",
-      "desc": "[편성 1번 인격 전용 효과]\n\n턴 시작시 흐트러짐, 사기저하, 패닉 상태인 적이 있으면, 모든 적에게 공격 레벨 감소 1 또는 방어 레벨 감소 1 부여. (턴 당 최대 3회)\n\n흐트러짐, 사기저하, 패닉 상태인 적에게 공격 적중시, 공격 레벨 감소 1 또는 방어 레벨 감소 1 부여 (턴 당 최대 3회)"
-    },
-    {
-      "id": "shadow-monster",
-      "name": "그림자 괴물",
-      "en": "Shadow Monster",
-      "ko": true,
-      "img": "gifts/shadow-monster.webp",
-      "tier": "III",
-      "cost": 251,
-      "keyword": "tremor",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Snuffed Lantern, and Snuffed Candlestick",
-      "desc": "[편성 1, 2, 7, 8번 인격 전용 효과]\n\n스킬, 코인 효과로 얻는 진동 횟수의 값 +1\n  - 공격 대상이 흐트러짐, 사기저하, 패닉 상태면 대신 +2\n\n턴 시작시 흐트러짐, 사기저하, 패닉 상태인 적이 있으면, 모든 적에게 공격 레벨 감소 2 또는 방어 레벨 감소 2 부여 (턴 당 최대 3회)\n\n흐트러짐, 사기저하, 패닉 상태인 적에게 공격 적중시, 공격 레벨 감소 1 또는 방어 레벨 감소 1 부여 (턴 당 최대 3회. 다른 인격과 횟수 공유)"
-    },
-    {
-      "id": "packaging-box",
-      "name": "포장용 상자",
-      "en": "Packaging Box",
-      "ko": true,
-      "img": "gifts/packaging-box.webp",
-      "tier": "I",
-      "cost": 151,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Miracle in District 20 BokGak",
-      "desc": "아군의 스킬 적중 시마다, 화상, 출혈, 진동, 파열, 침잠 중 무작위 1개 효과의 위력 1 부여 (턴 당 3회)\n\n아군이 적 처치 시 무작위 아군에게 다음 턴에 호흡 횟수, 충전 횟수, 신속, 공격 레벨 증가, 방어 레벨 증가 중 무작위 1개 효과 1 부여 (턴 당 3회)"
-    },
-    {
-      "id": "packaging-ribbon",
-      "name": "포장용 끈",
-      "en": "Packaging Ribbon",
-      "ko": true,
-      "img": "gifts/packaging-ribbon.webp",
-      "tier": "III",
-      "cost": 249,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Miracle in District 20 BokGak",
-      "desc": "턴 시작시, 모든 아군이 '분노 ~ 질투 피해량 증가' 중 무작위 효과 1 얻음\n\n턴 시작시, 모든 적에게 '분노 ~ 질투 취약' 중 무작위 효과 1 부여"
-    },
-    {
-      "id": "gift",
-      "name": "선물",
-      "en": "Gift",
-      "ko": true,
-      "img": "gifts/gift.webp",
-      "tier": "IV",
-      "cost": 398,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Packaging Box, and Packaging Ribbon",
-      "desc": "아군의 스킬 적중 시마다, 화상, 출혈, 진동, 파열, 침잠 중 무작위 2개 효과의 위력 1 부여 (턴 당 3회)\n\n아군의 스킬 적중 시마다, 무작위 아군 두 명에게 다음 턴에 호흡 횟수, 충전 횟수, 신속, 공격 레벨 증가, 방어 레벨 증가 중 무작위 1개 효과 1 부여 (턴 당 3회)\n\n턴 시작시, 모든 아군이 '분노 ~ 질투 피해량 증가' 중 무작위 효과 2가지를 1씩 얻음\n\n턴 시작시, 모든 적에게 '분노 ~ 질투 취약' 중 무작위 효과 2가지를 1씩 부여"
-    },
-    {
-      "id": "jolly-plushie",
-      "name": "기쁜 봉제인형",
-      "en": "Jolly Plushie",
-      "ko": true,
-      "img": "gifts/jolly-plushie.webp",
-      "tier": "IV",
-      "cost": 399,
-      "keyword": "poise",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Pom-pom Hat, Huge Gift Sack, and Sad Plushie",
-      "desc": "아군이 턴 종료 시 피해를 입힌 공격 스킬 수에 비례하여 다음 턴에 호흡 위력 2 획득.\n- 집중 전투 방식의 스테이지에서는 효과가 강화되어 호흡 위력 4 획득.\n\n턴 시작 시, 체력이 가장 낮은 아군에게 호흡 2, 호흡 횟수 2, 보호 2 부여.\n\n아군이 본인의 정신력에 비례하여 적에게 입히는 피해량 +(정신력 절댓값. 최소 0)%\n\n더하기 코인 스킬을 보유한 아군이 흐트러짐 상태에서 풀려날 때 정신력 최대로 회복 (침식 상태일 경우에는 발동하지 않음).\n\n모든 스킬이 빼기 코인인 아군의 경우에는 턴 시작 시 마비 5 얻음"
-    },
-    {
-      "id": "implicit-contract-renewal",
-      "name": "묵시적 계약 갱신",
-      "en": "Implicit Contract Renewal",
-      "ko": true,
-      "img": "gifts/implicit-contract-renewal.webp",
-      "tier": "III",
-      "cost": 255,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Full-Stopped by a Bullet",
-      "desc": "생존한 의뢰 대상이 없을 경우, 아군이 처음 공격하는 적에게 의뢰 대상 효과를 부여함. (턴 당 1회)"
-    },
-    {
-      "id": "darkflame-smoking-pipe",
-      "name": "흑염 파이프",
-      "en": "Darkflame Smoking Pipe",
-      "ko": true,
-      "img": "gifts/darkflame-smoking-pipe.webp",
+      "img": "gifts/discarded-dimensional-gauntlet.webp",
       "tier": "III",
       "cost": 252,
-      "keyword": "pierce",
+      "keyword": "charge",
       "categories": [
         "themed"
       ],
-      "source": "Full-Stopped by a Bullet",
-      "desc": "[1번 편성 전용 효과]\n\n매 턴마다 공격 위력 증가 2, 취약 1 얻음\n\n메인 공격 대상의 방어 레벨이 감소한 상태면, 공격 전에 호흡 5 얻음\n\n오만 관통 스킬의 피해량 +(50/코인 수)%. (E.G.O 포함)"
+      "source": "Murder on the WARP Express BokGak",
+      "desc": "충전 횟수 또는 특수 충전을 소모하는 스킬로 적에게 피해를 입히면, 이번 턴 동안 해당 적의 물리 내성 중 가장 낮은 값 +0.1 (턴당 1회)"
     },
     {
-      "id": "equalizer",
-      "name": "평등",
-      "en": "Equalizer",
+      "id": "cleanup-agent-gear-set-c",
+      "name": "C형 정리 요원 장비 세트",
+      "en": "Cleanup Agent Gear Set C",
       "ko": true,
-      "img": "gifts/equalizer.webp",
-      "tier": "III",
-      "cost": 255,
-      "keyword": "pierce",
+      "img": "gifts/cleanup-agent-gear-set-c.webp",
+      "tier": "IV",
+      "cost": 402,
+      "keyword": "charge",
       "categories": [
         "themed"
       ],
-      "source": "Full-Stopped by a Bullet",
-      "desc": "적의 관통 내성이 1.5 이하인 경우, 관통 내성 +0.3"
-    },
-    {
-      "id": "swift-command",
-      "name": "신속한 지휘",
-      "en": "Swift Command",
-      "ko": true,
-      "img": "gifts/swift-command.webp",
-      "tier": "II",
-      "cost": 249,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Full-Stopped by a Bullet",
-      "desc": "턴 종료시 이번 턴에 퇴각한 아군이 있으면, 다음 턴 시작시 속도가 가장 빠른 아군 1명이 공격 위력 증가 2, 피해량 증가 1 얻음\n\n전투 시작시 이번 턴에 대기해제된 아군이 있으면, 대기해제된 아군이 공격 위력 증가 2, 수비 위력 증가 2 얻음"
-    },
-    {
-      "id": "gear-shrapnel",
-      "name": "톱니 파편",
-      "en": "Gear Shrapnel",
-      "ko": true,
-      "img": "gifts/gear-shrapnel.webp",
-      "tier": "II",
-      "cost": 207,
-      "keyword": "poise",
-      "categories": [
-        "themed"
-      ],
-      "source": "Full-Stopped by a Bullet",
-      "desc": "턴 시작시 자신에게 호흡이 있으면, 방어 레벨 증가 2, 수비 위력 증가 1 얻음\n\n호흡이 있으면 처음으로 적중하는 코인의 피해량 +10%\n\n해당 코인이 크리티컬 적중시, 크리티컬 피해량 +20%"
-    },
-    {
-      "id": "cqc-manual",
-      "name": "근접 전술 교본",
-      "en": "CQC Manual",
-      "ko": true,
-      "img": "gifts/cqc-manual.webp",
-      "tier": "III",
-      "cost": 251,
-      "keyword": "poise",
-      "categories": [
-        "themed"
-      ],
-      "source": "Full-Stopped by a Bullet",
-      "desc": "탄환을 소모할 수 있는 스킬에서 소모하지 않을 경우, 이번 턴과 다음 턴에 공격 위력 증가 1 얻음 (턴 당 1회)\n\n탄환을 얻으면, 이번 턴과 다음 턴에 사용하는 스킬 3의 피해량 +50%\n\n탄환을 소모하는 스킬 사용 시, 호흡 3 호흡 횟수 1 얻음"
+      "source": "Fuse E.G.O Gifts: W Corp. Standard Issue Cap, E-Type Dimensional Dagger and Portable Barrier Battery",
+      "desc": "충전 횟수 또는 특수 충전을 획득하는 스킬 사용 종료 시, 획득한 수치만큼 비상용 역장 배터리 얻음 (인격당 최대 7)\n\n충전 횟수 또는 특수 충전을 소모하는 스킬의 피해량 +(충전 횟수 또는 특수 충전을 획득하거나 소모하는 스킬을 보유한 인격이 편성된 수)% (편성 인원 포함)\n\n충전 횟수 또는 특수 충전을 획득하거나 소모하는 스킬 1의 합 위력 +3, 피해량 +15%\n- 해당 스킬 사용 시, 충전 횟수 4, 충전 역장 1 얻음 (인격당 턴당 1회)\n\nW사 소속 인격이면, 아래의 효과 적용\n- 스킬(E.G.O 스킬 포함)로 적에게 피해를 입혔다면, 체력 회복 감소 2 부여 (중첩 불가)\n- 전투 중 스킬의 직접적인 피해를 제외한 효과에 의해 체력 피해를 입었다면, 충전 역장 5 얻음 (인격당 턴당 1회)\n- 스킬 2의 합 위력 +3, 피해량 +15%\n- 턴 시작 시, 이번 턴 동안 스킬 3의 피해량 +(전투에 참여한 W사 소속 인격 수 x 6.25)%\n- 턴 시작 시, W사 2등급 직원에게 더하기 코인 강화 1 부여\n- 턴 시작 시, 부하를 (전투에 참여한 W사 소속 인격 수/3)만큼 얻음 (최대 2. 소수점 내림)\n편성 순서가 가장 빠른 자신의 기본 스킬로 차원 균열을 부여하는 인격 중 W사 소속이 아닌 인격 1인을 W사 소속으로 취급함"
     },
     {
       "id": "combustion-gloves",
@@ -5221,79 +5266,64 @@
       "desc": "림버스 컴퍼니 소속 인격이 사용하는 스킬 2의 공격 레벨 +2, 피해량 +20%, 스킬 3의 공격 레벨 +3, 피해량 +40%.\n\n턴 시작 시 사망하였거나 대기 인원에 포함된 림버스 컴퍼니 소속 인격의 수만큼, 무작위 아군이 공격 레벨 증가 2를 얻음.\n\n전투 중 아군이 사망하거나 퇴각하면, 다음 턴 시작 시 모든 인격이 공격 레벨 증가 3을 무작위로 나누어 얻음 (균등하게 부여, 턴 당 2회)\n- 아군이 전투 동안 셋 이상 사망하거나 퇴각하였다면, 효과가 강화되어 공격 레벨 증가 6을 무작위로 나누어 얻음\n- 림버스 컴퍼니 소속 인격이 전투 동안 셋 이상 사망하거나 퇴각하였다면, 효과가 강화되어 공격 레벨 증가 8을 무작위로 나누어 얻음"
     },
     {
-      "id": "hardwood-liquor-cup",
-      "name": "원목 술잔",
-      "en": "Hardwood Liquor Cup",
+      "id": "trial-extraction-a-b-s",
+      "name": "시험 추출 : 홍염살",
+      "en": "Trial Extraction A.B.S",
       "ko": true,
-      "img": "gifts/hardwood-liquor-cup.webp",
+      "img": "gifts/trial-extraction-a-b-s.webp",
+      "tier": "III",
+      "cost": 246,
+      "keyword": "burn",
+      "categories": [
+        "themed"
+      ],
+      "source": "LCB Regular Check-Up BokGak",
+      "desc": "화상 위력, 화상 횟수 또는 특수 화상을 부여하는 공격 스킬의 피해량 +10%\n- 자신의 화상 횟수를 증가하는 스킬이면, 추가로 합 위력 +1\n- 자신의 잃은 체력 2%당, 추가로 피해량 +1% (최대 15%)"
+    },
+    {
+      "id": "trial-extraction-lantern",
+      "name": "시험 추출 : 초롱",
+      "en": "Trial Extraction Lantern",
+      "ko": true,
+      "img": "gifts/trial-extraction-lantern.webp",
+      "tier": "III",
+      "cost": 248,
+      "keyword": "rupture",
+      "categories": [
+        "themed"
+      ],
+      "source": "LCB Regular Check-Up BokGak",
+      "desc": "파열 위력 또는 파열 횟수를 부여하는 공격 스킬의 피해량 +10%\n- 자신의 잃은 체력이 20% 이상이면, 추가로 합 위력 +1\n- 자신의 모든 스킬 슬롯의 도발치의 합 1당, 공격 스킬의 피해량 +1% (최대 15%)"
+    },
+    {
+      "id": "modified-extraction-aedd",
+      "name": "변형 추출 : AEDD",
+      "en": "Modified Extraction AEDD",
+      "ko": true,
+      "img": "gifts/modified-extraction-aedd.webp",
       "tier": "III",
       "cost": 250,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "LCB Regular Check-Up BokGak",
+      "desc": "이번 턴에 충전 횟수 또는 특수 충전을 초과해서 얻으면, 다음 턴에 초과한 수치 2당, 공격 레벨 증가 1 얻음 (인격별 턴당 최대 2)\n- 충전 횟수 또는 특수 충전을 획득하거나 소모하는 기본 스킬을 보유한 인격이면, 인격별 턴당 최대 6까지 얻을 수 있음\n- 자신에게 고전압 외피가 있으면, 추가로 충전 위력 1 얻음 (전투당 1회)"
+    },
+    {
+      "id": "someone-s-dropped-employee-card",
+      "name": "누군가 놓쳐버린 사원증",
+      "en": "Someone's Dropped Employee Card",
+      "ko": true,
+      "img": "gifts/someone-s-dropped-employee-card.webp",
+      "tier": "IV",
+      "cost": 392,
       "keyword": "",
       "categories": [
         "themed"
       ],
-      "source": "Yield My Flesh to Claim Their Bones BokGak",
-      "desc": "합 패배 시, 보호 1 얻고 정신력 3~6만큼 회복 (인격 별로 턴 당 1회).\n\n합에서 패배한 스킬의 파괴 불가 코인 효과(E.G.O 스킬 제외)로 적 공격 시, 더하기 코인 스킬이면 더하기 코인 위력 +(3/코인 수), 피해량 +20% (더하기 코인 위력 증가값 최소 1), 빼기 코인이면, 피해량 +40%."
-    },
-    {
-      "id": "worn-hilt",
-      "name": "낡은 칼자루",
-      "en": "Worn Hilt",
-      "ko": true,
-      "img": "gifts/worn-hilt.webp",
-      "tier": "III",
-      "cost": 248,
-      "keyword": "slash",
-      "categories": [
-        "themed"
-      ],
-      "source": "Yield My Flesh to Claim Their Bones BokGak",
-      "desc": "아군이 턴 시작 시 색욕 위력 증가 1 얻음.\n\n검계 또는 흑운회 소속일 경우 효과가 강화되어 색욕 위력 증가 2, 참격 위력 증가 1 얻음."
-    },
-    {
-      "id": "resplendence",
-      "name": "절경",
-      "en": "Resplendence",
-      "ko": true,
-      "img": "gifts/resplendence.webp",
-      "tier": "IV",
-      "cost": 408,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Worn Hilt, and Fractured Blade",
-      "desc": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 색욕 위력 증가 2, 참격 위력 증가 1 얻음.\n\n흑운회 소속 인격이 사용하는 기본 공격 스킬의 코인 위력 +(4/코인 수, 최소 1), 출혈 위력 부여량 +1, 출혈 횟수 부여량 +1, 피해량 +(80/코인 수)%.\n\n흑운회 소속 인격의 첫 흐트러짐 구간을 무효로 하고, 체력이 최대 체력의 50% 미만이면 턴 시작 시 보호 2 얻음. 이번 턴에 적에게 피해를 받은 흑운회 소속 인격이 다음 턴에 신속 2 얻음."
-    },
-    {
-      "id": "cultivation",
-      "name": "탁마",
-      "en": "Cultivation",
-      "ko": true,
-      "img": "gifts/cultivation.webp",
-      "tier": "IV",
-      "cost": 387,
-      "keyword": "slash",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Worn Hilt, and Broken Blade",
-      "desc": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 (호흡 위력/2)만큼 추가 오만 피해를 입힘.\n\n검계 소속 인격이 턴 종료 시 호흡 위력을 30 이상 보유하였다면, 호흡 위력을 10 소모하여 다음 턴에 참격 피해량 증가 2 얻음."
-    },
-    {
-      "id": "swarmcloud",
-      "name": "떼구름",
-      "en": "Swarmcloud",
-      "ko": true,
-      "img": "gifts/swarmcloud.webp",
-      "tier": "IV",
-      "cost": 400,
-      "keyword": "slash",
-      "categories": [
-        "themed"
-      ],
-      "source": "Yield My Flesh to Claim Their Bones BokGak",
-      "desc": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n기본 공격 스킬의 파괴 불가 코인으로 적중 시 피해량 +(40/코인 수)% (E.G.O 스킬 제외). 흑운회 소속 인격일 경우 효과가 강화되어 피해량 +(80/코인 수)%.\n\n참격 기본 공격 스킬을 보유한 흑운회 소속 인격이 턴 시작 시 참격 피해량 증가 2 얻음. 턴 종료 시 흑운회 소속 인격이 자신의 잃은 체력 10%당 다음 턴에 공격 레벨 증가 1, 방어 레벨 증가 1 얻음 (각각 최대 5).\n\n흑운회 소속 인격 사망 시, 다음 턴에 흑운회 소속 모든 인격이 피해량 증가 2 얻음 (턴 당 1회)."
+      "source": "LCB Regular Check-Up BokGak",
+      "desc": "림버스 컴퍼니 소속 인격이면, 아래 효과 적용\n- 턴 시작 시 합 위력 증가를 (전투에 참여한 림버스 컴퍼니 소속 인격 수 / 3)만큼 얻음 (최대 2, 소수점 버림)\n\nLCE 소속 인격이면, 아래 효과 적용\n- (전투에 참여한 E.G.O 장비를 입은 인격 수 X 10)%만큼 가하는 피해량 증가 (최대 30%)\n- 같은 소속 아군 사망 시 모든 종류의 E.G.O 자원을 1개씩 얻고, 이번 전투동안 턴 시작 시 더하기 코인 강화 1, 빼기 코인 강화 1 얻음 (전투당 인격별 최대 2회)"
     },
     {
       "id": "enh-tattoos-the-middle",
@@ -5386,6 +5416,21 @@
       "desc": "턴 종료 시 흑수 - 묘 소속이면, 다음 턴에 신속 2 얻음\n\n자신의 속도가 대상보다 빠르거나 일방 공격을 할 경우, (속도 차 / 3)만큼 참격 피해량 +10% (최대 30%)\n\n자신의 속도가 대상보다 빠르면, (속도 차 / 3)당 받는 피해량 -10% (최대 30%)"
     },
     {
+      "id": "swishing-fuel-tank",
+      "name": "찰랑이는 연료통",
+      "en": "Swishing Fuel Tank",
+      "ko": true,
+      "img": "gifts/swishing-fuel-tank.webp",
+      "tier": "III",
+      "cost": 252,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Nocturnal Sweeping",
+      "desc": "[편성 순서 2, 4번 인격 전용 효과]\n\n체력이 0이 되는 피해를 받으면, 60% 확률로 해당 피해를 받지 않고, 체력을 30 회복함. (전투마다 인격당 1회 발동)\n아래 상황에서는 사망 방지 및 회복 효과가 발동하지 않음\n- 피격 시 스킬 피해량이 자신의 최대 체력을 초과\n- 체력 회복 감소 효과를 보유"
+    },
+    {
       "id": "everlasting-chains-of-bond",
       "name": "영속하는 인연 사슬",
       "en": "Everlasting Chains of Bond",
@@ -5416,244 +5461,64 @@
       "desc": "턴 시작 시, 파열 위력 또는 파열 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n자신의 공격 스킬로 파열을 가진 대상을 처치할 시 (집중 전투의 경우 부위 파괴), 대상의 파열 위력을 나누어 모든 적 (집중 전투일 경우 부위)에게 부여함 (최대 3씩)\n\n자신의 공격 스킬로 주살【신속】을 가진 대상을 처치할 시 (집중 전투의 경우 부위 파괴), 위 효과를 대신하여 대상의 파열 위력과 횟수를 나누어 모든 적 (집중 전투일 경우 부위)에게 부여함 (최대 6씩)\n\n파열을 가진 대상과 합을 할 때, (대상의 파열 / 20)만큼 합 위력이 증가 (최대 2)\n- 주살【신속】을 가진 대상과 합을 할 때, 위 효과를 대신하여 (대상의 파열 / 10)만큼 코인 위력이 증가 (최대 2)\n\n주살【신속】 효과로 피해를 줄 때, (주살【신속】 피해 / 2)만큼 고정 피해 입힘"
     },
     {
-      "id": "swishing-fuel-tank",
-      "name": "찰랑이는 연료통",
-      "en": "Swishing Fuel Tank",
+      "id": "boombox-of-dramatic-entrances",
+      "name": "등장 전용 붐박스",
+      "en": "Boombox of Dramatic Entrances",
       "ko": true,
-      "img": "gifts/swishing-fuel-tank.webp",
-      "tier": "III",
-      "cost": 252,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Nocturnal Sweeping",
-      "desc": "[편성 순서 2, 4번 인격 전용 효과]\n\n체력이 0이 되는 피해를 받으면, 60% 확률로 해당 피해를 받지 않고, 체력을 30 회복함. (전투마다 인격당 1회 발동)\n아래 상황에서는 사망 방지 및 회복 효과가 발동하지 않음\n- 피격 시 스킬 피해량이 자신의 최대 체력을 초과\n- 체력 회복 감소 효과를 보유"
-    },
-    {
-      "id": "a-drop",
-      "name": "떨어진 한 방울",
-      "en": "A Drop",
-      "ko": true,
-      "img": "gifts/a-drop.webp",
-      "tier": "IV",
-      "cost": 398,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "La Manchaland Re-opening The Infinite Procession The Dream Ending",
-      "desc": "턴 시작 시, 혈찬을 소모하는 스킬을 보유한 인격이 3인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n전투 시작 시 혈찬을 소모하는 인격이 공격하는 대상의 출혈 위력이 30 이상일 때, 대상의 출혈 위력을 15로 감소시키고, 감소한 출혈 위력만큼 혈찬을 생성함. (턴 당 적 전체에서 1회 발동, 광역 스킬의 경우 메인 타겟에게만 적용됨)\n\n해당 효과로 생성된 혈찬 10 당, 혈찬을 소모하는 스킬을 보유한 인격에게 다음 턴에 위력 증가 1, 피해량 증가 1 부여 (최대 4)"
-    },
-    {
-      "id": "sorrowful-exhale",
-      "name": "애달픈 날숨",
-      "en": "Sorrowful Exhale",
-      "ko": true,
-      "img": "gifts/sorrowful-exhale.webp",
-      "tier": "IV",
-      "cost": 400,
-      "keyword": "poise",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 5",
-      "desc": "편성 순서 5번 아군의 호흡 위력과 호흡 횟수의 합이 50 이상일 경우, 합 승리 또는 일방 공격시 사용하는 스킬 코인이 반드시 앞면(마이너스 코인일 경우 뒷면)으로 결정되고, 치명타로 가하는 피해량 +80% (전투 당 1회, E.G.O 스킬 제외)\n\n편성된 인원 중 호흡 위력 또는 호흡 횟수를 부여 또는 획득하는 공격 스킬을 보유한 인격이 5인 이상 일 때, 편성 순서 5번 아군의 크리티컬 피해량 +60% (조건 초과 편성 인원 수 1명당 크리티컬 피해량 20% 추가로 증가, 편성 인원 포함)"
-    },
-    {
-      "id": "shatterbound-cannon",
-      "name": "깨어질 화포",
-      "en": "Shatterbound Cannon",
-      "ko": true,
-      "img": "gifts/shatterbound-cannon.webp",
-      "tier": "IV",
-      "cost": 398,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 5",
-      "desc": "턴 시작 시, 매 턴마다 화력 2, 연약 2 얻음\n2번째 턴부터, 매 턴마다 획득하는 값이 각각 1씩 증가함 (최대 8회 증가)"
-    },
-    {
-      "id": "coveting-thorn",
-      "name": "탐하는 가시",
-      "en": "Coveting Thorn",
-      "ko": true,
-      "img": "gifts/coveting-thorn.webp",
-      "tier": "IV",
-      "cost": 397,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "Line 5",
-      "desc": "스테이지 시작시, 혈찬을 100 생성\n턴 시작 시, 출혈이 있는 적 (부위)에 탐식극(貪食棘)을 2 부여함.\n모든 적 (부위)에 출혈이 있으면, 탐식극(貪食棘)을 4 부여함."
-    },
-    {
-      "id": "ashen-constellation-s-blessing",
-      "name": "잿빛 별자리의 가호",
-      "en": "Ashen Constellation's Blessing",
-      "ko": true,
-      "img": "gifts/ashen-constellation-s-blessing.webp",
-      "tier": "III",
-      "cost": 261,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Hatred and Despair",
-      "desc": "[편성 1번 인격 전용 효과]\n\n스테이지 시작 시 가호 얻음"
-    },
-    {
-      "id": "the-unchosen",
-      "name": "선택 받지 못한 자",
-      "en": "The Unchosen",
-      "ko": true,
-      "img": "gifts/the-unchosen.webp",
+      "img": "gifts/boombox-of-dramatic-entrances.webp",
       "tier": "II",
-      "cost": 197,
-      "keyword": "sinking",
+      "cost": 204,
+      "keyword": "blunt",
       "categories": [
         "themed"
       ],
-      "source": "Hatred and Despair",
-      "desc": "아군이 피격당할 때마다, 공격자에게 침잠 3 부여\n\n아군 사망 시, 모든 아군이 다음 턴에 공격 위력 증가 2 얻음 (턴 당 1회)"
+      "source": "Nocturnal Sweeping BokGak",
+      "desc": "타격 속성 스킬로 공격 적중 시, 해당 아군이 입힌 피해량의 5%만큼 체력 회복\n\n반격 스킬 적중 시 정신력 5 회복 (인격별 턴당 2회)"
     },
     {
-      "id": "sword-sharpened-with-tears",
-      "name": "눈물로 벼려낸 검",
-      "en": "Sword Sharpened with Tears",
+      "id": "heishou-bolus-mao",
+      "name": "흑수환 - 묘",
+      "en": "Heishou Bolus - Mao",
       "ko": true,
-      "img": "gifts/sword-sharpened-with-tears.webp",
-      "tier": "III",
-      "cost": 254,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "Hatred and Despair",
-      "desc": "아군의 스킬 적중 시, 대상의 정신력이 -20 이하면, 대상의 침잠 위력만큼 우울 피해 (스킬 당 1회)\n\n- 관통 스킬이었으면, 대상의 (침잠 횟수 / 2)만큼 추가 고정 피해 (스킬 당 1회)"
-    },
-    {
-      "id": "magical-girl-s-lovely-gift",
-      "name": "마법소녀의 애정 어린 선물",
-      "en": "Magical Girl's Lovely Gift",
-      "ko": true,
-      "img": "gifts/magical-girl-s-lovely-gift.webp",
+      "img": "gifts/heishou-bolus-mao.webp",
       "tier": "II",
       "cost": 201,
-      "keyword": "charge",
+      "keyword": "rupture",
       "categories": [
         "themed"
       ],
-      "source": "Hatred and Despair",
-      "desc": "아군의 충전 횟수 또는 특수 충전을 얻거나 소모하는 스킬 적중시마다, 무작위 아군의 체력 또는 정신력이 무작위로 3 회복됨 (코인 당 1회. 체력 또는 정신력이 최대인 아군 제외)\n\n아군이 패닉 또는 E.G.O 침식 상태에서 회복할 때, 정신력 20 회복"
+      "source": "Nocturnal Sweeping BokGak",
+      "desc": "흑수 - 묘 소속 인격이 스테이지에 첫 등장 시 1턴동안 속도 최솟값이 10으로 유지됨 (속도 최솟값이 10 이상이면, 이 효과는 발동하지 않음)\n\n자신에게 각력【묘】가 있으면, 기본 스킬의 합 위력 +1, 피해량 +10%"
     },
     {
-      "id": "spent-use-forming-hate",
-      "name": "다한 쓸모, 맺힌 증오",
-      "en": "Spent Use, Forming Hate",
+      "id": "enter-the-b-b",
+      "name": "작. 형. 등장",
+      "en": "ENTER The B.B.",
       "ko": true,
-      "img": "gifts/spent-use-forming-hate.webp",
-      "tier": "III",
-      "cost": 247,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Hatred and Despair",
-      "desc": "공격 스킬로 충전 횟수를 소모하면, 다음 턴에 (소모한 충전 횟수 / 2) 만큼 공격 레벨 증가 얻음 (턴 당 최대 10. 특수 충전을 포함)\n\n턴 종료 시 이번 턴에 아군의 정신력이 감소했다면, 해당 아군이 다음 턴에 공격 위력 증가 1, 취약 1 얻음"
-    },
-    {
-      "id": "trauma-shield",
-      "name": "트라우마 방지장",
-      "en": "Trauma Shield",
-      "ko": true,
-      "img": "gifts/trauma-shield.webp",
-      "tier": "II",
-      "cost": 205,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Hatred and Despair",
-      "desc": "스테이지 시작 시, 모든 아군이 트라우마 방지장 2 얻음"
-    },
-    {
-      "id": "value-disposal",
-      "name": "가치처분",
-      "en": "Value Disposal",
-      "ko": true,
-      "img": "gifts/value-disposal.webp",
-      "tier": "II",
-      "cost": 203,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Hatred and Despair",
-      "desc": "전투 중 아군 사망 시, 모든 E.G.O 자원을 2개씩 얻음\n\n전투 시작 시 이번 턴에 대기해제된 아군이 있으면, 정신력이 가장 낮은 아군 2명의 정신력 10 회복 (턴 당 1회. 패닉 / E.G.O 침식 상태 제외)"
-    },
-    {
-      "id": "interlinked-time",
-      "name": "엇낀 시간",
-      "en": "Interlinked Time",
-      "ko": true,
-      "img": "gifts/interlinked-time.webp",
-      "tier": "II",
-      "cost": 147,
-      "keyword": "tremor",
-      "categories": [
-        "themed"
-      ],
-      "source": "Timekilling Time BokGak",
-      "desc": "적에게 진폭 변환 혹은 진폭 얽힘 시킬 경우, 대상에게 진동 폭발 (인격마다 턴 당 1회)"
-    },
-    {
-      "id": "emergency-investigator-badge",
-      "name": "긴급 부여형 수사관 배지",
-      "en": "Emergency Investigator Badge",
-      "ko": true,
-      "img": "gifts/emergency-investigator-badge.webp",
-      "tier": "II",
-      "cost": 172,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Timekilling Time BokGak",
-      "desc": "[편성 순서 3번 인격 전용 효과]\n\n체력이 0이 될 때, 체력이 1 미만으로 감소하지 않고, 전체 체력의 80%만큼 즉시 회복. 흐트러짐 상태 해제 (전투마다 인격당 1회 발동, 소수점 올림)\nE.G.O 기프트의 효과 발동 시 다음 턴부터 스테이지동안 턴 시작 시 공격 위력 증가 2, 취약 1 얻음\nT사 직원이면, 시간 대여를 얻을 때 1 추가로 얻음\nT사 직원이면, 대상에게 시간 유예가 있으면, 공격 스킬로 가하는 피해량 +10%"
-    },
-    {
-      "id": "entanglement-override-sequencer",
-      "name": "강제 얽힘 시퀀스 장치",
-      "en": "Entanglement Override Sequencer",
-      "ko": true,
-      "img": "gifts/entanglement-override-sequencer.webp",
-      "tier": "III",
-      "cost": 243,
-      "keyword": "tremor",
-      "categories": [
-        "themed"
-      ],
-      "source": "Timekilling Time BokGak",
-      "desc": "턴 시작 시 진동 횟수가 가장 많은 인격 1명의 진동을 진동 - 분배로 진폭 얽힘"
-    },
-    {
-      "id": "microprecision-time-accelerator",
-      "name": "초정밀 시간 가속 장치",
-      "en": "Microprecision Time Accelerator",
-      "ko": true,
-      "img": "gifts/microprecision-time-accelerator.webp",
+      "img": "gifts/enter-the-b-b.webp",
       "tier": "IV",
-      "cost": 393,
-      "keyword": "tremor",
+      "cost": 397,
+      "keyword": "blunt",
       "categories": [
         "themed"
       ],
-      "source": "Timekilling Time BokGak",
-      "desc": "[편성 순서 1번 인격 전용 효과]\n\n기본 공격 스킬 중에 진동 위력, 횟수를 부여하거나, 진동 폭발 효과를 보유한 스킬이 있는 인격에게 적용됨\n스테이지 시작시, 초정밀 시간 가속을 5 얻음"
+      "source": "Fuse E.G.O Gifts: Respite, Sanguine Fragrance Descends, Boombox of Dramatic Entrances",
+      "desc": "아군 피격 시 공격자의 출혈 횟수가 4 증가하고 피격된 아군은 공격 레벨 증가 3 얻음 (스킬당 1회)\n\n중지 소속 인격이 사용하는 기본 스킬의 기본 위력 +1, 피해량 +(30/코인 수)%\n- 턴 시작 시 중지 소속 인격이 3인 이상이면, 대신 기본 위력 +1, 피해량 +(60/코인 수)%\n- 5인 이상이면, 대신 기본 위력 +2, 피해량 +(90/코인 수)%\n\n타격 속성 스킬로 공격 적중 시, 해당 아군이 입힌 피해량의 10%만큼 체력 회복\n\n반격 스킬 적중 시 정신력 5 회복 (인격별 턴당 2회)\n\n전투 시작 시 반격 스킬을 장착한 아군이 이번 턴에 반격 스킬을 사용하지 못했으면, 턴 종료 시 다음 턴에 더하기 코인 강화 1, 빼기 코인 약화 1 얻음"
+    },
+    {
+      "id": "shadowlurking",
+      "name": "암약",
+      "en": "Shadowlurking",
+      "ko": true,
+      "img": "gifts/shadowlurking.webp",
+      "tier": "IV",
+      "cost": 404,
+      "keyword": "rupture",
+      "categories": [
+        "themed"
+      ],
+      "source": "Fuse E.G.O Gifts: Heishou Bolus - Mao, Harestride, Shadow Bamboo Hat",
+      "desc": "흑수 - 묘 소속 인격이 스테이지에 첫 등장 시 3턴동안 속도 최솟값이 10으로 유지됨 (속도 최솟값이 10 이상이면, 이 효과는 발동하지 않음)\n\n자신의 각력【묘】 수치 1당, 기본 스킬의 합 위력 +1, 피해량 +10%\n\n주살【신속】 부여 시 주살【신속】이 없는 적 2명에게 추가 부여함 (턴당 1회, 집중 전투에서는 부위로 판정)\n\n자신의 속도가 대상보다 빠를 때, 스킬로 부여하는 파열 혹은 파열 횟수를 대상에게 (속도 차 / 3)만큼 추가 부여 (최대 3)\n\n턴 종료시 흑수 - 묘 소속이면, 다음 턴에 신속 2 얻음\n자신의 속도가 대상보다 빠르거나 일방 공격을 할 경우, (속도 차 / 3)만큼 참격 피해량 +10% (최대 30%)\n자신의 속도가 대상보다 빠르면, (속도 차 / 3)당 받는 피해량 -10% (최대 30%)"
     },
     {
       "id": "blackiron-barding",
@@ -5776,349 +5641,79 @@
       "desc": "[편성 6번 인격 전용 효과]\n\n파열 위력 또는 파열 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)을 사용하여 합 승리 시, 체력 20 회복하고 다음 턴에 공격 레벨 증가 3, 방어 레벨 증가 3 얻음 (턴 당 최대 1회)\n- 가주 후보 소속이면 추가 효과로 자신을 포함한 모든 아군에게 다음 턴에 신속 1, 보호 1, 공격 레벨 증가 3 부여"
     },
     {
-      "id": "bloody-flesh-fleshy-blood",
-      "name": "피로 된 살점, 살점으로 된 피",
-      "en": "Bloody Flesh, Fleshy Blood",
-      "ko": true,
-      "img": "gifts/bloody-flesh-fleshy-blood.webp",
+      "id": "dragon-motif-playing-tiles",
+      "name": "Dragon-Motif Playing Tiles",
+      "en": "Dragon-Motif Playing Tiles",
+      "ko": false,
+      "img": "gifts/dragon-motif-playing-tiles.webp",
       "tier": "III",
-      "cost": 252,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "Murder on the WARP Express BokGak",
-      "desc": "혈찬을 소모하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외. 편성 인원 포함)\n\n웨이브 첫 턴 시작 시, 혈찬을 (편성된 수 x 20)만큼 생성하고, 모든 대상에게 출혈, 출혈 횟수를 3만큼 부여 (웨이브 첫 턴당 혈찬 생산량 최대 100)\n\n아군이 받는 출혈 피해량이 (편성된 수 x 10)% 감소 (출혈 최소 피해량 1. 최대 40%)\n- 감소된 피해량은 혈찬의 저장량에 영향을 주지 않음\n\n적이 받는 출혈 피해량이 (편성된 수 x 5)% 증가 (최대 20%)"
-    },
-    {
-      "id": "hardblood-glaive",
-      "name": "경혈식 글레이브",
-      "en": "Hardblood Glaive",
-      "ko": true,
-      "img": "gifts/hardblood-glaive.webp",
-      "tier": "III",
-      "cost": 248,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "Murder on the WARP Express BokGak",
-      "desc": "혈찬을 소모하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외. 편성 인원 포함)\n\n스테이지 시작 시, 모든 아군이 주조된 경혈을 (편성된 수 - 2)만큼 얻음 (최대 3)"
-    },
-    {
-      "id": "w-corp-standard-issue-cap",
-      "name": "W사 보급 모자",
-      "en": "W Corp. Standard Issue Cap",
-      "ko": true,
-      "img": "gifts/w-corp-standard-issue-cap.webp",
-      "tier": "II",
-      "cost": 204,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Murder on the WARP Express BokGak",
-      "desc": "충전 횟수 또는 특수 충전을 획득하는 스킬 사용 종료 시, 획득한 수치만큼 비상용 역장 배터리 얻음 (인격당 최대 7)"
-    },
-    {
-      "id": "discarded-dimensional-gauntlet",
-      "name": "남겨진 차원 건틀릿",
-      "en": "Discarded Dimensional Gauntlet",
-      "ko": true,
-      "img": "gifts/discarded-dimensional-gauntlet.webp",
-      "tier": "III",
-      "cost": 252,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Murder on the WARP Express BokGak",
-      "desc": "충전 횟수 또는 특수 충전을 소모하는 스킬로 적에게 피해를 입히면, 이번 턴 동안 해당 적의 물리 내성 중 가장 낮은 값 +0.1 (턴당 1회)"
-    },
-    {
-      "id": "cleanup-agent-gear-set-c",
-      "name": "C형 정리 요원 장비 세트",
-      "en": "Cleanup Agent Gear Set C",
-      "ko": true,
-      "img": "gifts/cleanup-agent-gear-set-c.webp",
-      "tier": "IV",
-      "cost": 402,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: W Corp. Standard Issue Cap, E-Type Dimensional Dagger and Portable Barrier Battery",
-      "desc": "충전 횟수 또는 특수 충전을 획득하는 스킬 사용 종료 시, 획득한 수치만큼 비상용 역장 배터리 얻음 (인격당 최대 7)\n\n충전 횟수 또는 특수 충전을 소모하는 스킬의 피해량 +(충전 횟수 또는 특수 충전을 획득하거나 소모하는 스킬을 보유한 인격이 편성된 수)% (편성 인원 포함)\n\n충전 횟수 또는 특수 충전을 획득하거나 소모하는 스킬 1의 합 위력 +3, 피해량 +15%\n- 해당 스킬 사용 시, 충전 횟수 4, 충전 역장 1 얻음 (인격당 턴당 1회)\n\nW사 소속 인격이면, 아래의 효과 적용\n- 스킬(E.G.O 스킬 포함)로 적에게 피해를 입혔다면, 체력 회복 감소 2 부여 (중첩 불가)\n- 전투 중 스킬의 직접적인 피해를 제외한 효과에 의해 체력 피해를 입었다면, 충전 역장 5 얻음 (인격당 턴당 1회)\n- 스킬 2의 합 위력 +3, 피해량 +15%\n- 턴 시작 시, 이번 턴 동안 스킬 3의 피해량 +(전투에 참여한 W사 소속 인격 수 x 6.25)%\n- 턴 시작 시, W사 2등급 직원에게 더하기 코인 강화 1 부여\n- 턴 시작 시, 부하를 (전투에 참여한 W사 소속 인격 수/3)만큼 얻음 (최대 2. 소수점 내림)\n편성 순서가 가장 빠른 자신의 기본 스킬로 차원 균열을 부여하는 인격 중 W사 소속이 아닌 인격 1인을 W사 소속으로 취급함"
-    },
-    {
-      "id": "entangled-fate",
-      "name": "인연 얽힘",
-      "en": "Entangled Fate",
-      "ko": true,
-      "img": "gifts/entangled-fate.webp",
-      "tier": "IV",
-      "cost": 396,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Unbound Wrath Tangling Lust Inert Sloth Excessive Gluttony Sunk Gloom Tyrannical Pride Pitiful Envy",
-      "desc": "전투 시작 시 완전 공명이 7 이상이면, 모든 아군이 이번 턴 동안 최종 위력 +5 (전투당 1회)"
-    },
-    {
-      "id": "for-you-who-love-the-city",
-      "name": "도시를 사랑하는 당신을 위한",
-      "en": "For You Who Love the City",
-      "ko": true,
-      "img": "gifts/for-you-who-love-the-city.webp",
-      "tier": "IV",
-      "cost": 400,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Vain Pride Bridle of Infinity",
-      "desc": "피격된 아군의 체력이 30% 미만이면, 다음 턴에 해당 아군이 최대 체력의 80% 만큼 체력을 회복하고, 나머지 아군이 최대 체력의 40% 만큼 체력을 회복 (전투당 1회)\n- 최대 체력 이상의 초과 회복량은 보호막으로 부여\n- 해당 효과로 체력을 50 이상 회복 했으면, 공격 레벨 증가 3, 방어 레벨 감소 3 얻음"
-    },
-    {
-      "id": "raincloud",
-      "name": "먹장구름",
-      "en": "Raincloud",
-      "ko": true,
-      "img": "gifts/raincloud.webp",
-      "tier": "IV",
-      "cost": 404,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "Sunk Gloom Sinking Deluge",
-      "desc": "턴 시작시, 적 전체의 침잠 위력과 침잠 횟수의 합이 30 이상이면, 아래 효과 적용\n\n- 침잠 위력, 횟수를 부여하는 스킬의 최종 위력 +1 (특수 침잠 포함, E.G.O 스킬 제외)\n\n- 침잠 위력 또는 침잠 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 6인 이상이면, 추가로 침잠 위력, 횟수를 부여하는 스킬의 피해량 +20% (특수 침잠 포함, E.G.O 스킬 제외, 대기 인원 포함)\n · 공격 대상이 정신력이 -45이면, 추가 피해량 +10%\n\n- 침잠 위력 또는 침잠 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 10인 이상이면, 추가로 침잠 위력, 횟수를 부여하는 더하기 코인 스킬의 코인 위력 +1 (특수 침잠 포함, E.G.O 스킬 제외, 대기 인원 포함)\n · 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)"
-    },
-    {
-      "id": "searing-brass",
-      "name": "달궈진 놋쇠",
-      "en": "Searing Brass",
-      "ko": true,
-      "img": "gifts/searing-brass.webp",
-      "tier": "IV",
-      "cost": 403,
-      "keyword": "burn",
-      "categories": [
-        "themed"
-      ],
-      "source": "Unbound Wrath Season of the Flame",
-      "desc": "화상 위력 최댓값 +11\n\n전투 중 가장 처음으로 부여하는 화상 위력 부여 값 3배로 증가 (전투당 1회)\n\n적이 화상 피해를 입을 때, 화상 위력만큼 분노 피해\n\n화상 위력, 화상 횟수 또는 특수 화상을 부여하는 스킬의 피해량 +20%"
-    },
-    {
-      "id": "staticky-two-way-radio",
-      "name": "노이즈 섞인 무전기",
-      "en": "Staticky Two-way Radio",
-      "ko": true,
-      "img": "gifts/staticky-two-way-radio.webp",
-      "tier": "III",
-      "cost": 251,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "탄환을 얻거나 소모하는 스킬 사용 시 다음 턴에 신속 1, 공격 레벨 증가 2 얻음 (인격별로 턴당 1회)\n- 침잠 위력, 침잠 횟수 또는 특수 침잠을 부여하는 스킬이면, 가하는 피해량 +(20/코인 수)%"
-    },
-    {
-      "id": "beak-shaped-necklace",
-      "name": "부리 모양 목걸이",
-      "en": "Beak-shaped Necklace",
-      "ko": true,
-      "img": "gifts/beak-shaped-necklace.webp",
-      "tier": "III",
-      "cost": 249,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "탄환을 얻거나 소모하는 스킬 사용 시 다음 턴에 신속 1, 공격 위력 증가 1 얻음 (인격별로 턴당 1회) \n- 출혈 위력, 출혈 횟수 또는 특수 출혈을 부여하는 스킬이면, 가하는 피해량 +(20/코인 수)%"
-    },
-    {
-      "id": "desperado",
-      "name": "데스페라도",
-      "en": "Desperado",
-      "ko": true,
-      "img": "gifts/desperado.webp",
-      "tier": "IV",
-      "cost": 400,
-      "keyword": "pierce",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Staticky Two-way Radio, Beak-shaped Necklace, Torn Bandolier",
-      "desc": "탄환을 얻거나 소모하는 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외, 편성 인원 포함)\n\n- 2인 이상\n탄환을 얻거나 소모하는 스킬 사용 시 다음 턴에 신속 2, 공격 레벨 증가 4 얻음 (인격별로 턴당 1회)\n\n- 5인 이상\n탄환을 얻거나 소모하는 인격이 사용하는 스킬의 합 위력 +1, 피해량 +10%\n탄환을 얻거나 소모하는 스킬의 피해량 +(100/코인 수)%\n탄환을 전부 소모했으면, 다음 턴 시작 시 탄환 4 얻음 (인격 별로 전투 당 1회)\n\n- 8인 이상\n턴 시작 시 탄환을 얻거나 소모하는 인격에게 데스페라도 1 부여\n• 이전 턴에 탄환을 소모하지 않았으면, 데스페라도 1 추가 부여\n전투 종료 시 무작위 적 1명에게 (아군이 보유한 모든 데스페라도의 합 x 3)만큼 관통 피해를 입힘 (최대 30)\n• 이후, 이 효과를 (편성된 수 - 1)만큼 반복함"
-    },
-    {
-      "id": "harmonics",
-      "name": "하모닉스",
-      "en": "Harmonics",
-      "ko": true,
-      "img": "gifts/harmonics.webp",
-      "tier": "III",
-      "cost": 196,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "이번 턴에 아군 또는 적 사망 시 모든 캐릭터가 다음 턴에 취약 1 얻음 (웨이브당 1회)\n- 효과를 발동한 다음 턴에 아군이 합 승리 시 모든 아군의 취약 1 감소하고 모든 적에게 출혈 4 부여, 출혈 횟수 2 증가 (턴당 1회)"
-    },
-    {
-      "id": "walking-bass",
-      "name": "워킹 베이스",
-      "en": "Walking Bass",
-      "ko": true,
-      "img": "gifts/walking-bass.webp",
-      "tier": "II",
-      "cost": 200,
-      "keyword": "bleed",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "[편성 3번 인격 전용 효과]\n\n턴 시작 시 텐션 업 1 얻음\n\n공격 적중 시, 25% 확률로 자신과 무작위 아군 1명에게 텐션 업 1 부여\n- 출혈 또는 화상 위력, 횟수 부여하는 스킬(특수 키워드 포함)이면, 부여 확률이 50%로 변경"
-    },
-    {
-      "id": "pink-petals",
-      "name": "분홍 꽃잎",
-      "en": "Pink Petals",
-      "ko": true,
-      "img": "gifts/pink-petals.webp",
-      "tier": "III",
-      "cost": 250,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "아군이 침잠 위력, 침잠 횟수 또는 특수 침잠을 부여하는 스킬로 적에게 공격 적중 시, 분홍 꽃잎 1 부여\n- 적의 침잠 위력 5당, 분홍 꽃잎 1 추가 부여 (최대 4)"
-    },
-    {
-      "id": "pink-bouquet",
-      "name": "분홍빛 꽃잎다발",
-      "en": "Pink Bouquet",
-      "ko": true,
-      "img": "gifts/pink-bouquet.webp",
-      "tier": "IV",
-      "cost": 400,
-      "keyword": "sinking",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Once, A Blessing, Reverberation, Pink Petals",
-      "desc": "관통 스킬을 사용하여 적에게 적중 시, 다음 턴에 신속 1, 관통 피해량 증가 1 얻음 (인격별 턴당 2회)\n- 해당 스킬로 적 처치 시, 다음 턴에 신속 1, 관통 피해량 증가 2 추가로 얻음 (인격별 턴당 1회)\n\n침잠 위력, 침잠 횟수 또는 특수 침잠을 부여하는 스킬로 적에게 공격 적중 시, 분홍 꽃잎 2 부여\n- 적의 침잠 위력 5당, 분홍 꽃잎 1 추가 부여 (최대 4)\n- 적의 분홍 꽃잎 수치가 10 이상이면, 공격 적중 시 진동 2 부여 (턴당 3회)\n\n턴 종료 시, 침잠과 진동 위력의 합 5 이상 보유한 적(환상체일 경우, 해당 부위)에게 다음 턴에 속박 2, 방어 레벨 감소 3 부여\n- 대상이 침잠과 진동 위력의 합이 10 이상이면, 효과가 강화되어 속박 2, 마비 1, 방어 레벨 감소 4 부여\n\n턴 종료 시 모든 적에게 분홍 꽃잎이 있을 경우, 다음 턴에 모든 아군이 공격 위력 증가 1 얻음"
-    },
-    {
-      "id": "royal-jelly-perfume",
-      "name": "로열 젤리 퍼퓸",
-      "en": "Royal Jelly Perfume",
-      "ko": true,
-      "img": "gifts/royal-jelly-perfume.webp",
-      "tier": "III",
-      "cost": 250,
-      "keyword": "burn",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "[편성 6번 인격 전용 효과]\n\n스테이지 시작 시 페로몬 얻음\n\n화상이 있는 적에게 받는 피해량 -15%\n\n턴 종료 시 자신에게 피해를 가장 많이 준 적 1명(집중 전투에서는 부위로 판정)에게 다음 턴에 페로몬 표식 부여\n- 적에게 피해를 받지 않았으면, 무작위 적 1명(집중 전투에서는 부위로 판정)에게 다음 턴에 페로몬 표식 부여"
-    },
-    {
-      "id": "still-warm-coffee",
-      "name": "아직 따뜻한 커피",
-      "en": "Still-warm Coffee",
-      "ko": true,
-      "img": "gifts/still-warm-coffee.webp",
-      "tier": "III",
-      "cost": 150,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "The Dusk of Amber",
-      "desc": "[편성 1번 인격 전용 효과]\n\n공격 스킬을 사용한 턴 종료 시 정신력 5 회복\n- 이후, 정신력이 최대고 해당 아군이 로보토미 소속 인격이면, 다음 턴에 더하기 코인 강화 1 얻음"
-    },
-    {
-      "id": "trial-extraction-a-b-s",
-      "name": "시험 추출 : 홍염살",
-      "en": "Trial Extraction A.B.S",
-      "ko": true,
-      "img": "gifts/trial-extraction-a-b-s.webp",
-      "tier": "III",
-      "cost": 246,
-      "keyword": "burn",
-      "categories": [
-        "themed"
-      ],
-      "source": "LCB Regular Check-Up BokGak",
-      "desc": "화상 위력, 화상 횟수 또는 특수 화상을 부여하는 공격 스킬의 피해량 +10%\n- 자신의 화상 횟수를 증가하는 스킬이면, 추가로 합 위력 +1\n- 자신의 잃은 체력 2%당, 추가로 피해량 +1% (최대 15%)"
-    },
-    {
-      "id": "trial-extraction-lantern",
-      "name": "시험 추출 : 초롱",
-      "en": "Trial Extraction Lantern",
-      "ko": true,
-      "img": "gifts/trial-extraction-lantern.webp",
-      "tier": "III",
-      "cost": 248,
+      "cost": 268,
       "keyword": "rupture",
       "categories": [
         "themed"
       ],
-      "source": "LCB Regular Check-Up BokGak",
-      "desc": "파열 위력 또는 파열 횟수를 부여하는 공격 스킬의 피해량 +10%\n- 자신의 잃은 체력이 20% 이상이면, 추가로 합 위력 +1\n- 자신의 모든 스킬 슬롯의 도발치의 합 1당, 공격 스킬의 피해량 +1% (최대 15%)"
+      "source": "Spring Cultivation BokGak",
+      "desc": ""
     },
     {
-      "id": "modified-extraction-aedd",
-      "name": "변형 추출 : AEDD",
-      "en": "Modified Extraction AEDD",
-      "ko": true,
-      "img": "gifts/modified-extraction-aedd.webp",
+      "id": "crimson-fan",
+      "name": "Crimson Fan",
+      "en": "Crimson Fan",
+      "ko": false,
+      "img": "gifts/crimson-fan.webp",
       "tier": "III",
-      "cost": 250,
-      "keyword": "charge",
+      "cost": 258,
+      "keyword": "rupture",
       "categories": [
         "themed"
       ],
-      "source": "LCB Regular Check-Up BokGak",
-      "desc": "이번 턴에 충전 횟수 또는 특수 충전을 초과해서 얻으면, 다음 턴에 초과한 수치 2당, 공격 레벨 증가 1 얻음 (인격별 턴당 최대 2)\n- 충전 횟수 또는 특수 충전을 획득하거나 소모하는 기본 스킬을 보유한 인격이면, 인격별 턴당 최대 6까지 얻을 수 있음\n- 자신에게 고전압 외피가 있으면, 추가로 충전 위력 1 얻음 (전투당 1회)"
+      "source": "Spring Cultivation BokGak",
+      "desc": ""
     },
     {
-      "id": "someone-s-dropped-employee-card",
-      "name": "누군가 놓쳐버린 사원증",
-      "en": "Someone's Dropped Employee Card",
-      "ko": true,
-      "img": "gifts/someone-s-dropped-employee-card.webp",
-      "tier": "IV",
-      "cost": 392,
-      "keyword": "",
+      "id": "black-faceguard",
+      "name": "Black Faceguard",
+      "en": "Black Faceguard",
+      "ko": false,
+      "img": "gifts/black-faceguard.webp",
+      "tier": "III",
+      "cost": 248,
+      "keyword": "tremor",
       "categories": [
         "themed"
       ],
-      "source": "LCB Regular Check-Up BokGak",
-      "desc": "림버스 컴퍼니 소속 인격이면, 아래 효과 적용\n- 턴 시작 시 합 위력 증가를 (전투에 참여한 림버스 컴퍼니 소속 인격 수 / 3)만큼 얻음 (최대 2, 소수점 버림)\n\nLCE 소속 인격이면, 아래 효과 적용\n- (전투에 참여한 E.G.O 장비를 입은 인격 수 X 10)%만큼 가하는 피해량 증가 (최대 30%)\n- 같은 소속 아군 사망 시 모든 종류의 E.G.O 자원을 1개씩 얻고, 이번 전투동안 턴 시작 시 더하기 코인 강화 1, 빼기 코인 강화 1 얻음 (전투당 인격별 최대 2회)"
+      "source": "Spring Cultivation BokGak",
+      "desc": ""
     },
     {
-      "id": "bongy-plush",
-      "name": "봉이 인형",
-      "en": "Bongy Plush",
-      "ko": true,
-      "img": "gifts/bongy-plush.webp",
-      "tier": "IV",
-      "cost": 600,
-      "keyword": "",
+      "id": "snakeskin-scarf",
+      "name": "Snakeskin Scarf",
+      "en": "Snakeskin Scarf",
+      "ko": false,
+      "img": "gifts/snakeskin-scarf.webp",
+      "tier": "III",
+      "cost": 248,
+      "keyword": "poise",
       "categories": [
         "themed"
       ],
-      "source": "The B.E.",
-      "desc": "층 클리어 시 보유한 코스트가 1.5배씩 늘어남\n\n- 보유한 기프트 개수 1개당, 피해량 0.5% 증가 (현재 {0}%. 최대 100%)\n- 보유한 기프트 개수 20개당, 턴 시작 시 공격 위력 증가 1 얻음 (현재 {1} 얻음. 최대 10)"
+      "source": "Spring Cultivation BokGak",
+      "desc": ""
+    },
+    {
+      "id": "bottle-of-clear-wine",
+      "name": "Bottle of Clear Wine",
+      "en": "Bottle of Clear Wine",
+      "ko": false,
+      "img": "gifts/bottle-of-clear-wine.webp",
+      "tier": "III",
+      "cost": 248,
+      "keyword": "poise",
+      "categories": [
+        "themed"
+      ],
+      "source": "Spring Cultivation BokGak",
+      "desc": ""
     },
     {
       "id": "unoccupied-birdcage",
@@ -6241,66 +5836,6 @@
       "desc": "턴 시작시, 약지 소속 인격이 2인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n약지 야수파 소속 인격의 기본 스킬 적중시 대상에게 타격 내성 약화 1 부여 (스킬당 1회, 턴당 2회)\n\n약지 소속 인격이 가하는 피해량 +20%\n\n턴 시작시 모든 적들의 출혈 위력의 합이 99 이상이면, 약지 야수파 소속 인격이 야성미 1 얻음"
     },
     {
-      "id": "boombox-of-dramatic-entrances",
-      "name": "등장 전용 붐박스",
-      "en": "Boombox of Dramatic Entrances",
-      "ko": true,
-      "img": "gifts/boombox-of-dramatic-entrances.webp",
-      "tier": "II",
-      "cost": 204,
-      "keyword": "blunt",
-      "categories": [
-        "themed"
-      ],
-      "source": "Nocturnal Sweeping BokGak",
-      "desc": "타격 속성 스킬로 공격 적중 시, 해당 아군이 입힌 피해량의 5%만큼 체력 회복\n\n반격 스킬 적중 시 정신력 5 회복 (인격별 턴당 2회)"
-    },
-    {
-      "id": "enter-the-b-b",
-      "name": "작. 형. 등장",
-      "en": "ENTER The B.B.",
-      "ko": true,
-      "img": "gifts/enter-the-b-b.webp",
-      "tier": "IV",
-      "cost": 397,
-      "keyword": "blunt",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Respite, Sanguine Fragrance Descends, Boombox of Dramatic Entrances",
-      "desc": "아군 피격 시 공격자의 출혈 횟수가 4 증가하고 피격된 아군은 공격 레벨 증가 3 얻음 (스킬당 1회)\n\n중지 소속 인격이 사용하는 기본 스킬의 기본 위력 +1, 피해량 +(30/코인 수)%\n- 턴 시작 시 중지 소속 인격이 3인 이상이면, 대신 기본 위력 +1, 피해량 +(60/코인 수)%\n- 5인 이상이면, 대신 기본 위력 +2, 피해량 +(90/코인 수)%\n\n타격 속성 스킬로 공격 적중 시, 해당 아군이 입힌 피해량의 10%만큼 체력 회복\n\n반격 스킬 적중 시 정신력 5 회복 (인격별 턴당 2회)\n\n전투 시작 시 반격 스킬을 장착한 아군이 이번 턴에 반격 스킬을 사용하지 못했으면, 턴 종료 시 다음 턴에 더하기 코인 강화 1, 빼기 코인 약화 1 얻음"
-    },
-    {
-      "id": "heishou-bolus-mao",
-      "name": "흑수환 - 묘",
-      "en": "Heishou Bolus - Mao",
-      "ko": true,
-      "img": "gifts/heishou-bolus-mao.webp",
-      "tier": "II",
-      "cost": 201,
-      "keyword": "rupture",
-      "categories": [
-        "themed"
-      ],
-      "source": "Nocturnal Sweeping BokGak",
-      "desc": "흑수 - 묘 소속 인격이 스테이지에 첫 등장 시 1턴동안 속도 최솟값이 10으로 유지됨 (속도 최솟값이 10 이상이면, 이 효과는 발동하지 않음)\n\n자신에게 각력【묘】가 있으면, 기본 스킬의 합 위력 +1, 피해량 +10%"
-    },
-    {
-      "id": "shadowlurking",
-      "name": "암약",
-      "en": "Shadowlurking",
-      "ko": true,
-      "img": "gifts/shadowlurking.webp",
-      "tier": "IV",
-      "cost": 404,
-      "keyword": "rupture",
-      "categories": [
-        "themed"
-      ],
-      "source": "Fuse E.G.O Gifts: Heishou Bolus - Mao, Harestride, Shadow Bamboo Hat",
-      "desc": "흑수 - 묘 소속 인격이 스테이지에 첫 등장 시 3턴동안 속도 최솟값이 10으로 유지됨 (속도 최솟값이 10 이상이면, 이 효과는 발동하지 않음)\n\n자신의 각력【묘】 수치 1당, 기본 스킬의 합 위력 +1, 피해량 +10%\n\n주살【신속】 부여 시 주살【신속】이 없는 적 2명에게 추가 부여함 (턴당 1회, 집중 전투에서는 부위로 판정)\n\n자신의 속도가 대상보다 빠를 때, 스킬로 부여하는 파열 혹은 파열 횟수를 대상에게 (속도 차 / 3)만큼 추가 부여 (최대 3)\n\n턴 종료시 흑수 - 묘 소속이면, 다음 턴에 신속 2 얻음\n자신의 속도가 대상보다 빠르거나 일방 공격을 할 경우, (속도 차 / 3)만큼 참격 피해량 +10% (최대 30%)\n자신의 속도가 대상보다 빠르면, (속도 차 / 3)당 받는 피해량 -10% (최대 30%)"
-    },
-    {
       "id": "ohra-bond",
       "name": "오랏줄",
       "en": "Ohra Bond",
@@ -6406,154 +5941,439 @@
       "desc": "적의 참격 내성이 1.5 이하인 경우, 참격 내성 +0.3\n참격 스킬 공격 레벨 +2\n참격 내성이 약점(내성 1.0 초과, 흐트러짐 제외)인 적 공격 시, 참격 피해량 +(5+대상의 참격 내성 x10)% (최대 25%).\n\n호흡 1당, 참격 스킬의 피해량 +1.5% (최대 30%)\n\n검계 소속 인격을 제외한 편성 순서가 가장 빠른 S사 소속 인격 1인을 검계 소속으로 취급하고, 매 턴 본국검 - 격법 전수 부여\n\n턴 시작시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함)\n- 전투 시작 시 분노, 오만 스킬을 장착한 검계 소속 아군 인격에게 본국검 - 격법 전수 1 부여"
     },
     {
-      "id": "wing-shaped-waxen-candle",
-      "name": "날개 모양 양초",
-      "en": "Wing-shaped Waxen Candle",
+      "id": "filial-love",
+      "name": "치사랑",
+      "en": "Filial Love",
       "ko": true,
-      "img": "gifts/wing-shaped-waxen-candle.webp",
+      "img": "gifts/filial-love.webp",
+      "tier": "II",
+      "cost": 203,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "기본 공격 스킬 효과로 출혈 위력 또는 특수 출혈을 적에게 부여할 때마다 대상의 출혈 횟수 2 증가 (모든 인격 합하여 턴 당 3회 발동)\n\n대상의 출혈 횟수당 피해량 +1% (최대 20%)"
+    },
+    {
+      "id": "misaligned-transistor",
+      "name": "어긋난 트랜지스터",
+      "en": "Misaligned Transistor",
+      "ko": true,
+      "img": "gifts/misaligned-transistor.webp",
+      "tier": "II",
+      "cost": 207,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "기본 공격 스킬에서 소모하는 충전 횟수 또는 특수 충전의 절반만큼 추가 소모\n기본 공격 스킬에서 소모한 충전 횟수 또는 특수 충전당 피해량 +2% (최대 20%)"
+    },
+    {
+      "id": "mental-corruption-boosting-gas",
+      "name": "정신 오염 가속 가스",
+      "en": "Mental Corruption Boosting Gas",
+      "ko": true,
+      "img": "gifts/mental-corruption-boosting-gas.webp",
+      "tier": "II",
+      "cost": 192,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "침잠 위력, 침잠 횟수 또는 특수 침잠를 부여하는 공격 스킬로 합을 진행한 후 공격 피해를 입힐 경우, 적중시 진행한 합 횟수만큼 침잠 위력 부여 (최대 부여량 3, 턴 당 3회 발동)"
+    },
+    {
+      "id": "leaked-enkephalin",
+      "name": "흘러내린 엔케팔린",
+      "en": "Leaked Enkephalin",
+      "ko": true,
+      "img": "gifts/leaked-enkephalin.webp",
+      "tier": "II",
+      "cost": 195,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "적의 침잠 횟수 감소 또는 소모 시 (대상의 침잠 위력)% 확률로 감소 또는 소모 직전 침잠 횟수 1 증가 (턴 당 3회 발동, 최대 100%)\n- (최대 공명 수 x 2)%만큼 기본 확률 증가 (최대 12%)\n- 해당 최대 공명이 우울 또는 질투 공명이면 부여하는 침잠 횟수 +1"
+    },
+    {
+      "id": "hardship",
+      "name": "고초",
+      "en": "Hardship",
+      "ko": true,
+      "img": "gifts/hardship.webp",
+      "tier": "III",
+      "cost": 267,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "합 승리시, 진행한 합 횟수만큼 정신력 회복 (최대 3)\n정신력이 45이상에서 회복한다면, 합 횟수의 절반만큼 다음 턴에 공격 레벨 증가 얻음 (최대 3)"
+    },
+    {
+      "id": "crown-of-thorns",
+      "name": "가시나무 관",
+      "en": "Crown of Thorns",
+      "ko": true,
+      "img": "gifts/crown-of-thorns.webp",
+      "tier": "III",
+      "cost": 270,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "턴 시작 시 정신력이 가장 낮은 아군 1명의 정신력 8 회복 (패닉 상태, E.G.O 침식 상태 제외)\n해당 캐릭터의 정신력이 최대였으면, 이번 턴동안 합 위력 +1\n이번 턴동안 해당 캐릭터의 정신력 회복 효율 +1, 정신력 감소 효율 -1"
+    },
+    {
+      "id": "rest",
+      "name": "안식",
+      "en": "Rest",
+      "ko": true,
+      "img": "gifts/rest.webp",
+      "tier": "III",
+      "cost": 250,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Noon of Violet",
+      "desc": "기본 공격 스킬에서 자신의 정신력이 감소할 때, 소모량 1 감소\n대상에게 침잠이 있을 경우, 이 공격 스킬에서 코인 앞면이 나온 수에 따라 피해량 +2%씩 증가 (최대 16%)"
+    },
+    {
+      "id": "implicit-contract-renewal",
+      "name": "묵시적 계약 갱신",
+      "en": "Implicit Contract Renewal",
+      "ko": true,
+      "img": "gifts/implicit-contract-renewal.webp",
+      "tier": "III",
+      "cost": 255,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Full-Stopped by a Bullet",
+      "desc": "생존한 의뢰 대상이 없을 경우, 아군이 처음 공격하는 적에게 의뢰 대상 효과를 부여함. (턴 당 1회)"
+    },
+    {
+      "id": "darkflame-smoking-pipe",
+      "name": "흑염 파이프",
+      "en": "Darkflame Smoking Pipe",
+      "ko": true,
+      "img": "gifts/darkflame-smoking-pipe.webp",
+      "tier": "III",
+      "cost": 252,
+      "keyword": "pierce",
+      "categories": [
+        "themed"
+      ],
+      "source": "Full-Stopped by a Bullet",
+      "desc": "[1번 편성 전용 효과]\n\n매 턴마다 공격 위력 증가 2, 취약 1 얻음\n\n메인 공격 대상의 방어 레벨이 감소한 상태면, 공격 전에 호흡 5 얻음\n\n오만 관통 스킬의 피해량 +(50/코인 수)%. (E.G.O 포함)"
+    },
+    {
+      "id": "equalizer",
+      "name": "평등",
+      "en": "Equalizer",
+      "ko": true,
+      "img": "gifts/equalizer.webp",
+      "tier": "III",
+      "cost": 255,
+      "keyword": "pierce",
+      "categories": [
+        "themed"
+      ],
+      "source": "Full-Stopped by a Bullet",
+      "desc": "적의 관통 내성이 1.5 이하인 경우, 관통 내성 +0.3"
+    },
+    {
+      "id": "swift-command",
+      "name": "신속한 지휘",
+      "en": "Swift Command",
+      "ko": true,
+      "img": "gifts/swift-command.webp",
+      "tier": "II",
+      "cost": 249,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Full-Stopped by a Bullet",
+      "desc": "턴 종료시 이번 턴에 퇴각한 아군이 있으면, 다음 턴 시작시 속도가 가장 빠른 아군 1명이 공격 위력 증가 2, 피해량 증가 1 얻음\n\n전투 시작시 이번 턴에 대기해제된 아군이 있으면, 대기해제된 아군이 공격 위력 증가 2, 수비 위력 증가 2 얻음"
+    },
+    {
+      "id": "gear-shrapnel",
+      "name": "톱니 파편",
+      "en": "Gear Shrapnel",
+      "ko": true,
+      "img": "gifts/gear-shrapnel.webp",
+      "tier": "II",
+      "cost": 207,
+      "keyword": "poise",
+      "categories": [
+        "themed"
+      ],
+      "source": "Full-Stopped by a Bullet",
+      "desc": "턴 시작시 자신에게 호흡이 있으면, 방어 레벨 증가 2, 수비 위력 증가 1 얻음\n\n호흡이 있으면 처음으로 적중하는 코인의 피해량 +10%\n\n해당 코인이 크리티컬 적중시, 크리티컬 피해량 +20%"
+    },
+    {
+      "id": "cqc-manual",
+      "name": "근접 전술 교본",
+      "en": "CQC Manual",
+      "ko": true,
+      "img": "gifts/cqc-manual.webp",
+      "tier": "III",
+      "cost": 251,
+      "keyword": "poise",
+      "categories": [
+        "themed"
+      ],
+      "source": "Full-Stopped by a Bullet",
+      "desc": "탄환을 소모할 수 있는 스킬에서 소모하지 않을 경우, 이번 턴과 다음 턴에 공격 위력 증가 1 얻음 (턴 당 1회)\n\n탄환을 얻으면, 이번 턴과 다음 턴에 사용하는 스킬 3의 피해량 +50%\n\n탄환을 소모하는 스킬 사용 시, 호흡 3 호흡 횟수 1 얻음"
+    },
+    {
+      "id": "ashen-constellation-s-blessing",
+      "name": "잿빛 별자리의 가호",
+      "en": "Ashen Constellation's Blessing",
+      "ko": true,
+      "img": "gifts/ashen-constellation-s-blessing.webp",
+      "tier": "III",
+      "cost": 261,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "[편성 1번 인격 전용 효과]\n\n스테이지 시작 시 가호 얻음"
+    },
+    {
+      "id": "the-unchosen",
+      "name": "선택 받지 못한 자",
+      "en": "The Unchosen",
+      "ko": true,
+      "img": "gifts/the-unchosen.webp",
+      "tier": "II",
+      "cost": 197,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "아군이 피격당할 때마다, 공격자에게 침잠 3 부여\n\n아군 사망 시, 모든 아군이 다음 턴에 공격 위력 증가 2 얻음 (턴 당 1회)"
+    },
+    {
+      "id": "sword-sharpened-with-tears",
+      "name": "눈물로 벼려낸 검",
+      "en": "Sword Sharpened with Tears",
+      "ko": true,
+      "img": "gifts/sword-sharpened-with-tears.webp",
+      "tier": "III",
+      "cost": 254,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "아군의 스킬 적중 시, 대상의 정신력이 -20 이하면, 대상의 침잠 위력만큼 우울 피해 (스킬 당 1회)\n\n- 관통 스킬이었으면, 대상의 (침잠 횟수 / 2)만큼 추가 고정 피해 (스킬 당 1회)"
+    },
+    {
+      "id": "magical-girl-s-lovely-gift",
+      "name": "마법소녀의 애정 어린 선물",
+      "en": "Magical Girl's Lovely Gift",
+      "ko": true,
+      "img": "gifts/magical-girl-s-lovely-gift.webp",
+      "tier": "II",
+      "cost": 201,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "아군의 충전 횟수 또는 특수 충전을 얻거나 소모하는 스킬 적중시마다, 무작위 아군의 체력 또는 정신력이 무작위로 3 회복됨 (코인 당 1회. 체력 또는 정신력이 최대인 아군 제외)\n\n아군이 패닉 또는 E.G.O 침식 상태에서 회복할 때, 정신력 20 회복"
+    },
+    {
+      "id": "spent-use-forming-hate",
+      "name": "다한 쓸모, 맺힌 증오",
+      "en": "Spent Use, Forming Hate",
+      "ko": true,
+      "img": "gifts/spent-use-forming-hate.webp",
+      "tier": "III",
+      "cost": 247,
+      "keyword": "charge",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "공격 스킬로 충전 횟수를 소모하면, 다음 턴에 (소모한 충전 횟수 / 2) 만큼 공격 레벨 증가 얻음 (턴 당 최대 10. 특수 충전을 포함)\n\n턴 종료 시 이번 턴에 아군의 정신력이 감소했다면, 해당 아군이 다음 턴에 공격 위력 증가 1, 취약 1 얻음"
+    },
+    {
+      "id": "trauma-shield",
+      "name": "트라우마 방지장",
+      "en": "Trauma Shield",
+      "ko": true,
+      "img": "gifts/trauma-shield.webp",
+      "tier": "II",
+      "cost": 205,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "스테이지 시작 시, 모든 아군이 트라우마 방지장 2 얻음"
+    },
+    {
+      "id": "value-disposal",
+      "name": "가치처분",
+      "en": "Value Disposal",
+      "ko": true,
+      "img": "gifts/value-disposal.webp",
+      "tier": "II",
+      "cost": 203,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Hatred and Despair",
+      "desc": "전투 중 아군 사망 시, 모든 E.G.O 자원을 2개씩 얻음\n\n전투 시작 시 이번 턴에 대기해제된 아군이 있으면, 정신력이 가장 낮은 아군 2명의 정신력 10 회복 (턴 당 1회. 패닉 / E.G.O 침식 상태 제외)"
+    },
+    {
+      "id": "staticky-two-way-radio",
+      "name": "노이즈 섞인 무전기",
+      "en": "Staticky Two-way Radio",
+      "ko": true,
+      "img": "gifts/staticky-two-way-radio.webp",
+      "tier": "III",
+      "cost": 251,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Dusk of Amber",
+      "desc": "탄환을 얻거나 소모하는 스킬 사용 시 다음 턴에 신속 1, 공격 레벨 증가 2 얻음 (인격별로 턴당 1회)\n- 침잠 위력, 침잠 횟수 또는 특수 침잠을 부여하는 스킬이면, 가하는 피해량 +(20/코인 수)%"
+    },
+    {
+      "id": "beak-shaped-necklace",
+      "name": "부리 모양 목걸이",
+      "en": "Beak-shaped Necklace",
+      "ko": true,
+      "img": "gifts/beak-shaped-necklace.webp",
+      "tier": "III",
+      "cost": 249,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Dusk of Amber",
+      "desc": "탄환을 얻거나 소모하는 스킬 사용 시 다음 턴에 신속 1, 공격 위력 증가 1 얻음 (인격별로 턴당 1회) \n- 출혈 위력, 출혈 횟수 또는 특수 출혈을 부여하는 스킬이면, 가하는 피해량 +(20/코인 수)%"
+    },
+    {
+      "id": "harmonics",
+      "name": "하모닉스",
+      "en": "Harmonics",
+      "ko": true,
+      "img": "gifts/harmonics.webp",
+      "tier": "III",
+      "cost": 196,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Dusk of Amber",
+      "desc": "이번 턴에 아군 또는 적 사망 시 모든 캐릭터가 다음 턴에 취약 1 얻음 (웨이브당 1회)\n- 효과를 발동한 다음 턴에 아군이 합 승리 시 모든 아군의 취약 1 감소하고 모든 적에게 출혈 4 부여, 출혈 횟수 2 증가 (턴당 1회)"
+    },
+    {
+      "id": "walking-bass",
+      "name": "워킹 베이스",
+      "en": "Walking Bass",
+      "ko": true,
+      "img": "gifts/walking-bass.webp",
+      "tier": "II",
+      "cost": 200,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Dusk of Amber",
+      "desc": "[편성 3번 인격 전용 효과]\n\n턴 시작 시 텐션 업 1 얻음\n\n공격 적중 시, 25% 확률로 자신과 무작위 아군 1명에게 텐션 업 1 부여\n- 출혈 또는 화상 위력, 횟수 부여하는 스킬(특수 키워드 포함)이면, 부여 확률이 50%로 변경"
+    },
+    {
+      "id": "pink-petals",
+      "name": "분홍 꽃잎",
+      "en": "Pink Petals",
+      "ko": true,
+      "img": "gifts/pink-petals.webp",
+      "tier": "III",
+      "cost": 250,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Dusk of Amber",
+      "desc": "아군이 침잠 위력, 침잠 횟수 또는 특수 침잠을 부여하는 스킬로 적에게 공격 적중 시, 분홍 꽃잎 1 부여\n- 적의 침잠 위력 5당, 분홍 꽃잎 1 추가 부여 (최대 4)"
+    },
+    {
+      "id": "royal-jelly-perfume",
+      "name": "로열 젤리 퍼퓸",
+      "en": "Royal Jelly Perfume",
+      "ko": true,
+      "img": "gifts/royal-jelly-perfume.webp",
       "tier": "III",
       "cost": 250,
       "keyword": "burn",
       "categories": [
         "themed"
       ],
-      "source": "Unbound Wrath Season of the Flame",
-      "desc": "턴 시작시, 새벽 사무소 소속 인격이 3인 이상일 때 발동 (편성 인원을 기준으로 함)\n첫 턴이면, 모든 아군에게 새벽맞이 2 부여\n새벽 사무소 해결사 싱클레어가 전투 시작시 정신력을 10 회복하고, '불안정한 자아의 껍질' 패시브 효과로 불안정 E.G.O 밀랍날개 상태가 되는 정신력 조건이 25로 감소\n\n[새벽 사무소 소속 인격 전용 효과]\n기본 스킬의 공격 적중 시 대상에게 화상 2, 진동 2 부여 (스킬당 1회)\n새벽 사무소 소속 인격을 화상, 진동을 부여하는 인격으로 취급됨\n- 이 효과로 인해서 기본 스킬이 화상, 진동을 부여하는 스킬로 취급됨\n스테이지 시작시 새벽 사무소 해결사 파우스트 인격이 전투에 등장해 있으면, 전투 감각 1 부여"
+      "source": "The Dusk of Amber",
+      "desc": "[편성 6번 인격 전용 효과]\n\n스테이지 시작 시 페로몬 얻음\n\n화상이 있는 적에게 받는 피해량 -15%\n\n턴 종료 시 자신에게 피해를 가장 많이 준 적 1명(집중 전투에서는 부위로 판정)에게 다음 턴에 페로몬 표식 부여\n- 적에게 피해를 받지 않았으면, 무작위 적 1명(집중 전투에서는 부위로 판정)에게 다음 턴에 페로몬 표식 부여"
     },
     {
-      "id": "tributary-cigar",
-      "name": "상납된 시가",
-      "en": "Tributary Cigar",
+      "id": "still-warm-coffee",
+      "name": "아직 따뜻한 커피",
+      "en": "Still-warm Coffee",
       "ko": true,
-      "img": "gifts/tributary-cigar.webp",
+      "img": "gifts/still-warm-coffee.webp",
+      "tier": "III",
+      "cost": 150,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "The Dusk of Amber",
+      "desc": "[편성 1번 인격 전용 효과]\n\n공격 스킬을 사용한 턴 종료 시 정신력 5 회복\n- 이후, 정신력이 최대고 해당 아군이 로보토미 소속 인격이면, 다음 턴에 더하기 코인 강화 1 얻음"
+    },
+    {
+      "id": "pink-bouquet",
+      "name": "분홍빛 꽃잎다발",
+      "en": "Pink Bouquet",
+      "ko": true,
+      "img": "gifts/pink-bouquet.webp",
       "tier": "IV",
-      "cost": 390,
-      "keyword": "tremor",
+      "cost": 400,
+      "keyword": "sinking",
       "categories": [
         "themed"
       ],
-      "source": "Textbook",
-      "desc": "턴 시작시, 엄지 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함)\n엄지 소속 인격이 턴 시작 시 더하기 코인 강화 1, 피해량 증가 2 얻음\n엄지 소속 인격 1명당 엄지 소속 인격이 공격 레벨 증가 1 얻음 (최대 4)\n대상이 보유한 진동 - 작열 1당 피해량 +1% (최대 20%)\n- 탄환을 소모하는 스킬이면, 추가로 +1% (최대 20%)\n- 엄지 소속이면, 추가로 +1% (최대 20%)\n\n자신의 스킬 효과로 진동 폭발이 발동되었다면, 다음 턴에 공격 레벨 증가 2 얻음 (턴당 3회)\n\n거미집 엄지 아비 로쟈의 스킬 3 공격 종료시 거미집 엄지 제자 히스클리프에게 완성되어가는 교본 1 부여"
+      "source": "Fuse E.G.O Gifts: Once, A Blessing, Reverberation, Pink Petals",
+      "desc": "관통 스킬을 사용하여 적에게 적중 시, 다음 턴에 신속 1, 관통 피해량 증가 1 얻음 (인격별 턴당 2회)\n- 해당 스킬로 적 처치 시, 다음 턴에 신속 1, 관통 피해량 증가 2 추가로 얻음 (인격별 턴당 1회)\n\n침잠 위력, 침잠 횟수 또는 특수 침잠을 부여하는 스킬로 적에게 공격 적중 시, 분홍 꽃잎 2 부여\n- 적의 침잠 위력 5당, 분홍 꽃잎 1 추가 부여 (최대 4)\n- 적의 분홍 꽃잎 수치가 10 이상이면, 공격 적중 시 진동 2 부여 (턴당 3회)\n\n턴 종료 시, 침잠과 진동 위력의 합 5 이상 보유한 적(환상체일 경우, 해당 부위)에게 다음 턴에 속박 2, 방어 레벨 감소 3 부여\n- 대상이 침잠과 진동 위력의 합이 10 이상이면, 효과가 강화되어 속박 2, 마비 1, 방어 레벨 감소 4 부여\n\n턴 종료 시 모든 적에게 분홍 꽃잎이 있을 경우, 다음 턴에 모든 아군이 공격 위력 증가 1 얻음"
     },
     {
-      "id": "out-of-style-rouge-clothing",
-      "name": "Out-of-style Rouge Clothing",
-      "en": "Out-of-style Rouge Clothing",
-      "ko": false,
-      "img": "",
-      "tier": "III",
-      "cost": 258,
-      "keyword": "",
+      "id": "desperado",
+      "name": "데스페라도",
+      "en": "Desperado",
+      "ko": true,
+      "img": "gifts/desperado.webp",
+      "tier": "IV",
+      "cost": 400,
+      "keyword": "pierce",
       "categories": [
         "themed"
       ],
-      "source": "Readvent of Gluttony",
-      "desc": ""
-    },
-    {
-      "id": "soda-pop",
-      "name": "Soda Pop",
-      "en": "Soda Pop",
-      "ko": false,
-      "img": "",
-      "tier": "II",
-      "cost": 201,
-      "keyword": "",
-      "categories": [
-        "themed"
-      ],
-      "source": "Readvent of Gluttony",
-      "desc": ""
-    },
-    {
-      "id": "maison-du-noir-slacks",
-      "name": "Maison du Noir Slacks",
-      "en": "Maison du Noir Slacks",
-      "ko": false,
-      "img": "",
-      "tier": "III",
-      "cost": 258,
-      "keyword": "tremor",
-      "categories": [
-        "themed"
-      ],
-      "source": "Creed of Preservation",
-      "desc": ""
-    },
-    {
-      "id": "le-noir-mary-janes",
-      "name": "Le Noir Mary Janes",
-      "en": "Le Noir Mary Janes",
-      "ko": false,
-      "img": "",
-      "tier": "III",
-      "cost": 254,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Creed of Preservation",
-      "desc": ""
-    },
-    {
-      "id": "straight-pin-of-the-king-of-needleworks",
-      "name": "Straight Pin of the King of Needleworks",
-      "en": "Straight Pin of the King of Needleworks",
-      "ko": false,
-      "img": "",
-      "tier": "III",
-      "cost": 249,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "An Anarchy of Colors",
-      "desc": ""
-    },
-    {
-      "id": "cartilage",
-      "name": "Cartilage",
-      "en": "Cartilage",
-      "ko": false,
-      "img": "",
-      "tier": "III",
-      "cost": 256,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "An Anarchy of Colors",
-      "desc": ""
-    },
-    {
-      "id": "blanket",
-      "name": "Blanket",
-      "en": "Blanket",
-      "ko": false,
-      "img": "",
-      "tier": "II",
-      "cost": 199,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Storefront Campout",
-      "desc": ""
-    },
-    {
-      "id": "blossom-scissors",
-      "name": "Blossom Scissors",
-      "en": "Blossom Scissors",
-      "ko": false,
-      "img": "",
-      "tier": "II",
-      "cost": 204,
-      "keyword": "charge",
-      "categories": [
-        "themed"
-      ],
-      "source": "Storefront Campout",
-      "desc": ""
+      "source": "Fuse E.G.O Gifts: Staticky Two-way Radio, Beak-shaped Necklace, Torn Bandolier",
+      "desc": "탄환을 얻거나 소모하는 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외, 편성 인원 포함)\n\n- 2인 이상\n탄환을 얻거나 소모하는 스킬 사용 시 다음 턴에 신속 2, 공격 레벨 증가 4 얻음 (인격별로 턴당 1회)\n\n- 5인 이상\n탄환을 얻거나 소모하는 인격이 사용하는 스킬의 합 위력 +1, 피해량 +10%\n탄환을 얻거나 소모하는 스킬의 피해량 +(100/코인 수)%\n탄환을 전부 소모했으면, 다음 턴 시작 시 탄환 4 얻음 (인격 별로 전투 당 1회)\n\n- 8인 이상\n턴 시작 시 탄환을 얻거나 소모하는 인격에게 데스페라도 1 부여\n• 이전 턴에 탄환을 소모하지 않았으면, 데스페라도 1 추가 부여\n전투 종료 시 무작위 적 1명에게 (아군이 보유한 모든 데스페라도의 합 x 3)만큼 관통 피해를 입힘 (최대 30)\n• 이후, 이 효과를 (편성된 수 - 1)만큼 반복함"
     },
     {
       "id": "role-model",
@@ -6691,6 +6511,276 @@
       ],
       "source": "The Wedge in the Wake of Dawnbreak",
       "desc": ""
+    },
+    {
+      "id": "snake-slough",
+      "name": "뱀 허물",
+      "en": "Snake Slough",
+      "ko": true,
+      "img": "gifts/snake-slough.webp",
+      "tier": "II",
+      "cost": 188,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 1",
+      "desc": "턴 시작시, 모든 아군이 방어 레벨 증가 2 얻음.\n각 아군이 (자신의 방어 레벨 증가/4)만큼 공격 레벨이 증가함. (최대 10)"
+    },
+    {
+      "id": "false-halo",
+      "name": "거짓 광배",
+      "en": "False Halo",
+      "ko": true,
+      "img": "gifts/false-halo.webp",
+      "tier": "IV",
+      "cost": 391,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 1",
+      "desc": "공격 적중시마다 참선 1 얻음. (스킬 당 2회)\n자신이 이번 턴에 적에게 스킬로 피격 당한 상태면, 얻는 참선 +1."
+    },
+    {
+      "id": "metronome",
+      "name": "메트로놈",
+      "en": "Metronome",
+      "ko": true,
+      "img": "gifts/metronome.webp",
+      "tier": "II",
+      "cost": 207,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 2",
+      "desc": "홀수 턴이면, 모든 아군이 피해량 증가 1 얻음. 짝수 턴이면, 모든 아군이 보호 1 얻음."
+    },
+    {
+      "id": "bridle",
+      "name": "굴레",
+      "en": "Bridle",
+      "ko": true,
+      "img": "gifts/bridle.webp",
+      "tier": "IV",
+      "cost": 396,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 2",
+      "desc": "스테이지 시작 시 (현재 층 x 2)%만큼 모든 아군의 최대 체력이 증가 (최대 20%)"
+    },
+    {
+      "id": "contempt-of-the-gaze-of-contempt",
+      "name": "경멸의 시선의 경멸",
+      "en": "Contempt of the Gaze of Contempt",
+      "ko": true,
+      "img": "gifts/contempt-of-the-gaze-of-contempt.webp",
+      "tier": "II",
+      "cost": 208,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 3",
+      "desc": "[편성 6번 인격 전용 효과]\n\n전투 시작 시, 자신을 타겟팅한 적의 공격 스킬당 가하는 피해량 +10% (최대 20%)\n\n전투 시작 시 2개 이상의 공격 스킬의 타겟이 되었으면, 자신을 타겟팅한 적에게 타겟팅한 스킬 수만큼 체력 고정 피해와 정신력 피해를 줌. (최대 3. 아군에게는 피해를 주지 않음)"
+    },
+    {
+      "id": "unhatched-embers",
+      "name": "부화하지 않은 불씨",
+      "en": "Unhatched Embers",
+      "ko": true,
+      "img": "gifts/unhatched-embers.webp",
+      "tier": "IV",
+      "cost": 393,
+      "keyword": "burn",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 3",
+      "desc": "사망할 정도의 피해를 입었다면, 해당 공격동안 체력이 1로 유지되고 해당 공격 종료시 전체 체력의 20%만큼 회복함. (전투당 1회 발동)"
+    },
+    {
+      "id": "anti-ovine-grounding-plug",
+      "name": "대양전 접지 플러그",
+      "en": "Anti-Ovine Grounding Plug",
+      "ko": true,
+      "img": "gifts/anti-ovine-grounding-plug.webp",
+      "tier": "II",
+      "cost": 203,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 4",
+      "desc": "전투 중 피격당했다면, 공격자에게 다음 턴에 마비 1 부여. (캐릭터 1명당 턴 당 1 회)"
+    },
+    {
+      "id": "vestiges-of-the-king",
+      "name": "왕의 잔재",
+      "en": "Vestiges of the King",
+      "ko": true,
+      "img": "gifts/vestiges-of-the-king.webp",
+      "tier": "IV",
+      "cost": 397,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 4",
+      "desc": "턴 시작 시 대기 해제된 인격이 있으면, 해당 인격이 정신력 10 회복, 공격 위력 증가 2, 합 위력 증가 2 얻음, 자신의 스킬 1, 2, 3 속성의 E.G.O 자원을 1개씩 얻음."
+    },
+    {
+      "id": "sorrowful-exhale",
+      "name": "애달픈 날숨",
+      "en": "Sorrowful Exhale",
+      "ko": true,
+      "img": "gifts/sorrowful-exhale.webp",
+      "tier": "IV",
+      "cost": 400,
+      "keyword": "poise",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 5",
+      "desc": "편성 순서 5번 아군의 호흡 위력과 호흡 횟수의 합이 50 이상일 경우, 합 승리 또는 일방 공격시 사용하는 스킬 코인이 반드시 앞면(마이너스 코인일 경우 뒷면)으로 결정되고, 치명타로 가하는 피해량 +80% (전투 당 1회, E.G.O 스킬 제외)\n\n편성된 인원 중 호흡 위력 또는 호흡 횟수를 부여 또는 획득하는 공격 스킬을 보유한 인격이 5인 이상 일 때, 편성 순서 5번 아군의 크리티컬 피해량 +60% (조건 초과 편성 인원 수 1명당 크리티컬 피해량 20% 추가로 증가, 편성 인원 포함)"
+    },
+    {
+      "id": "shatterbound-cannon",
+      "name": "깨어질 화포",
+      "en": "Shatterbound Cannon",
+      "ko": true,
+      "img": "gifts/shatterbound-cannon.webp",
+      "tier": "IV",
+      "cost": 398,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 5",
+      "desc": "턴 시작 시, 매 턴마다 화력 2, 연약 2 얻음\n2번째 턴부터, 매 턴마다 획득하는 값이 각각 1씩 증가함 (최대 8회 증가)"
+    },
+    {
+      "id": "coveting-thorn",
+      "name": "탐하는 가시",
+      "en": "Coveting Thorn",
+      "ko": true,
+      "img": "gifts/coveting-thorn.webp",
+      "tier": "IV",
+      "cost": 397,
+      "keyword": "bleed",
+      "categories": [
+        "themed"
+      ],
+      "source": "Line 5",
+      "desc": "스테이지 시작시, 혈찬을 100 생성\n턴 시작 시, 출혈이 있는 적 (부위)에 탐식극(貪食棘)을 2 부여함.\n모든 적 (부위)에 출혈이 있으면, 탐식극(貪食棘)을 4 부여함."
+    },
+    {
+      "id": "entangled-fate",
+      "name": "인연 얽힘",
+      "en": "Entangled Fate",
+      "ko": true,
+      "img": "gifts/entangled-fate.webp",
+      "tier": "IV",
+      "cost": 396,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Unbound Wrath Tangling Lust Inert Sloth Excessive Gluttony Sunk Gloom Tyrannical Pride Pitiful Envy",
+      "desc": "전투 시작 시 완전 공명이 7 이상이면, 모든 아군이 이번 턴 동안 최종 위력 +5 (전투당 1회)"
+    },
+    {
+      "id": "for-you-who-love-the-city",
+      "name": "도시를 사랑하는 당신을 위한",
+      "en": "For You Who Love the City",
+      "ko": true,
+      "img": "gifts/for-you-who-love-the-city.webp",
+      "tier": "IV",
+      "cost": 400,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "Vain Pride Bridle of Infinity",
+      "desc": "피격된 아군의 체력이 30% 미만이면, 다음 턴에 해당 아군이 최대 체력의 80% 만큼 체력을 회복하고, 나머지 아군이 최대 체력의 40% 만큼 체력을 회복 (전투당 1회)\n- 최대 체력 이상의 초과 회복량은 보호막으로 부여\n- 해당 효과로 체력을 50 이상 회복 했으면, 공격 레벨 증가 3, 방어 레벨 감소 3 얻음"
+    },
+    {
+      "id": "raincloud",
+      "name": "먹장구름",
+      "en": "Raincloud",
+      "ko": true,
+      "img": "gifts/raincloud.webp",
+      "tier": "IV",
+      "cost": 404,
+      "keyword": "sinking",
+      "categories": [
+        "themed"
+      ],
+      "source": "Sunk Gloom Sinking Deluge",
+      "desc": "턴 시작시, 적 전체의 침잠 위력과 침잠 횟수의 합이 30 이상이면, 아래 효과 적용\n\n- 침잠 위력, 횟수를 부여하는 스킬의 최종 위력 +1 (특수 침잠 포함, E.G.O 스킬 제외)\n\n- 침잠 위력 또는 침잠 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 6인 이상이면, 추가로 침잠 위력, 횟수를 부여하는 스킬의 피해량 +20% (특수 침잠 포함, E.G.O 스킬 제외, 대기 인원 포함)\n · 공격 대상이 정신력이 -45이면, 추가 피해량 +10%\n\n- 침잠 위력 또는 침잠 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 10인 이상이면, 추가로 침잠 위력, 횟수를 부여하는 더하기 코인 스킬의 코인 위력 +1 (특수 침잠 포함, E.G.O 스킬 제외, 대기 인원 포함)\n · 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)"
+    },
+    {
+      "id": "searing-brass",
+      "name": "달궈진 놋쇠",
+      "en": "Searing Brass",
+      "ko": true,
+      "img": "gifts/searing-brass.webp",
+      "tier": "IV",
+      "cost": 403,
+      "keyword": "burn",
+      "categories": [
+        "themed"
+      ],
+      "source": "Unbound Wrath Season of the Flame",
+      "desc": "화상 위력 최댓값 +11\n\n전투 중 가장 처음으로 부여하는 화상 위력 부여 값 3배로 증가 (전투당 1회)\n\n적이 화상 피해를 입을 때, 화상 위력만큼 분노 피해\n\n화상 위력, 화상 횟수 또는 특수 화상을 부여하는 스킬의 피해량 +20%"
+    },
+    {
+      "id": "wing-shaped-waxen-candle",
+      "name": "날개 모양 양초",
+      "en": "Wing-shaped Waxen Candle",
+      "ko": true,
+      "img": "gifts/wing-shaped-waxen-candle.webp",
+      "tier": "III",
+      "cost": 250,
+      "keyword": "burn",
+      "categories": [
+        "themed"
+      ],
+      "source": "Unbound Wrath Season of the Flame",
+      "desc": "턴 시작시, 새벽 사무소 소속 인격이 3인 이상일 때 발동 (편성 인원을 기준으로 함)\n첫 턴이면, 모든 아군에게 새벽맞이 2 부여\n새벽 사무소 해결사 싱클레어가 전투 시작시 정신력을 10 회복하고, '불안정한 자아의 껍질' 패시브 효과로 불안정 E.G.O 밀랍날개 상태가 되는 정신력 조건이 25로 감소\n\n[새벽 사무소 소속 인격 전용 효과]\n기본 스킬의 공격 적중 시 대상에게 화상 2, 진동 2 부여 (스킬당 1회)\n새벽 사무소 소속 인격을 화상, 진동을 부여하는 인격으로 취급됨\n- 이 효과로 인해서 기본 스킬이 화상, 진동을 부여하는 스킬로 취급됨\n스테이지 시작시 새벽 사무소 해결사 파우스트 인격이 전투에 등장해 있으면, 전투 감각 1 부여"
+    },
+    {
+      "id": "seven-association-badge",
+      "name": "Seven Association Badge",
+      "en": "Seven Association Badge",
+      "ko": false,
+      "img": "gifts/seven-association-badge.webp",
+      "tier": "III",
+      "cost": 247,
+      "keyword": "rupture",
+      "categories": [
+        "themed"
+      ],
+      "source": "Excessive Gluttony",
+      "desc": ""
+    },
+    {
+      "id": "bongy-plush",
+      "name": "봉이 인형",
+      "en": "Bongy Plush",
+      "ko": true,
+      "img": "gifts/bongy-plush.webp",
+      "tier": "IV",
+      "cost": 600,
+      "keyword": "",
+      "categories": [
+        "themed"
+      ],
+      "source": "The B.E.",
+      "desc": "층 클리어 시 보유한 코스트가 1.5배씩 늘어남\n\n- 보유한 기프트 개수 1개당, 피해량 0.5% 증가 (현재 {0}%. 최대 100%)\n- 보유한 기프트 개수 20개당, 턴 시작 시 공격 위력 증가 1 얻음 (현재 {1} 얻음. 최대 10)"
     },
     {
       "id": "mid-range-k-corp-ampule",
@@ -6841,6 +6931,81 @@
       ],
       "source": "A Midspring Night's Dream 2",
       "desc": "스테이지 첫 턴 시작시 또는 대기 해제되는 모든 아군에게 비상용 사탕 3 부여\n이전 턴에 비상용 사탕이 소모되지 않았으면, 턴 시작 시 배고픔 1 부여"
+    },
+    {
+      "id": "inverted-scale-flower-burying-wedge",
+      "name": "Inverted Scale Flower-burying Wedge",
+      "en": "Inverted Scale Flower-burying Wedge",
+      "ko": false,
+      "img": "gifts/inverted-scale-flower-burying-wedge.webp",
+      "tier": "IV",
+      "cost": 400,
+      "keyword": "",
+      "categories": [
+        "extreme"
+      ],
+      "source": "Line 6 - Tarnishing",
+      "desc": ""
+    },
+    {
+      "id": "safety-scissors",
+      "name": "Safety Scissors",
+      "en": "Safety Scissors",
+      "ko": false,
+      "img": "gifts/safety-scissors.webp",
+      "tier": "IV",
+      "cost": 402,
+      "keyword": "",
+      "categories": [
+        "extreme"
+      ],
+      "source": "Line 6 - Recollection",
+      "desc": ""
+    },
+    {
+      "id": "unladen-katanakake",
+      "name": "Unladen Katanakake",
+      "en": "Unladen Katanakake",
+      "ko": false,
+      "img": "gifts/unladen-katanakake.webp",
+      "tier": "IV",
+      "cost": 401,
+      "keyword": "",
+      "categories": [
+        "extreme"
+      ],
+      "source": "Line 6 - Affection and Resentment",
+      "desc": ""
+    },
+    {
+      "id": "randomizedcyclicalrewardapparatus",
+      "name": "RandomizedCyclicalRewardApparatus",
+      "en": "RandomizedCyclicalRewardApparatus",
+      "ko": false,
+      "img": "gifts/randomizedcyclicalrewardapparatus.webp",
+      "tier": "IV",
+      "cost": 408,
+      "keyword": "",
+      "categories": [
+        "extreme"
+      ],
+      "source": "Line 2 - Terminus",
+      "desc": ""
+    },
+    {
+      "id": "the-egg-of-an-abnormality-that-scattered-pink-petals",
+      "name": "The Egg of an Abnormality that Scattered Pink Petals",
+      "en": "The Egg of an Abnormality that Scattered Pink Petals",
+      "ko": false,
+      "img": "gifts/the-egg-of-an-abnormality-that-scattered-pink-petals.webp",
+      "tier": "IV",
+      "cost": 404,
+      "keyword": "",
+      "categories": [
+        "extreme"
+      ],
+      "source": "Difficult Customers",
+      "desc": ""
     },
     {
       "id": "imperfect-eye-of-precognition",

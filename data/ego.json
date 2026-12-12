@@ -155,7 +155,7 @@
       "img": "egos/everlasting-faust.webp"
     },
     {
-      "name": "Hollow",
+      "name": "구멍",
       "en": "Hollow Faust",
       "tier": "waw",
       "sin": "pride",
@@ -386,7 +386,7 @@
       "img": "egos/crushbound-past-meursault.webp"
     },
     {
-      "name": "Hollow",
+      "name": "구멍",
       "en": "Hollow Meursault",
       "tier": "waw",
       "sin": "pride",
@@ -413,7 +413,7 @@
       "img": "egos/land-of-illusion-hong-lu.webp"
     },
     {
-      "name": "Repudiation",
+      "name": "거절선포",
       "en": "Repudiation Hong Lu",
       "tier": "zayin",
       "sin": "envy",
@@ -470,7 +470,7 @@
       "img": "egos/effervescent-corrosion-hong-lu.webp"
     },
     {
-      "name": "The Sword Sharpened with Tears",
+      "name": "눈물로 벼려낸 ",
       "en": "The Sword Sharpened with Tears Hong Lu",
       "tier": "he",
       "sin": "pride",
@@ -651,7 +651,7 @@
       "img": "egos/blind-obsession-ishmael.webp"
     },
     {
-      "name": "Tears of the Tarnished Blood 汚血泣淚",
+      "name": "오혈읍루 [汚血泣淚]",
       "en": "Tears of the Tarnished Blood 汚血泣淚 Ishmael",
       "tier": "waw",
       "sin": "gluttony",
@@ -686,7 +686,7 @@
       "img": "egos/effervescent-corrosion-rodion.webp"
     },
     {
-      "name": "Mirror-touch",
+      "name": "거울촉각",
       "en": "Mirror-touch Rodion",
       "tier": "teth",
       "sin": "sloth",
@@ -925,7 +925,7 @@
       "img": "egos/lantern-gregor.webp"
     },
     {
-      "name": "Move-in Reg.",
+      "name": "입주 신고",
       "en": "Move-in Reg. Gregor",
       "tier": "teth",
       "sin": "envy",

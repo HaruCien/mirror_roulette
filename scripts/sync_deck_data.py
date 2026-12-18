@@ -170,10 +170,14 @@ def build_name_maps():
                 id_map[k] = (a["sinner"], norm(re.sub(r"^\s*\[0*\]\s*\|\s*", "", a["text"])))
     # 직접 적어 둔 이름(위키 영문 이름 -> 한국어 이름)이 가장 우선
     ov = load_json(OVERRIDES_PATH, {})
-    for target, field in ((id_map, "identities"), (ego_map, "ego")):
-        for en, ko in (ov.get(field) or {}).items():
+    # 인격은 맨 위에 바로 적은 줄(인격 자동 수집기와 같은 형식)도 읽음. "[000] | " 같은 등급 표기는 떼어 냄
+    flat = {k: v for k, v in ov.items() if not k.startswith("_") and isinstance(v, str)}
+    for target, entries in ((id_map, {**flat, **(ov.get("identities") or {})}), (ego_map, ov.get("ego") or {})):
+        for en, ko in entries.items():
             sin = sinner_of_name(en)
             if sin and isinstance(ko, str) and ko.strip():
+                if target is id_map:
+                    ko = re.sub(r"^\s*\[0*\]\s*\|?\s*", "", ko)
                 target[key(en)] = (sin[0], norm(ko))
     # 덱 코드 번호를 직접 적어 둔 경우(번역 파일에 아직 없는 신규 인격·E.G.O): {"identities": {영문: 번호}, "ego": {...}}
     for field, pre in (("identities", "id:"), ("ego", "ego:")):

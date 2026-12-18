@@ -1394,6 +1394,25 @@
         }
       ],
       "no": 15
+    },
+    "흑수 - 사 필두 뫼르소": {
+      "en": "Heishou Pack - Si Branch Adept Meursault",
+      "skills": [
+        {
+          "type": "slash",
+          "sin": "envy"
+        },
+        {
+          "type": "slash",
+          "sin": "gluttony"
+        },
+        {
+          "type": "slash",
+          "sin": "pride"
+        }
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "honglu": {
@@ -2790,6 +2809,25 @@
         }
       ],
       "no": 15
+    },
+    "취수야객 싱클레어": {
+      "en": "Night Drifter of the Drunken Palm Sinclair",
+      "skills": [
+        {
+          "type": "slash",
+          "sin": "lust"
+        },
+        {
+          "type": "slash",
+          "sin": "gluttony"
+        },
+        {
+          "type": "slash",
+          "sin": "pride"
+        }
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "outis": {

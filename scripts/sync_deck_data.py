@@ -7,6 +7,7 @@
   (CC BY-NC-SA 4.0, https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany)
   아직 번역 파일에 없는 신규 인격은 data/auto_identities.json(공식 PV 제목 기반 이름)으로 보완하고,
   data/name_overrides.json 에 직접 적은 이름({"identities": {위키 영문: 한국어}, "ego": {...}})이 가장 우선합니다.
+  게임 번역 텍스트에 아직 없는 E.G.O는 data/ego.json에 직접 고쳐 둔 한국어 이름을 다음 수집 때도 그대로 둡니다.
 - 스킬 1·2·3의 죄악 속성과 공격 유형: limbuscompany.wiki.gg 인격 문서(robots.txt가 허용하는 /wiki/ 경로만).
   주 1회(목요일 인게임 패치 다음 날) 실행하며, 패치로 바뀐 스킬도 반영되도록 인격 문서를 매번 다시 읽습니다.
 - E.G.O 등급(ZAYIN~ALEPH)과 죄악 속성: 위키 List_of_E.G.O/Data 표.
@@ -390,16 +391,30 @@ def main():
 
     egos = parse_ego_data(get(EGO_DATA_PAGE).text)
     print(f"위키 E.G.O {len(egos)}개")
+    # 지난번 ego.json에서 사람이 직접 고쳐 둔 이름(영문 기본값과 다른 이름)을 기억해 둠
+    prev_names = {}
+    for ents in load_json(EGO_PATH, {}).values():
+        for x in ents if isinstance(ents, list) else []:
+            if isinstance(x, dict) and x.get("en") and isinstance(x.get("name"), str) and x["name"].strip():
+                prev_names[key(x["en"])] = norm(x["name"])
     ego_out = {sid: [] for sid, _ in SINNERS}
-    ego_unnamed = []
+    ego_unnamed, ego_kept = [], []
     for e in egos:
         sin = sinner_of_name(e["en"])
         if not sin:
             ego_unnamed.append(e["en"])
             continue
+        # 이름 우선순위: name_overrides.json > 게임 번역 텍스트 > ego.json에 직접 고쳐 둔 이름 > 위키 영문 이름
         hit = ego_map.get(key(e["en"]))
-        name = hit[1] if hit else strip_sinner(e["en"], sin[1])
-        if not hit:
+        fallback = strip_sinner(e["en"], sin[1])
+        kept = prev_names.get(key(e["en"]))
+        if hit:
+            name = hit[1]
+        elif kept and kept != fallback:
+            name = kept
+            ego_kept.append(f"{kept} ({e['en']})")
+        else:
+            name = fallback
             ego_unnamed.append(e["en"])
         ego_out[sin[0]].append({"name": name, "en": e["en"], "tier": e["tier"], "sin": e["sin"]})
     ego_guessed = fill_codes(ego_out, "ego:")
@@ -413,6 +428,8 @@ def main():
         print("한국어 이름 없음(다음에 재시도): " + n)
     for n in partial:
         print("스킬 정보 일부 없음: " + n)
+    for n in ego_kept:
+        print("E.G.O 직접 고친 이름 유지: " + n)
     for n in ego_unnamed:
         print("E.G.O 한국어 이름 없음(영문 표시): " + n)
     if args.dry_run:
@@ -440,6 +457,8 @@ def main():
             lines.append("- 스킬 정보가 일부 비어 있는 인격(위키 갱신 후 다시 채움): " + ", ".join(partial))
         if unnamed:
             lines.append("- 한국어 이름을 아직 몰라 제외한 인격(다음 실행에서 재시도): " + ", ".join(unnamed))
+        if ego_kept:
+            lines.append("- 직접 고쳐 둔 한국어 이름을 그대로 둔 E.G.O: " + ", ".join(ego_kept))
         if ego_unnamed:
             lines.append("- 한국어 이름을 몰라 영문으로 넣은 E.G.O: " + ", ".join(ego_unnamed))
         if id_guessed or ego_guessed:

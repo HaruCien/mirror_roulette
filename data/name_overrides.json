@@ -1,3 +1,38 @@
 {
-  "_설명": "위키 영어 인격명 → 공식 한국어 이름. 인게임 공지·X 등에서 이름을 미리 알게 되면 한 줄 추가하세요. 예) \"Haute Couture::Le Noir B3F Drying Room Yi Sang\": \"[000] | 오트쿠튀르::르누아르 B3F 건조장 이상\" (등급 표기는 생략 가능)"
+  "_설명": "자동 수집이 한국어 이름을 모르거나 잘못 넣을 때 직접 적는 파일입니다. 여기 적은 이름이 게임 번역 텍스트보다 우선합니다. \"_\"로 시작하는 키는 설명용이라 수집기가 읽지 않습니다.",
+  "_작성법": [
+    "왼쪽(키)에는 위키(limbuscompany.wiki.gg) 영문 이름을 그대로, 오른쪽(값)에는 한국어 이름을 적습니다.",
+    "인격·E.G.O 영문 이름은 끝에 수감자 이름까지 붙입니다. 예) Hollow Faust, Haute Couture::Le Noir B3F Drying Room Yi Sang",
+    "영문 이름은 data/ego.json·data/identity_skills.json의 \"en\" 값이나 자동 수집 PR 본문의 영문 이름을 복사하면 됩니다.",
+    "인격은 \"[000] | \" 등급 표기를 앞에 붙여도 되고 생략해도 됩니다.",
+    "각 묶음 안에서 줄을 추가할 때는 앞줄 끝에 쉼표(,)를 붙이고, 마지막 줄 끝에는 쉼표를 붙이지 않습니다.",
+    "deck_codes는 인게임 편성 코드 번호(수감자별 출시 순서)가 틀렸을 때만 숫자로 적습니다."
+  ],
+  "_예시": {
+    "identities": {
+      "Haute Couture::Le Noir B3F Drying Room Yi Sang": "[000] | 오트쿠튀르::르누아르 B3F 건조장 이상"
+    },
+    "ego": {
+      "Hollow Faust": "구멍",
+      "Repudiation Hong Lu": "거절 선포"
+    },
+    "gifts": {
+      "Wiki English Gift Name": "기프트 한국어 이름"
+    },
+    "theme_packs": {
+      "Wiki English Theme Pack Name": "테마팩 한국어 이름"
+    },
+    "deck_codes": {
+      "identities": { "Haute Couture::Le Noir B3F Drying Room Yi Sang": 14 },
+      "ego": { "Hollow Faust": 9 }
+    }
+  },
+  "identities": {},
+  "ego": {},
+  "gifts": {},
+  "theme_packs": {},
+  "deck_codes": {
+    "identities": {},
+    "ego": {}
+  }
 }

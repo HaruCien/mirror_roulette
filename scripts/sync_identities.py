@@ -366,7 +366,11 @@ def main():
     if not args.dry_run:
         write_json(PV_PATH, pv)
 
-    overrides = {k: v for k, v in load_json(OVERRIDES_PATH, {}).items() if not k.startswith("_") and v}
+    # 인격 이름은 맨 위에 바로 적은 줄과 "identities" 묶음 안에 적은 줄을 모두 읽음("_"로 시작하는 설명용 키는 무시)
+    ov = load_json(OVERRIDES_PATH, {})
+    overrides = {k: v for k, v in ov.items() if not k.startswith("_") and isinstance(v, str) and v.strip()}
+    overrides.update({k: v for k, v in (ov.get("identities") or {}).items()
+                      if not k.startswith("_") and isinstance(v, str) and v.strip()})
     _steam = []
     def key(t):
         return re.sub(r"[^가-힣A-Za-z0-9]", "", t)

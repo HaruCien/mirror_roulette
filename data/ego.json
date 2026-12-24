@@ -222,6 +222,14 @@
       "img": "egos/red-sheet-don-quixote.webp"
     },
     {
+      "name": "TV Special: Christmas Shift",
+      "en": "TV Special: Christmas Shift Don Quixote",
+      "tier": "he",
+      "sin": "pride",
+      "no": 11,
+      "no_guess": true
+    },
+    {
       "name": "전봇대",
       "en": "Telepole Don Quixote",
       "tier": "he",

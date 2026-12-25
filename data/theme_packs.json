@@ -2630,6 +2630,57 @@
         ]
       },
       "gifts": []
+    },
+    {
+      "id": "the-house-of-spiders-the-thumb",
+      "name": "The House of Spiders: The Thumb",
+      "en": "The House of Spiders: The Thumb",
+      "ko": false,
+      "img": "themepacks/the-house-of-spiders-the-thumb.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "the-house-of-spiders-the-index",
+      "name": "The House of Spiders: The Index",
+      "en": "The House of Spiders: The Index",
+      "ko": false,
+      "img": "themepacks/the-house-of-spiders-the-index.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
+    },
+    {
+      "id": "the-house-of-spiders-the-middle",
+      "name": "The House of Spiders: The Middle",
+      "en": "The House of Spiders: The Middle",
+      "ko": false,
+      "img": "themepacks/the-house-of-spiders-the-middle.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
     }
   ]
 }

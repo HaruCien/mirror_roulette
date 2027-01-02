@@ -2247,6 +2247,25 @@
         }
       ],
       "no": 15
+    },
+    "오트쿠튀르::르누아르 B2F 염색실 이스마엘": {
+      "en": "Haute Couture::Le Noir B2F Dyehouse Ishmael",
+      "skills": [
+        {
+          "type": "blunt",
+          "sin": "wrath"
+        },
+        {
+          "type": "blunt",
+          "sin": "lust"
+        },
+        {
+          "type": "blunt",
+          "sin": "sloth"
+        }
+      ],
+      "no": 16,
+      "no_guess": true
     }
   },
   "rodion": {

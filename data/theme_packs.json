@@ -2681,6 +2681,23 @@
         ]
       },
       "gifts": []
+    },
+    {
+      "id": "the-house-of-spiders-the-ring",
+      "name": "The House of Spiders: The Ring",
+      "en": "The House of Spiders: The Ring",
+      "ko": false,
+      "img": "themepacks/the-house-of-spiders-the-ring.webp",
+      "floors": {
+        "extreme": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "gifts": []
     }
   ]
 }
